@@ -1,6 +1,9 @@
-# Tesorero
+# Tesorera
 
-### *Nombre:* Ursula Echazú
-### *Ci:* --
-### *Telefono:* --
+- **Nombre:** Ursula Echazú
+- **Telefono:** --
+- **Apto:** --
 
+### Responsabilidades 
+
+- 
