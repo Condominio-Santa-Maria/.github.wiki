@@ -4,3 +4,7 @@
 - **Telefono:** +591 78505226
 - **Apto:** --
 
+### Responsabilidades 
+
+- 
+
