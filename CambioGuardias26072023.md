@@ -1,13 +1,31 @@
 # Proyecto de Cambio de Servicio de Seguridad del Condominio Santa Maria 1
 
+| Nº | Fecha   | Viviente            | Depto | Recibo Nº | Detalle de pago                              | Exp Bs.  | Otros  |
+|----|---------|---------------------|-------|-----------|----------------------------------------------|----------|--------|
+| 1  | 3/8/2023 | Katitza Kubber      | 1003  | 212       | Expensas de abril, mayo y junio/23          | 1.500,00 |        |
+| 2  | 3/8/2023 | Roxana Añez         | 702   | 213       | Expensas de agosto/23                       | 650,00   |        |
+| 3  | 3/8/2023 | Gloria Vera Viaña   | 301   | 214       | Expensas de julio/23                        | 650,00   |        |
+| 4  | 3/8/2023 | Yenny Perrogon      | 204   | 215       | Expensas de agosto/23                       | 650,00   |        |
+| 5  | 3/8/2023 | Yenny Perrogon      | 603   | 216       | Expensas de agosto/23                       | 650,00   |        |
+| 6  | 3/8/2023 | Cristhian Vega      | 904   | 217       | Expensas de Julio/23                        | 650,00   |        |
+| 7  | 4/8/2023 | Paola Gomez         | 801   | 218       | Alquiler de la churrasquera                 |          | 100,00 |
+| 8  | 4/8/2023 | Edith Loma          | 503   | 219       | Expensas de agosto/23                       | 650,00   |        |
+| 9  | 4/8/2023 | Oscar Betancourt    | 902   | 220       | Expensas de junio y julio/23                | 1.000,00 |        |
+| 10 | 4/8/2023 | Eliany Añez         | 803   | 221       | Expensas de abril, mayo, junio y julio/23   | 2.800,00 |        |
+| 11 | 4/8/2023 | Daniela Hutado      | 1001  | 222       | Expensas de Julio/23                        | 650,00   |        |
+| 12 | 4/8/2023 | Edgar Romero        | 604   | 223       | Expensas de mayo/23                         | 700,00   |        |
+| 13 | 4/8/2023 | Lorena Landivar     | 1004  | 224       | Expensas de Julio/23                        | 650,00   |        |
+| 14 | 4/8/2023 | Carol Gaisborg      | 804   | 225       | Expensas de Julio/23                        | 650,00   |        |
+| 15 | 4/8/2023 | Oscar Durán         | 101   | 226       | Expensas de agosto/23                       | 600,00   |        |
+| 16 |         |                     |       | 227       |                                              |          |        |
+| 17 |         |                     |       | 228       |                                              |          |        |
+| 18 |         |                     |       | 229       |                                              |          |        |
+| 19 |         |                     |       | 230       |                                              |          |        |
+| ...| ...     | ...                 | ...   | ...       | ...                                          | ...      | ...    |
+|    |         |                     |       |           | Total Bs.                                    | 12.450,00| 100,00 |
+|    |         |                     |       |           |                                              | 12.550,00|        |
 
-Nº | Fecha    | Algo           | Algo 2
--- | --       | --             | --
-1  | 3/8/2023 | Katitza Kubber | 1003 
-1  | 3/8/2023 | Katitza Kubber | 1003 
-1  | 3/8/2023 | Katitza Kubber | 1003 
-1  | 3/8/2023 | Katitza Kubber | 1003 
-2  | 3/8/2023 | Katitza Kubber | 1003 
+
 
 
 ## Introducción
