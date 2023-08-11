@@ -1,12 +1,35 @@
 # Informe económico 2023
 
-|Detalle.       |Monto.    |
-|---------------|----------|
-|Deuda anterior |35.700,00 |
-|Pagado         |0.000,00  |
-|Pendiente      |0.000,00  |
-|_______________|__________|
-|Total          |0.000,00
+## Deudas
+
+|Detalle          |Monto     |
+|-----------------|----------|
+|Gestion anterior |35.700,00 |
+|Gestion actual   |0.000,00  |
+|_________________|__________|
+|Total            |0.000,00  |
+
+## Recaudado
+
+|Detalle          |Monto     |
+|-----------------|----------|
+|Gestion anterior |35.700,00 |
+|Gestion actual   |0.000,00  |
+|_________________|__________|
+|Total            |0.000,00  |
+
+## Gastos
+
+|Detalle           |Monto     |
+|------------------|----------|
+|Saguapac          |0.000,00  |
+|Cre               |0.000,00  |
+|Seguridad         |0.000,00  |
+|Ascensores        |0.000,00  |
+|Limpieza          |0.000,00  |
+|Administracion    |0.000,00  |
+|__________________|__________|
+|Total             |0.000,00  |
 
 ## Estado de expensas
 
