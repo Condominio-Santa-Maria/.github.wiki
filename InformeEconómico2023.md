@@ -1,4 +1,13 @@
-# Estado económico de expensas gestión 2023
+# Informe económico 2023
+
+|Detalle.  |Monto.   |
+|----------|---------|
+|Pagado    |0.000,00
+|Deuda.    |0.000,00
+|Total.    |0.000,00
+
+## Estado de expensas
+
 
 | DEPTO | PROPIETARIO          | G-anter  | ENE| FEB| MAR| ABR| MAY| JUN| JUL| AGO| SEP| OCT| NOV| DIC| TOTAL DEUDA |
 |-------|----------------------|----------|----|----|----|----|----|----|----|----|----|----|----|----|-------------|
