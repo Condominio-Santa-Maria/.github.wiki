@@ -1,10 +1,12 @@
 # Informe económico 2023
 
-|Detalle.  |Monto.   |
-|----------|---------|
-|Pagado    |0.000,00
-|Deuda.    |0.000,00
-|Total.    |0.000,00
+|Detalle.       |Monto.   |
+|---------------|---------|
+|Deuda anterior |0.000,00
+|Pagado         |0.000,00
+|Deuda          |0.000,00
+|---------------|---------|
+|Total          |0.000,00
 
 ## Estado de expensas
 
