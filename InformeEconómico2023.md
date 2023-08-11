@@ -29,6 +29,15 @@
 |Administracion    |0.000,00  |
 |**TOTAL**         |0.000,00  |
 
+ Estado actual
+
+|Detalle    |Monto         |
+|-----------|--------------|
+|Ingresos   | 00.000,00    |
+|Gastos     | 00.000,00    |
+|**SALDO**  | 00.000,00    |
+
+
 ## Estado de expensas
 
 
