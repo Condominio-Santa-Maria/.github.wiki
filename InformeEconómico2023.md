@@ -2,11 +2,13 @@
 
 ## Deudas
 
+
 |Detalle          |Monto     |
 |-----------------|----------|
 |Gestion anterior |35.700,00 |
 |Gestion actual   |0.000,00  |
-|**Total**        |0.000,00  |
+|=================|==========|
+|Total            |0.000,00  |
 
 ## Recaudado
 
