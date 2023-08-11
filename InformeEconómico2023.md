@@ -1,7 +1,7 @@
 # Informe económico 2023
 
 ## Deudas
-
+> Son las moras de lo pagos de las expensas
 
 |Detalle          |Monto     |
 |-----------------|----------|
@@ -10,6 +10,7 @@
 |**TOTAL**            |0.000,00  |
 
 ## Recaudado
+> Es el total recaudado de las expensas
 
 |Detalle          |Monto         |
 |-----------------|--------------|
@@ -18,6 +19,7 @@
 |**TOTAL**        |00.000,00     |
 
 ## Gastos
+> Es el total gastado en la gestion actual
 
 |Detalle           |Monto     |
 |------------------|----------|
@@ -30,12 +32,16 @@
 |**TOTAL**         |0.000,00  |
 
 ## Estado actual
+> Es el monto actual en la cuenta detallando el total de los ingresos de la gestion actual menos sus gastos.
 
 |Detalle    |Monto         |
 |-----------|--------------|
 |Ingresos   | 00.000,00    |
 |Gastos     | 00.000,00    |
-|**SALDO**  | 00.000,00    |
+|    SALDO  | 00.000,00    |
+
+
+_________________________________________________________________________
 
 
 ## Estado de expensas
