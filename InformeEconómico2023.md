@@ -29,7 +29,7 @@
 |Administracion    |0.000,00  |
 |**TOTAL**         |0.000,00  |
 
- Estado actual
+## Estado actual
 
 |Detalle    |Monto         |
 |-----------|--------------|
