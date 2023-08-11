@@ -6,17 +6,15 @@
 |-----------------|----------|
 |Gestion anterior |35.700,00 |
 |Gestion actual   |0.000,00  |
-|_________________|__________|
-|Total            |0.000,00  |
+|**Total**        |0.000,00  |
 
 ## Recaudado
 
-|Detalle          |Monto     |
-|-----------------|----------|
-|Gestion anterior |35.700,00 |
-|Gestion actual   |0.000,00  |
-|_________________|__________|
-|Total            |0.000,00  |
+|Detalle          |Monto         |
+|-----------------|--------------|
+|Gestion anterior |  35.700,00   |
+|Gestion actual   |  0.000,00    |
+|**Total**        |**00.000,00** |
 
 ## Gastos
 
