@@ -27,8 +27,7 @@
 |Ascensores        |0.000,00  |
 |Limpieza          |0.000,00  |
 |Administracion    |0.000,00  |
-|__________________|__________|
-|TOTAL             |0.000,00  |
+|**TOTAL**         |0.000,00  |
 
 ## Estado de expensas
 
