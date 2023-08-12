@@ -30,7 +30,9 @@
 |Ascensores         |  1.252,80  |
 |Limpieza           |  2.400,00  |
 |Administración     |  3.090,00  |
-|**TOTAL**          | 20.203,00  |
+|Gastos Varios      |  5.176,00  |
+|Caja Chica         |  1.396,40  |
+|**TOTAL**          | 27.375,40  |
 
 ## Estado actual
 > Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
