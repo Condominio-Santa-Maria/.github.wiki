@@ -39,14 +39,12 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo julio en banco     | 20.197,61    |
-|Saldo efectivo caja chica|      4,60    |
-|Ingresos agosto          | 22.500,00    |
-|Gastos varios            |  3.470,61    |
-|Gastos caja chica        |  1.033,90    |
-|Saldo en banco           | 19.149,70    |
+|Saldo mes anterior       | 20.202,21    |
+|Expensas agosto          | 25.500,00    |
+|Egresos agosto           | 23.081.81    |
+|Saldo en banco agosto    | 19.149,70    |
 |SALDO en efectivo        |    470,70    |
-|    **TOTAL**            |**19.620,70** |
+|    **TOTAL**            |**19.620,40** |
 _________________________________________________________________________
 
 
