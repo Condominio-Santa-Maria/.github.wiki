@@ -38,12 +38,12 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo julio              | 20.197,61    |
+|Saldo julio en banco     | 20.197,61    |
 |Saldo efectivo caja chica|      4,60    |
 |Ingresos agosto          | 22.500,00    |
 |Gastos varios            |  3.470,61    |
 |Gastos caja chica        |  1.033,90    |
-|SALDO agosto/23                         |
+- SALDO agosto/23                         
 |Saldo en banco           | 19.149,70    |
 |SALDO en efectivo        |    470,70    |
 |    **TOTAL**            |**19.620,70** |
@@ -60,7 +60,7 @@ _________________________________________________________________________
 | 103   | Lorena Leigue        | 0,00     |✅ | ✅ |✅ |✅  | ✅ |100 |700|     |    |    |    |    |          800|
 | 104   | Denhiz Soliz         | 0,00     |✅ | ✅ |✅ |✅  | ✅ |✅ |✅ | ✅ |    |    |    |    |             |            
 | 201   | Vania LLanos         | 0,00     |✅ | ✅ |✅ |✅  |700  |700 |700|     |    |    |    |    |       2.100|         
-| 202   | Zulma Santander      | 0,00     |✅ | ✅ |✅ |✅  | ✅ |✅ |✅ |     |    |    |    |    |             |           
+| 202   | Zulma Santander      | 0,00     |✅ | ✅ |✅ |✅  | ✅ |✅ |✅ | ✅    |    |    |    |    |          |           
 | 203   | Rosa Cordero         | 0,00     |✅ | ✅ |✅ |✅  | ✅ |✅ |✅ |     |    |    |    |    |             |           
 | 204   | Yenny Perrogon       | 0,00     |✅ | ✅ |✅ |✅  | ✅ |✅ |✅ | ✅ |    |    |    |    |             |          
 | 301   | Gloria Vera          | 0,00     |✅ | ✅ |✅ |✅  | ✅ |✅ |✅ |     |    |    |    |    |             |            
