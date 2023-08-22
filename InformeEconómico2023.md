@@ -7,7 +7,7 @@
 
 |Detalle          |Monto     |
 |-----------------|----------|
-|Gestión 2023     |28.000,00 |
+|Gestión 2023     |27.900,00 |
 |Gestión 2022     |35.000,00 |
 
 
@@ -16,24 +16,25 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2023     |  193.721,70   |
-|Gestión 2022     |  368.467,53   |
-
+|  **TOTAL**      |**216.770,53** |
+|Gestión 2023     |  193.821,70   |
+|Gestión 2022     |   22.948,83   |
 
 ## Gastos
 > Es el total gastado en la gestión actual
 
-|Gestión 2023                     |Monto       |
-|---------------------------------|------------|
-|Saguapac                         | 39.025,80  |
-|CRE                              | 13.933,30  |
-|Internet                         |  1.144,00  |
-|Seguridad                        | 52.517,40  |
-|Interlogi                        |  9.749,40  |
-|Limpieza                         | 19.200,00  |
-|Administración                   | 24.630,00  |
-|Mantenimiento de la piscina      |  4.800,00  |
-|Gastos mantenimiento y caja chica| 24.581,22  |
+|Gestión 2023                     |Monto            |
+|---------------------------------|-----------------|
+|Saguapac                         | 44.734,30       |
+|CRE                              | 13.933,30       |
+|Internet                         |  1.144,00       |
+|Seguridad                        | 52.517,40       |
+|Interlogi                        |  9.749,40       |
+|Limpieza                         | 19.200,00       |
+|Administración                   | 24.630,00       |
+|Mantenimiento de la piscina      |  4.800,00       |
+|Gastos mantenimiento y caja chica| 24.581,22       |
+|    **TOTAL**                    | **197.154,13**  |
 
 
 ## Estado actual
