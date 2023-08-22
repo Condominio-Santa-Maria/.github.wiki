@@ -43,8 +43,6 @@
 |Ingresos agosto          | 22.500,00    |
 |Gastos varios            |  3.470,61    |
 |Gastos caja chica        |  1.033,90    |
-- SALDO agosto/23                         
-|-------------------------|--------------|
 |Saldo en banco           | 19.149,70    |
 |SALDO en efectivo        |    470,70    |
 |    **TOTAL**            |**19.620,70** |
