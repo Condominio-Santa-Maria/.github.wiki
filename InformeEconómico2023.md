@@ -12,10 +12,10 @@
 ## Recaudado
 > Es el total recaudado de las expensas
 
-|Detalle          |Monto         |
-|-----------------|--------------|
-|Julio 2023       |  27.050,00   |
-|Junio 2023       |  23.279,70   |
+|Detalle          |Monto          |
+|-----------------|---------------|
+|Gestión 2023     |  193.721,70   |
+|Gestión 2022     |  368.467,53   |
 
 
 ## Gastos
@@ -23,29 +23,30 @@
 
 |Detalle julio/23   |Monto       |
 |-------------------|------------|
-|Saguapac junio/23  |  5.129,70  |
-|CRE Julio 2023     |  1.587,50  |
-|Internet Junio/23  |    143,00  |
-|Seguridad Excalibur|  6.600,00  |
-|Ascensores         |  1.252,80  |
-|Limpieza           |  2.400,00  |
-|Administración     |  3.090,00  |
-|Gastos Varios      |  5.176,00  |
-|Caja Chica         |  1.396,40  |
-|**TOTAL**          | 27.375,40  |
+|Saguapac           | 39.025,80  |
+|CRE                | 13.933,30  |
+|Internet           |  1.144,00  |
+|Seguridad          | 52.517,40  |
+|Interlogi          |  9.749,40  |
+|Limpieza           | 19.200,00  |
+|Administración     | 24.630,00  |
+|Mant. de piscina   |  4.800,00  |
+
 
 ## Estado actual
 > Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
 
-|Detalle                 |Monto         |
-|------------------------|--------------|
-|Saldo mes anterior      | 20.197,61    |
-|Ingresos julio/23       | 27.050,00    |
-|Gastos                  | 27.375,40    |
-|SALDO al 31 de julio/23                |
-|Saldo en banco          | 20.197,61    |
-|SALDO en efectivo       |      4,60    |
-|    TOTAL               | 20.202,21    |
+|Detalle                  |Monto         |
+|-------------------------|--------------|
+|Saldo julio              | 20.197,61    |
+|Saldo efectivo caja chica|      4,60    |
+|Ingresos agosto          | 22.500,00    |
+|Gastos varios            |  3.470,61    |
+|Gastos caja chica        |  1.033,90    |
+|SALDO agosto/23                         |
+|Saldo en banco           | 19.149,70    |
+|SALDO en efectivo        |    470,70    |
+|    **TOTAL**            |**19.620,70** |
 _________________________________________________________________________
 
 
