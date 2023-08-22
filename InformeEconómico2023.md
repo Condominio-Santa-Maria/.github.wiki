@@ -21,16 +21,17 @@
 ## Gastos
 > Es el total gastado en la gestión actual
 
-|Detalle julio/23   |Monto       |
-|-------------------|------------|
-|Saguapac           | 39.025,80  |
-|CRE                | 13.933,30  |
-|Internet           |  1.144,00  |
-|Seguridad          | 52.517,40  |
-|Interlogi          |  9.749,40  |
-|Limpieza           | 19.200,00  |
-|Administración     | 24.630,00  |
-|Mant. de piscina   |  4.800,00  |
+|Gestión 2023                     |Monto       |
+|---------------------------------|------------|
+|Saguapac                         | 39.025,80  |
+|CRE                              | 13.933,30  |
+|Internet                         |  1.144,00  |
+|Seguridad                        | 52.517,40  |
+|Interlogi                        |  9.749,40  |
+|Limpieza                         | 19.200,00  |
+|Administración                   | 24.630,00  |
+|Mantenimiento de la piscina      |  4.800,00  |
+|Gastos mantenimiento y caja chica| 24.581,22  |
 
 
 ## Estado actual
