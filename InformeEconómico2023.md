@@ -1,5 +1,8 @@
 # Informe económico 2023
 
+![algo](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/72d75d7e-5056-489e-8a53-87778ed4c32a)
+
+
 ## Deudas
 > Son las moras de lo pagos de las expensas
 
