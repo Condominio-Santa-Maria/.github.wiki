@@ -30,7 +30,7 @@
 |CRE                              | 13.933,30       |
 |Internet                         |  1.144,00       |
 |Seguridad                        | 52.517,40       |
-|Interlogi                        | 10.022,24       |
+|Interlogi                        | 10.022,40       |
 |Limpieza                         | 19.200,00       |
 |Administración                   | 24.630,00       |
 |Mantenimiento de la piscina      |  4.800,00       |
