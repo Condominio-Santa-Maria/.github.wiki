@@ -1,4 +1,4 @@
-| Fecha de pago | N° factura | Mes          | Monto    | Total cancelado |
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
 |               |            | Diciembre    |          |                 |
 |               |            | Noviembre    |          |                 |
