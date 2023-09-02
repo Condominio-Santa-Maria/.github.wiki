@@ -33,8 +33,8 @@
 |Interlogi                        |  9.749.40       |
 |Limpieza                         | 19.200,00       |
 |Administración                   | 24.630,00       |
-|Mantenimiento de la piscina      |  8.949,00       |
-|Gastos mantenimiento y caja chica| 20.107,07       |
+|Mantenimiento de la piscina      |  9.549,00       |
+|Gastos mantenimiento y caja chica| 19.507,07       |
 
 
 ## Estado actual
