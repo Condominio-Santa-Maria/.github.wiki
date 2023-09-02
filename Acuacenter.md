@@ -18,14 +18,19 @@ Se realizó un documento privado sobre la compra de instrumentos de la piscina y
 
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle
-|---------------|------------|-------------|-----------|-----------------|------------------------|
-| 12/6/2023     | 6161       | Junio       |   412,50  |  4.149,00       |4to pago kit de limpieza|
-| 12/6/2023     | 6190       | Junio       |   416,50  |  3.736,50       |5to pago arreglo skimmer|
-| 09/5/2023     | 6176       | Mayo        |   412,50  |  3.320,00       |3er pago kit de limpieza|
-| 09/5/2023     | 6175       | Mayo        |   416,50  |  2.907,50       |5to pago arreglo skimmer|
-| 15/4/2023     | 6164       | Abril       |   412,50  |  2.491,00       |2do pago kit de limpieza|
-| 15/4/2023     | 6163       | Abril       |   416,50  |  2.078,50       |4to pago arreglo skimmer|
-| 09/3/2023     | 6145       | Marzo       |   412,50  |  1.662,00       |1er pago kit de limpieza|
-| 09/3/2023     | 6144       | Marzo       |   416,50  |  1.249,50       |3er pago arreglo skimmer|
-| 01/2/2023     | 6110       | Febrero     |   416,50  |    833,00       |2do pago arreglo skimmer|
-| 31/1/2023     | 6106       | Enero       |   416,50  |    416,50       |1er pago arreglo skimmer|
+|---------------|------------|-------------|-----------|-----------------|----------------------------|
+| 12/6/2023     | 6161       | Junio       |   412,50  |  4.149,00       |4to pago kit de limpieza    |
+| 12/6/2023     | 6190       | Junio       |   416,50  |  3.736,50       |5to pago arreglo skimmer    |
+| 09/5/2023     | 6176       | Mayo        |   412,50  |  3.320,00       |3er pago kit de limpieza    |
+| 09/5/2023     | 6175       | Mayo        |   416,50  |  2.907,50       |5to pago arreglo skimmer    |
+| 15/4/2023     | 6164       | Abril       |   412,50  |  2.491,00       |2do pago kit de limpieza    |
+| 15/4/2023     | 6163       | Abril       |   416,50  |  2.078,50       |4to pago arreglo skimmer    |
+| 09/3/2023     | 6145       | Marzo       |   412,50  |  1.662,00       |1er pago kit de limpieza    |
+| 09/3/2023     | 6144       | Marzo       |   416,50  |  1.249,50       |3er pago arreglo skimmer    |
+| 01/2/2023     | 6110       | Febrero     |   416,50  |    833,00       |2do pago arreglo skimmer    |
+| 31/1/2023     | 6106       | Enero       |   416,50  |    416,50       |1er pago arreglo skimmer    |
+| 05/12/2022    | 6073       | Diciembre/22|   500,00  |                 |Elevación de base de motor  |
+| 05/12/2022    | 6072       | Diciembre/22| 2.100,00  |                 |compra de motor para piscina|
+
+
+
