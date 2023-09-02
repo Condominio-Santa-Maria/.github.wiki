@@ -13,7 +13,10 @@
 | 09/3/2023     | 6143       | Febrero     |   600,00  |  1.800,00       |
 | 01/2/2023     | 6108       | Enero       |   600,00  |  1.200,00       |
 | 27/1/2023     | 6101       | Diciembre/22|   600,00  |    600,00       |
+
 Se realizó un documento privado sobre la compra de instrumentos de la piscina y el arreglo del skimmer, debido a la filtración que tiene la piscina. Se está realizando mediante un crédito de 6 meses de pago.
+
+
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle
 |---------------|------------|-------------|-----------|-----------------|------------------------|
 | 12/6/2023     | 6161       | Junio       |   412,50  |  4.149,00       |3er pago kit de limpieza|
