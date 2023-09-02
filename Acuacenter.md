@@ -19,7 +19,7 @@ Se realizó un documento privado sobre la compra de instrumentos de la piscina y
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle
 |---------------|------------|-------------|-----------|-----------------|------------------------|
-| 12/6/2023     | 6161       | Junio       |   412,50  |  4.149,00       |3er pago kit de limpieza|
+| 12/6/2023     | 6161       | Junio       |   412,50  |  4.149,00       |4to pago kit de limpieza|
 | 12/6/2023     | 6190       | Junio       |   416,50  |  3.736,50       |5to pago arreglo skimmer|
 | 09/5/2023     | 6176       | Mayo        |   412,50  |  3.320,00       |3er pago kit de limpieza|
 | 09/5/2023     | 6175       | Mayo        |   416,50  |  2.907,50       |5to pago arreglo skimmer|
