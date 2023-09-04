@@ -13,3 +13,11 @@
 | 7/3/2023      | 5489       | Febrero      | 1.252,80 |  3.758,40       |
 | 7/2/2023      | 5489       | Enero        | 1.252,80 |  2.505,60       |
 | 4/1/2023      | 4550       | Diciembre/22 | 1.252,80 |  1.252,80       |
+
+Reparaciones, mantenimiento de elevadores
+
+| Fecha de pago | N° factura | Mes      | Monto     | Total cancelado |Detalle
+|---------------|------------|----------|-----------|-----------------|----------------------------|
+| 21/8/2023     | 1939       | Agosto   | 1.470,67  |  3.101,65       |Ascensor A cambio de 12 ruedas excéntricas y un sujata cable|
+| 08/3/2023     | 6251       | Marzo    |   160,31  |    160,31       |Ascensor B cambio puente de serie y contacto de serie|
+
