@@ -31,10 +31,10 @@
 |Internet                         |  1.144,00       |
 |Portería                         | 55.177,40       |
 |Interlogi                        | 13.124,05       |
-|Limpieza                         | 19.200,00       |
+|Limpieza                         | 21.721,15       |
 |Administración                   | 24.630,00       |
 |Mantenimiento de la piscina      |  9.549,00       |
-|Gastos mantenimiento y caja chica| 16.678,42       |
+|Gastos mantenimiento y caja chica| 14.157,27       |
 
 
 ## Estado actual
