@@ -4,6 +4,7 @@
 |               |            | Noviembre    |          |                 |                  |
 |               |            | Octubre      |          |                 |                  |
 |               |            | Septiembre   |          |                 |                  |
+|               |            | Agosto       |          |                 |                  |
 | 02/8/2023     | 184        | Julio        | 1.838,70 | 52.517.40       |  Santos Cardenas |
 | 02/8/2023     | 183        | Julio        | 1.838,70 | 50.678,70       |  Vicente Castillo|
 | 12/7/2023     | 44         | Julio        | 2.640,00 | 48.840,00       |  Excalibur       |
