@@ -34,7 +34,8 @@
 |Limpieza                         | 21.721,15       |
 |Administración                   | 24.630,00       |
 |Mantenimiento de la piscina      |  9.549,00       |
-|Gastos mantenimiento y caja chica| 14.157,27       |
+|Mantenimiento de jardinería      |  1.240,00       |
+|Gastos mantenimiento y caja chica| 12.917,27       |
 
 
 ## Estado actual
