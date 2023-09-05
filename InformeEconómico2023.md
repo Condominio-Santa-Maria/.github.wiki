@@ -7,7 +7,7 @@
 
 |Detalle          |Monto     |
 |-----------------|----------|
-|Gestión 2023     |27.900,00 |
+|Gestión 2023     |27.300,00 |
 |Gestión 2022     |35.000,00 |
 
 
@@ -16,9 +16,8 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|  **TOTAL**      |**218.241,17** |
 |Gestión 2023     |  195.292,34   |
-|Gestión 2022     |   22.948,83   |
+
 
 ## Gastos
 > Es el total gastado en la gestión actual
