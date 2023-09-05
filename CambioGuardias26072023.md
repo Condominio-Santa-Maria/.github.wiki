@@ -3,8 +3,6 @@
 
 ## Introducción
 
-![nit santos](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/a4ba84e8-2428-452a-9a77-0080ffadb173)
-
 
 El Condominio Santa Maria 1, siempre comprometido con la seguridad y bienestar de sus residentes, se enfrenta a un reto importante: la necesidad de cambiar su actual empresa de seguridad en un plazo de 72 horas, según solicitud de la policía, debido a que no está autorizada. Ante esta situación, surge una propuesta interesante por parte de uno de los residentes, Santos Cárdenas.
 
@@ -44,5 +42,7 @@ En caso de que Santos no logre establecer su empresa en el plazo acordado:
 2. **Evaluación y Selección**: Seleccionar la empresa que ofrezca las mejores condiciones en términos de precio, calidad y confiabilidad.
 
 ## Conclusión
+
+![nit santos](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/a4ba84e8-2428-452a-9a77-0080ffadb173)
 
 La seguridad del Condominio Santa Maria 1 es una prioridad. Por ello, se está tomando acción inmediata ante la solicitud de la policía. Con el apoyo y colaboración de todos los residentes, especialmente con iniciativas como la de Santos Cárdenas, se busca garantizar un entorno seguro y confiable para todos. A medida que se disponga de más información, se ajustarán las acciones y decisiones tomadas en este
