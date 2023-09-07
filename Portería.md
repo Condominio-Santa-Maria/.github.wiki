@@ -18,6 +18,16 @@
 
 *Excalibur presta servicios con dos guardias de seguridad. Cobra 3.300,00 bs por guardia y se les cancela aparte 360,00 bs por bono de alimentación para el guardia del turno día. Se finalizó el contrato el 12 de julio del 2023. Comenzando el contrato directo con los señores Vicente Castillo y Santos Cardenas por un lapso de 3 meses, dando plazo a Santos Cárdenas a formar su empresa de servicios de portería. Dicha empresa comenzará a prestar servicios al Condominio el 13 de octubre del presente año.
 
+Santos Cardenas solicito un prestamo de 2000 bs para sacar la licencia de funcionamiento y poder legalizar su empresa.
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |Nombre del Empresa|
+|---------------|------------|--------------|----------|-----------------|------------------|
+| 12/7/2023     | 36         | Julio        |   140,00 |  2.660,00       |  Excalibur       |
+| 01/7/2023     | 36         | Junio        |   360,00 |  2.520,00       |  Excalibur       |
+| 01/6/2023     | 29         | Mayo         |   360,00 |  2.160,00       |  Excalibur       |
+| 01/5/2023     | 28         | Abril        |   360,00 |  1.800,00       |  Excalibur       |
+
+
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |Nombre del Empresa|
 |---------------|------------|--------------|----------|-----------------|------------------|
 | 12/7/2023     | 36         | Julio        |   140,00 |  2.660,00       |  Excalibur       |
