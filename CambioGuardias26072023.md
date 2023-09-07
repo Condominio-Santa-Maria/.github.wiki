@@ -3,6 +3,8 @@
 
 ## Introducción
 
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/8989c595-ef78-48c7-9233-fede3aa8bc0e)
+
 
 El Condominio Santa Maria 1, siempre comprometido con la seguridad y bienestar de sus residentes, se enfrenta a un reto importante: la necesidad de cambiar su actual empresa de seguridad en un plazo de 72 horas, según solicitud de la policía, debido a que no está autorizada. Ante esta situación, surge una propuesta interesante por parte de uno de los residentes, Santos Cárdenas.
 
