@@ -17,12 +17,6 @@ Gastos de mantenimiento
 |                |          | Diciembre |           |               |                 | 
 |                |          | Noviembre |           |               |
 |                |          | Octubre   |           |               |
-|                |          | Septiembre|           |               |
-|                |          | Agosto    |           |               |
-|                |          | Julio     |           |               |
-|                |          | Junio     |           |               |
-|                |          | Mayo      |           |               |
-|                |          | Abril     |           |               |
-|                |          | Febrero   |    350,00 |               |Compra de flore, tierra negra y abono|
-|                |  109     | Enero     |    410,00 |               |compra de 1 cubo de tierra negra y 14m2 de grama|
-|                |  110     | Enero     |    300,00 |               |Compra de 16m2 de grama y 4 bolsas de tierra negra|
+|                |          | Septiembre|    495,00 |  1.205,00     |Compra de plantas, 1 bolsa tierra negra bs 20 y 3 abonos bs 15 c/u; 2 inturias a 40bs c/u; 1 hortencia 20 bs;  1 jazmín rosa bs 40; 3 santa ritas 40 bs c/u; 5 ixoras a 10 bs c/u; 2 helechos a 25 bs c/u; 6 coleos a 3x10; 4 ave del paraíso a 5 c/u;  3 geraneos 10 c/u|
+|                |  109     | Enero     |    410,00 |   710,00      |compra de 1 cubo de tierra negra y 14m2 de grama|
+|                |  110     | Enero     |    300,00 |   300,00      |Compra de 16m2 de grama y 4 bolsas de tierra negra|
