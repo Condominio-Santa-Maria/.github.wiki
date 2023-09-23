@@ -9,3 +9,7 @@
 ![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/8ad9f17a-b4ae-4da1-a828-a52fe884d6a0)
 
 Se solicita presupuesto para el arreglo de la pared trasera del edificio,planta baja.
+
+### Cotización
+
+- El directorio queda a la espera de la cotización para resolver el problema. 
