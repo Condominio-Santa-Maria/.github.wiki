@@ -30,7 +30,7 @@
 |Internet                         |  1.287,00       |
 |Portería                         | 58.017,40       |
 |Interlogi                        | 14.077,14       |
-|Limpieza                         | 21.721,15       |
+|Limpieza                         | 26.488,75       |
 |Administración                   | 24.630,00       |
 |Mantenimiento de la piscina      |  9.549,00       |
 |Mantenimiento de jardinería      |  1.240,00       |
