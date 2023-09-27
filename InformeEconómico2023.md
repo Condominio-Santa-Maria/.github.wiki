@@ -24,7 +24,7 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | **197.624,47**  |
+|    **TOTAL**                    | **219.243,03**  |
 |Saguapac                         | 49.603.60       |
 |CRE                              | 15.460.20       |
 |Internet                         |  1.287,00       |
@@ -32,9 +32,9 @@
 |Interlogi                        | 14.077,14       |
 |Limpieza                         | 26.488,75       |
 |Administración                   | 27.720,00       |
-|Mantenimiento de la piscina      |  9.549,00       |
+|Mantenimiento de la piscina      | 10.149,00       |
 |Mantenimiento de jardinería      |  1.240,00       |
-|Gastos mantenimiento y caja chica| 12.370,77       |
+|Gastos mantenimiento y caja chica| 15.199,94       |
 
 
 ## Estado actual
