@@ -31,7 +31,7 @@
 |Portería                         | 58.017,40       |
 |Interlogi                        | 14.077,14       |
 |Limpieza                         | 26.488,75       |
-|Administración                   | 24.630,00       |
+|Administración                   | 27.720,00       |
 |Mantenimiento de la piscina      |  9.549,00       |
 |Mantenimiento de jardinería      |  1.240,00       |
 |Gastos mantenimiento y caja chica| 12.370,77       |
