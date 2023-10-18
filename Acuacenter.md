@@ -1,18 +1,18 @@
-| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
-|---------------|------------|-------------|-----------|-----------------|
-|               |            | Diciembre   |           |                 |
-|               |            | Noviembre   |           |                 |
-|               |            | Octubre     |           |                 |
-|               |            | Septiembre  |           |                 |
-| 01/9/2023     | 6233       | Agosto      |   600,00  |  5,400,00       |
-| 08/8/2023     | 6222       | Julio       |   600,00  |  4.800,00       |
-| 01/7/2023     | 6213       | Junio       |   600,00  |  4.200,00       |
-| 12/6/2023     | 6189       | Mayo        |   600,00  |  3.600,00       |
-| 09/5/2023     | 6174       | Abril       |   600,00  |  3.000,00       |
-| 15/4/2023     | 6162       | Marzo       |   600,00  |  2.400,00       |
-| 09/3/2023     | 6143       | Febrero     |   600,00  |  1.800,00       |
-| 01/2/2023     | 6108       | Enero       |   600,00  |  1.200,00       |
-| 27/1/2023     | 6101       | Diciembre/22|   600,00  |    600,00       |
+| Fecha de pago  | N° factura | Mes         | Monto     | Total cancelado |
+|----------------|------------|-------------|-----------|-----------------|
+|                |            | Diciembre   |           |                 |
+|                |            | Noviembre   |           |                 |
+|                |            | Octubre     |           |                 |
+| 02/10/2023     | 6237       | Septiembre  |   600,00  |  6.000,00       |
+| 01/09/2023     | 6233       | Agosto      |   600,00  |  5,400,00       |
+| 08/08/2023     | 6222       | Julio       |   600,00  |  4.800,00       |
+| 01/07/2023     | 6213       | Junio       |   600,00  |  4.200,00       |
+| 12/06/2023     | 6189       | Mayo        |   600,00  |  3.600,00       |
+| 09/05/2023     | 6174       | Abril       |   600,00  |  3.000,00       |
+| 15/04/2023     | 6162       | Marzo       |   600,00  |  2.400,00       |
+| 09/03/2023     | 6143       | Febrero     |   600,00  |  1.800,00       |
+| 01/02/2023     | 6108       | Enero       |   600,00  |  1.200,00       |
+| 27/01/2023     | 6101       | Diciembre/22|   600,00  |    600,00       |
 
 Se realizó un documento privado sobre la compra de instrumentos de la piscina y el arreglo del skimmer, debido a la filtración que tiene la piscina. Se está realizando mediante un crédito de 6 meses de pago.
 
