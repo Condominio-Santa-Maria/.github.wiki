@@ -1,4 +1,5 @@
 # Perfil Apto 303
+- (Con compromiso de pago)
 Departamento en mora
 - Propietaria: Ana Gloria Ponce de León
 - Celular: +591 78413135
