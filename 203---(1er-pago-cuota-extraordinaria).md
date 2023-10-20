@@ -49,6 +49,6 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
-|2023         |           | Bs. 350.00| Bs.    0.00  |             |
+|    2023     | 06/10/23  | Bs. 348.00| Bs.  348.00  |    293      |
 
 ### Multas sin multas
