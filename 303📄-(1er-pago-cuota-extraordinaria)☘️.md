@@ -18,7 +18,7 @@ Departamento en mora
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0.00|             |
 |             | Noviembre |    Bs.   0.00|             |
-|             | Octubre   |    Bs.   0.00|             |
+| 16/10/23    | Octubre   |    Bs. 650.00|  306        |
 |             | Septiembre|    Bs.   0.00|             |
 |             | Agosto    |    Bs.   0.00|             |
 |             | Julio     |    Bs.   0.00|             |
@@ -27,7 +27,7 @@ Departamento en mora
 |             | Abril     |    Bs.   0.00|             |
 |             | Marzo     |    Bs.   0.00|             |
 |             | Febrero   |    Bs.   0.00|             |
-| 22/04/23    | Enero     |    Bs. 700.00| 101         |
+| 22/04/23    | Enero     |    Bs. 700.00|  101        |
 #### Gestión 2022
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
@@ -47,5 +47,5 @@ Departamento en mora
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
-|2023         |           | Bs. 350.00| Bs.    0.00  |             |
+|   2023      | 16/10/23  | Bs. 350.00| Bs.  350.00  |  306        |
 ### Multas sin multas
