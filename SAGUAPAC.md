@@ -1,3 +1,8 @@
+
+![download](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/ffcb77c0-9f3d-48e5-bd1f-468f8390408e)
+
+SAGUAPAC es un Cooperativa de servicio de agua potable y saneamiento básico, sin fines de lucro, que presta sus servicios en la ciudad de Santa Cruz de la Sierra
+
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
 |               |            | Diciembre   |           |                 |
