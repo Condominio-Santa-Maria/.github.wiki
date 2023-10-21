@@ -25,7 +25,7 @@
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
 |    **TOTAL**                    | **219.243,03**  |
-|[Saguapac](.github/wiki/SAGUAPAC)| 49.603.60       |
+|[Saguapac](SAGUAPAC)| 49.603.60       |
 |CRE                              | 15.460.20       |
 |Internet                         |  1.287,00       |
 |Portería                         | 58.017,40       |
