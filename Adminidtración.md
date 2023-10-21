@@ -15,7 +15,7 @@
 | 03/01/2023    | 105        | Diciembre/22 | 3.000,00 |  3.000,00       |
 
 
-| Detalle de gastos administrativos| | Monto    | Total gastos |
+| Detalle de gastos administrativos|   Monto    | Total gastos |
 |----------------------------------|------------|--------------|
 | Compra de material de escritorio |     399,40 |     2.094,40 |
 | Gastos juicio Herland            |     510,00 |     1.695,00 |
