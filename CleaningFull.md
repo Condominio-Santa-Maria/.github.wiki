@@ -1,20 +1,20 @@
-| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
-|---------------|------------|--------------|----------|-----------------|
-|               |            | Diciembre    |          |                 |
-|               |            | Noviembre    |          |                 |
-|               |            | Octubre      |          |                 |
-| 14/10/2023    | 227        | Octubre      |   880,00 | 24.880,00       |
-| 02/10/2023    | 216        | Septiembre   |   320,00 | 24.560,00       |
-| 04/10/2023    | 214        | Septiembre   | 2.080,00 | 23.680,00       |
-| 01/09/2023    | 193        | Agosto       | 2.400,00 | 21.600,00       |
-| 02/08/2023    | 187        | Julio        | 2.400,00 | 16.800,00       |
-| 03/07/2023    | 172        | Junio        | 2.400,00 | 16.800,00       |
-| 01/06/2023    | 163        | Mayo         | 2.400,00 | 14.400,00       |
-| 02/05/2023    | 145        | Abril        | 2.400,00 | 12.000,00       |
-| 03/04/2023    | 136        | Marzo        | 2.400,00 |  9.600,00       |
-| 02/03/2023    | 126        | Febrero      | 2.400,00 |  7.200,00       |
-| 01/02/2023    | 120        | Enero        | 2.400,00 |  4.800,00       |
-| 03/01/2023    | 104        | Diciembre/22 | 2.400,00 |  2.400,00       |
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
+|---------------|------------|--------------|----------|-----------------|----------------------|
+|               |            | Diciembre    |          |                 |                      |
+|               |            | Noviembre    |          |                 |                      |
+|               |            | Octubre      |          |                 |                      |
+| 14/10/2023    | 227        | Octubre      |   880,00 | 24.880,00       | Josefa Lino          |
+| 02/10/2023    | 216        | Septiembre   |   320,00 | 24.560,00       | Josefa Lino          |
+| 04/10/2023    | 214        | Septiembre   | 2.080,00 | 23.680,00       | Alejandra Rodrigues  |
+| 01/09/2023    | 193        | Agosto       | 2.400,00 | 21.600,00       | Alejandra Rodrigues  |
+| 02/08/2023    | 187        | Julio        | 2.400,00 | 16.800,00       | Alejandra Rodrigues  |
+| 03/07/2023    | 172        | Junio        | 2.400,00 | 16.800,00       | Alejandra Rodrigues  |
+| 01/06/2023    | 163        | Mayo         | 2.400,00 | 14.400,00       | Alejandra Rodrigues  |
+| 02/05/2023    | 145        | Abril        | 2.400,00 | 12.000,00       | Alejandra Rodrigues  |
+| 03/04/2023    | 136        | Marzo        | 2.400,00 |  9.600,00       | Alejandra Rodrigues  |
+| 02/03/2023    | 126        | Febrero      | 2.400,00 |  7.200,00       | Alejandra Rodrigues  |
+| 01/02/2023    | 120        | Enero        | 2.400,00 |  4.800,00       | Alejandra Rodrigues  |
+| 03/01/2023    | 104        | Diciembre/22 | 2.400,00 |  2.400,00       | Alejandra Rodrigues  |
 
 Compras de material de limpieza
 
