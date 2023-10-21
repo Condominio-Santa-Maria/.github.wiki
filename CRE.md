@@ -1,4 +1,4 @@
-![unnamed (1)](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/6a35f225-c736-4e9c-b6d6-9a95c1d2ec85)
+![cre-bolivia](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/7544ae72-c997-4cd5-8268-20a1ab457f94)
 
 
 
