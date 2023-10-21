@@ -20,6 +20,7 @@
 | 01/1/2023     | 08         | Diciembre/22 | 6.600,00 |  6.600,00       |  Excalibur       |
 
 * Gastos portería
+
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------|    
 |Compra de bidones de agua                        |     480,00 |    1.352,70   |
