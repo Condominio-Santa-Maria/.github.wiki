@@ -2,11 +2,13 @@
 |---------------|------------|--------------|----------|-----------------|------------------|
 |               |            | Diciembre    |          |                 |                  |
 |               |            | Noviembre    |          |                 |                  |
-|               |            | Octubre      |          |                 |                  |
-|               |            | Septiembre   |          |                 |                  |
-| 01/9/2023     | 196        | Agosto       | 2.500,00 | 58.017,40       |  Santos Cardenas |
+| 13/10/2023    | 224        | Octubre      | 1.258,00 | 66.033,40       |  Santos Cárdenas |
+| 13/10/2023    | 225        | Octubre      | 1.258,00 | 64.775,40       |  Vicente Castillo|
+| 02/10/2023    | 213        | Septiembre   | 2.500,00 | 63.517.40       |  Santos Cárdenas |
+| 02/10/2023    | 214        | Septiembre   | 3.000,00 | 60.017,40       |  Vicente Castillo|
+| 01/9/2023     | 196        | Agosto       | 2.500,00 | 58.017,40       |  Santos Cárdenas |
 | 01/9/2023     | 195        | Agosto       | 3.000,00 | 55.517,40       |  Vicente Castillo|
-| 02/8/2023     | 184        | Julio        | 1.838,70 | 52.517.40       |  Santos Cardenas |
+| 02/8/2023     | 184        | Julio        | 1.838,70 | 52.517.40       |  Santos Cárdenas |
 | 02/8/2023     | 183        | Julio        | 1.838,70 | 50.678,70       |  Vicente Castillo|
 | 12/7/2023     | 44         | Julio        | 2.640,00 | 48.840,00       |  Excalibur       |
 | 01/7/2023     | 32         | Junio        | 6.600,00 | 46.200,00       |  Excalibur       |
@@ -17,16 +19,26 @@
 | 01/2/2023     | 09         | Enero        | 6.600,00 | 13.200,00       |  Excalibur       |
 | 01/1/2023     | 08         | Diciembre/22 | 6.600,00 |  6.600,00       |  Excalibur       |
 
+* Gastos portería
+|                    Detalle                      |  Monto     | Total gastado |
+|-------------------------------------------------|------------|---------------|    
+|Compra de bidones de agua                        |     480,00 |    1.352,70   |
+|Compra de tarjetas de Entel                      |      43,00 |      872,70   |
+|Aparato eléctrico para los mosquitos y pastillas |      64,70 |      829,70   |
+|Compra de un celular para la portería            |     615,00 |      765,00   |
+|Arreglo de la silla para la portería             |     150,00 |      150,00   |
+
+
 *Excalibur presta servicios con dos guardias de seguridad. Cobra 3.300,00 bs por guardia y se les cancela aparte 360,00 bs por bono de alimentación para el guardia del turno día. Se finalizó el contrato el 12 de julio del 2023. Comenzando el contrato directo con los señores Vicente Castillo y Santos Cardenas por un lapso de 3 meses, dando plazo a Santos Cárdenas a formar su empresa de servicios de portería. Dicha empresa comenzará a prestar servicios al Condominio el 13 de octubre del presente año.
 
-Santos Cardenas solicito un prestamo de 2000 bs para sacar la licencia de funcionamiento y poder legalizar su empresa. Santos recibe un salario de 3.000,00 bs mensuales hasta el 12 de octubre, ya luego entran como empresa de servicios de portería y se le descontará del pago de la empresa.
+Santos Cárdenas solicito un préstamo de 2000 bs para sacar la licencia de funcionamiento y poder legalizar su empresa. Santos recibe un salario de 3.000,00 bs mensuales hasta el 12 de octubre, ya luego entran como empresa de servicios de  gGy se le descontará del pago de la empresa.
 
-| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |Nombre del Empresa|    Detalle        |
-|---------------|------------|--------------|----------|-----------------|------------------|-------------------|
-|               |            | diciembre    |     0,00 |                 |  Santos Cardenas |                   |
-|               |            | noviembre    |     0,00 |                 |  Santos Cardenas |                   |
-|               |            | octubre      |     0,00 |                 |  Santos Cardenas |                   |
-| 01/9/2023     | 196        | septiembre   |   500,00 |    500,00       |  Santos Cardenas | 1er pago prestamo |
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |Nombre del Empresa|          Detalle           |
+|---------------|------------|--------------|----------|-----------------|------------------|----------------------------|
+|               |            | diciembre    |     0,00 |                 |  Santos Cárdenas |                            |
+|               |            | noviembre    |     0,00 |                 |  Santos Cárdenas |                            |
+| 02/10/2023    | 213        | octubre      |   500,00 |  1.000,00       |  Santos Cárdenas | 2do descuento por préstamo |
+| 01/9/2023     | 196        | septiembre   |   500,00 |    500,00       |  Santos Cárdenas | 1er descuento por préstamo |
 
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |Nombre del Empresa|
