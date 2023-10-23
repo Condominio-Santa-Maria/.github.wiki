@@ -45,9 +45,13 @@
 |Saldo mes anterior       | 19.967,38    |
 |Saldo en efectivo        |    555,40    |
 |Expensas octubre         | 21.700,00    |
-|Cuota extraordinaria     |  3.498,00    |  45.720,78 |
-|Egresos octubre                         | -26.305,20 |
-|                              Total Bs.     19.330,18|
+|Cuota extraordinaria     |  3.498,00    | 
+|Total recaudado          | 45.720,78    |
+|Egresos octubre          |-26.305,20    | 
+|             Total Bs.   |  19.330,18   |
+
+*Saldo en cuenta bancaria
+
 |Saldo en banco octubre   | 18.860,18    |
 |SALDO en efectivo        |    470,20    |
 |    **TOTAL**            |**19.330,18** |
