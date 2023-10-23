@@ -50,8 +50,10 @@
 |Egresos octubre          |-26.305,20    | 
 |             Total Bs.   |  19.330,18   |
 
-*Saldo en cuenta bancaria
 
+*Saldo en cuenta bancaria
+|Detalle                  |Monto         |
+|-------------------------|--------------|
 |Saldo en banco octubre   | 18.860,18    |
 |SALDO en efectivo        |    470,20    |
 |    **TOTAL**            |**19.330,18** |
