@@ -19,6 +19,13 @@
 |Gestión 2023     |  236.027,00   |
 
 
+> Total recaudado de la cuota extraordinaria
+
+|Detalle          |Monto          |
+|-----------------|---------------|
+|Gestión 2023     |    4.198,00   |
+
+
 ## Gastos
 > Es el total gastado en la gestión actual
 
