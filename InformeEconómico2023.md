@@ -24,17 +24,17 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | **219.243,03**  |
-|[Saguapac](SAGUAPAC)             | 55.337,50       |
-|CRE                              | 15.460.20       |
-|Internet                         |  1.287,00       |
-|Portería                         | 58.017,40       |
-|Interlogi                        | 14.077,14       |
-|Limpieza                         | 26.488,75       |
-|Administración                   | 27.720,00       |
-|Mantenimiento de la piscina      | 10.149,00       |
-|Mantenimiento de jardinería      |  1.240,00       |
-|Gastos mantenimiento y caja chica| 15.199,94       |
+|    **TOTAL**                    | **243.594,45**  |
+|[SAGUAPAC](SAGUAPAC)             | 55.338,20       |
+|CRE                              | 17.149,50       |
+|Internet                         |  1.430,00       |
+|Portería                         | 69.646,10       |
+|Interlogi                        | 15.329,90       |
+|Limpieza                         | 28.130,35       |
+|Administración                   | 32.904,40       |
+|Mantenimiento de la piscina      | 10.749,00       |
+|Mantenimiento de jardinería      |  1.374,00       |
+|Gastos mantenimiento edificio    | 11.543,00       |
 
 
 ## Estado actual
@@ -42,10 +42,11 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo mes anterior       | 20.202,21    |
-|Expensas agosto          | 23.970,64    |
-|Egresos agosto           | 23.552.51    |
-|Saldo en banco agosto    | 20.620,34    |
+|Saldo mes anterior       | 19.967,38    |
+|Saldo en efectivo        |    555,40    |
+|Expensas octubre         | 20.800,00    |
+|Egresos octubre          | 23.552.51    |
+|Saldo en banco octubre   | 20.620,34    |
 |SALDO en efectivo        |       0,0    |
 |    **TOTAL**            |**20.620,34** |
 _________________________________________________________________________
