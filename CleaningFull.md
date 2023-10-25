@@ -41,3 +41,10 @@ Compras de material de limpieza
 | 07/02/2023    | 45837      | Febrero      |   304,30 |      615.05     |
 | 04/01/2023    | 4311       | Enero        |   310,75 |      310,75     |
 
+
+*Contrato
+![Contrato de limpieza](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0c2b6d47-8e11-4b51-9918-5541f499a07a)
+![Contrato de limpieza 2](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/da03cc69-25c7-411e-879c-3d799dc59f11)
+![Contrato de limpieza 3](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/9546e7ca-fa9b-4cc7-9509-58925d77f444)
+
+
