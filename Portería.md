@@ -55,14 +55,31 @@ Santos Cárdenas solicito un préstamo de 2000 bs para sacar la licencia de func
 
 * Inventario portería
 
-| Detalle | Cantidad  |
-|---------------|------------|
-| Tablero para llaves              |    1        |
-|                                  |             |
-|                                  |             |
-|                                  |             |
-|                                  |             |
-
+|            Detalle               | Cantidad |
+|----------------------------------|----------|
+| Tablero para llaves              |    1     |
+| Llave del departamento 902       |    1     |
+| Llave del depósito de limpieza   |    1     |
+| Llave de la bomba de la piscina  |    1     |
+| Llaves de los ascensores         |    2     |
+| Llave de la puerta del salón     |    2     |
+| Llave de la terraza              |    1     |
+| Candados con sus llaves garaje   |    7     |
+| Material de escritorio           |          |
+| Saca grapas, perforador y engrapadora, caja con clips |  1c/u    |
+| Teléfono celular de porteria y su cargador |  1       |
+| Tabla porta papel en mal estado  |    1     |
+| Pantalla para monitorear camaras |    1     |
+| Reloj de pared en mal estado     |    1     |
+| Sillas                           |    2     |
+| Basurero                         |    1     |
+| Equipo bidón de agua             |    1     |
+| Mesa de madera para el agua      |    1     |
+| Mueble porta vajilla             |    1     |
+| Intercomunicador que no funciona |    1     |
+| Jarra electrica                  |    1     |
+| Ventilador de pared              |    1     |
+| Tijera podadora mango de madera Truper|    1    |
 
 * Contrato
 ![contrato de porteria 1](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/9f4cb93f-d95b-47ee-be47-dfeff3609e99)
