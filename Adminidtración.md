@@ -27,19 +27,24 @@
 
 
 * Inventario
-| Detalle de gastos administrativos|
-|----------------------------------|
-|                                  |
-|                                  |
-|                                  |
-|                                  |
-|                                  |
-|                                  |
-|                                  |
-|                                  |
-|                                  |
-|                                  |
-
-
-
-
+|                  Detalle                    |
+|---------------------------------------------|
+| Un Monitor de pantalla para computadora LG  |
+| Un teclado y un mouse                       |
+| Un CPU para computadora                     |
+| Una impresora Cannon G2110                  |
+| Un monitor de pantalla Sure para las cámaras|
+| Un dvr para la cámaras y mouse              |
+| Equipo de internet Entel                    |
+| Una K´ARCHER                                |
+| Documentación del condominio                |
+| Un escritorio de madera                     |
+| Una mesita de melamina para la impresora y el CPU|
+| Material de escritorio Engrapadora, desengrapadora, perforadora, porta Clips, binder clips, porta lapices, tijera, caja de grapas, mouse nuevo, auriculares, regla|
+| Mueble plastico de 4 niveles para la documentación|
+| 4 luces medianas                           |
+| 3 sensores de movimiento                   |
+| Un balde de pintura arena                  |
+| 5 talonarios de egreso  (251 al 451)       |
+| 13 talonarios de ingreso (351 al 1000)     |
+| Árbol de navidad, bolitas y adornos, luces |
