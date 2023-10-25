@@ -27,6 +27,7 @@
 
 
 * Inventario
+
 |                  Detalle                    |
 |---------------------------------------------|
 | Un Monitor de pantalla para computadora LG  |
