@@ -53,6 +53,17 @@ Santos Cárdenas solicito un préstamo de 2000 bs para sacar la licencia de func
 | 01/2/2023     | 55546      | Enero        |   360,00 |    720,00       |  Excalibur       |
 | 01/1/2023     | 55543      | Diciembre/22 |   360,00 |    360,00       |  Excalibur       |
 
+* Inventario portería
+
+| Detalle | Cantidad  |
+|---------------|------------|
+| Tablero para llaves              |    1        |
+|                                  |             |
+|                                  |             |
+|                                  |             |
+|                                  |             |
+
+
 * Contrato
 ![contrato de porteria 1](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/9f4cb93f-d95b-47ee-be47-dfeff3609e99)
 ![contrato de porteria 2](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/619e8fbd-4bf8-46a4-a0bc-5492417307c9)
