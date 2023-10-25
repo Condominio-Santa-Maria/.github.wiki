@@ -24,3 +24,20 @@
 | Arreglo movilidad Oscar Leaño    |     700,00 |       900,00 |
 | Pago abogado contrato guardias   |     200,00 |       200,00 |
 | Personería jurídica (G'2022)     |   2.000,00 |              |
+
+
+* Inventario
+| Detalle de gastos administrativos|
+|----------------------------------|
+|                                  |
+|                                  |
+|                                  |
+|                                  |
+|                                  |
+|                                  |
+|                                  |
+|                                  |
+
+
+
+
