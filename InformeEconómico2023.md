@@ -16,7 +16,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2023     |  236.027,00   |
+|Gestión 2023     |  236.827,00   |
 
 
 > Total recaudado de la cuota extraordinaria
@@ -31,7 +31,7 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | **243.594,45**  |
+|    **TOTAL**                    | **247.132,39**  |
 |[SAGUAPAC](SAGUAPAC)             | 55.338,20       |
 |CRE                              | 17.149,50       |
 |Internet                         |  1.430,00       |
@@ -41,7 +41,7 @@
 |Administración                   | 32.904,40       |
 |Mantenimiento de la piscina      | 10.749,00       |
 |Mantenimiento de jardinería      |  1.374,00       |
-|Gastos mantenimiento edificio    | 11.543,00       |
+|Gastos mantenimiento edificio    | 1.5081,48       |
 
 
 ## Estado actual
@@ -51,19 +51,19 @@
 |-------------------------|--------------|
 |Saldo mes anterior       | 19.967,38    |
 |Saldo en efectivo        |    555,40    |
-|Expensas octubre         | 21.700,00    |
+|Expensas octubre         | 22.779,30    |
 |Cuota extraordinaria     |  3.498,00    | 
-|Total recaudado          | 45.720,78    |
-|Egresos octubre          |-26.305,20    | 
-|             Total Bs.   |  19.330,18   |
+|Total recaudado          | 46.800,08    |
+|Egresos octubre          |-26.860,60    | 
+|             Total Bs.   |  19.939,48   |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco octubre   | 18.860,18    |
-|Saldo en efectivo        |    470,20    |
-|    **TOTAL**            |**19.330,18** |
+|Saldo en banco octubre   | 19.939,48    |
+|Saldo en efectivo        |      0,00    |
+|    **TOTAL**            |**19.939,48** |
 _________________________________________________________________________
 
 
