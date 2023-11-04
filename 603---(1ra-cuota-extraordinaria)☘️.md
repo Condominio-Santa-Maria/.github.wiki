@@ -15,8 +15,8 @@
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0.00|             |
-|             | Noviembre |    Bs.   0.00|             |
-| 02/10/23    | Octubre   |    Bs.   0.00| 278         |
+| 03/11/23    | Noviembre |    Bs. 650.00| 323         |
+| 02/10/23    | Octubre   |    Bs. 650.00| 278         |
 | 02/09/23    | Septiembre|    Bs. 650.00| 248         |
 | 03/08/23    | Agosto    |    Bs. 650.00| 216         |
 | 03/07/23    | Julio     |    Bs. 650.00| 179         |
