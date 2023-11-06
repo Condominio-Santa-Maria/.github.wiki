@@ -42,7 +42,7 @@
 | Documentación del condominio                |        1 | 0,00 |
 | Escritorio de madera                        |        1 | 0,00 |
 | Mesita Melaminica para la impresora y CPU   |        1 | 0,00 |
-| Material de escritorio Engrapadora, desengrapadora, perforadora, porta Clips, binder clips, porta lapices, tijera, caja de grapas, mouse nuevo, auriculares, regla|        1 | Bs. 0.00 |
+| Material de escritorio Engrapadora, desengrapadora, perforadora, porta Clips, binder clips, porta lapices, tijera, caja de grapas, mouse nuevo, auriculares, regla|        1 | 0,00 |
 | Mueble plastico de 4 niveles para la documentación|        1 | 0,00 |
 | Luces medianas                              |        4 | 0,00 |
 | Sensores de movimiento                      |        3 | 0,00 |
