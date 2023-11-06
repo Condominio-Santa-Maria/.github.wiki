@@ -28,25 +28,25 @@
 
 ## Inventario
 
-|                  Detalle                    | Cantidad |
-|---------------------------------------------| -------- |
-| Monitor de pantalla para computadora LG     |        1 |
-| Teclado                                     |        1 |
-| Mouse                                       |        1 |
-| CPU para computadora                        |        1 |
-| Impresora Cannon G2110                      |        1 |
-| Monitor de pantalla Sure para las cámaras   |        1 |
-| Dvr para la cámaras y mouse                 |        1 | 
-| Equipo de internet Entel                    |        1 |
-| Lavadora K´ARCHER                           |        1 |
-| Documentación del condominio                |        1 |
-| Escritorio de madera                        |        1 |
-| Mesita Melaminica para la impresora y CPU   |        1 |
-| Material de escritorio Engrapadora, desengrapadora, perforadora, porta Clips, binder clips, porta lapices, tijera, caja de grapas, mouse nuevo, auriculares, regla|        1 |
-| Mueble plastico de 4 niveles para la documentación|        1 |
-| Luces medianas                              |        4 |
-| Sensores de movimiento                      |        3 |
-| Balde de pintura arena                      |        1 |
-| Talonarios de egreso  (251 al 451)          |        5 |
-| Talonarios de ingreso (351 al 1000)         |       13 |
-| Árbol de navidad, bolitas y adornos, luces  |        1 |
+|                  Detalle                    | Cantidad | Precio   |
+|---------------------------------------------| -------- |--------  |
+| Monitor de pantalla para computadora LG     |        1 | Bs. 0.00 |
+| Teclado                                     |        1 | Bs. 0.00 |
+| Mouse                                       |        1 | Bs. 0.00 |
+| CPU para computadora                        |        1 | Bs. 0.00 |
+| Impresora Cannon G2110                      |        1 | Bs. 0.00 |
+| Monitor de pantalla Sure para las cámaras   |        1 | Bs. 0.00 |
+| Dvr para la cámaras y mouse                 |        1 | Bs. 0.00 |
+| Equipo de internet Entel                    |        1 | Bs. 0.00 |
+| Lavadora K´ARCHER                           |        1 | Bs. 0.00 |
+| Documentación del condominio                |        1 | Bs. 0.00 |
+| Escritorio de madera                        |        1 | Bs. 0.00 |
+| Mesita Melaminica para la impresora y CPU   |        1 | Bs. 0.00 |
+| Material de escritorio Engrapadora, desengrapadora, perforadora, porta Clips, binder clips, porta lapices, tijera, caja de grapas, mouse nuevo, auriculares, regla|        1 | Bs. 0.00 |
+| Mueble plastico de 4 niveles para la documentación|        1 | Bs. 0.00 |
+| Luces medianas                              |        4 | Bs. 0.00 |
+| Sensores de movimiento                      |        3 | Bs. 0.00 |
+| Balde de pintura arena                      |        1 | Bs. 0.00 |
+| Talonarios de egreso  (251 al 451)          |        5 | Bs. 0.00 |
+| Talonarios de ingreso (351 al 1000)         |       13 | Bs. 0.00 |
+| Árbol de navidad, bolitas y adornos, luces  |        1 | Bs. 0.00 |
