@@ -14,7 +14,7 @@
 | 01/02/2023    | 121        | Enero        | 3.000,00 |  6.000,00       |
 | 03/01/2023    | 105        | Diciembre/22 | 3.000,00 |  3.000,00       |
 
-* Gastos administrativos
+## Gastos administrativos
 
 | Detalle de gastos administrativos|   Monto    | Total gastos |
 |----------------------------------|------------|--------------|
@@ -26,26 +26,27 @@
 | Personería jurídica (G'2022)     |   2.000,00 |              |
 
 
-* Inventario
+## Inventario
 
-|                  Detalle                    |
-|---------------------------------------------|
-| Un Monitor de pantalla para computadora LG  |
-| Un teclado y un mouse                       |
-| Un CPU para computadora                     |
-| Una impresora Cannon G2110                  |
-| Un monitor de pantalla Sure para las cámaras|
-| Un dvr para la cámaras y mouse              |
-| Equipo de internet Entel                    |
-| Una K´ARCHER                                |
-| Documentación del condominio                |
-| Un escritorio de madera                     |
-| Una mesita de melamina para la impresora y el CPU|
-| Material de escritorio Engrapadora, desengrapadora, perforadora, porta Clips, binder clips, porta lapices, tijera, caja de grapas, mouse nuevo, auriculares, regla|
-| Mueble plastico de 4 niveles para la documentación|
-| 4 luces medianas                           |
-| 3 sensores de movimiento                   |
-| Un balde de pintura arena                  |
-| 5 talonarios de egreso  (251 al 451)       |
-| 13 talonarios de ingreso (351 al 1000)     |
-| Árbol de navidad, bolitas y adornos, luces |
+|                  Detalle                    | Cantidad |
+|---------------------------------------------| -------- |
+| Monitor de pantalla para computadora LG     |        1 |
+| Teclado                                     |        1 |
+| Mouse                                       |        1 |
+| CPU para computadora                        |        1 |
+| Impresora Cannon G2110                      |        1 |
+| Monitor de pantalla Sure para las cámaras   |        1 |
+| Dvr para la cámaras y mouse                 |        1 | 
+| Equipo de internet Entel                    |        1 |
+| Lavadora K´ARCHER                           |        1 |
+| Documentación del condominio                |        1 |
+| Escritorio de madera                        |        1 |
+| Mesita Melaminica para la impresora y CPU   |        1 |
+| Material de escritorio Engrapadora, desengrapadora, perforadora, porta Clips, binder clips, porta lapices, tijera, caja de grapas, mouse nuevo, auriculares, regla|        1 |
+| Mueble plastico de 4 niveles para la documentación|        1 |
+| Luces medianas                              |        4 |
+| Sensores de movimiento                      |        3 |
+| Balde de pintura arena                      |        1 |
+| Talonarios de egreso  (251 al 451)          |        5 |
+| Talonarios de ingreso (351 al 1000)         |       13 |
+| Árbol de navidad, bolitas y adornos, luces  |        1 |
