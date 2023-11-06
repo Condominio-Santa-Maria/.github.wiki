@@ -1,3 +1,5 @@
+## Salario administrativo
+
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
 |               |            | Diciembre    |          |                 |
