@@ -1,2 +1,2 @@
-- [13/10/2023 (Asamblea Arreglo de facha)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea13102023)
+- [13/10/2023 (Asamblea 2 Arreglo de facha)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea13102023)
 - [26/07/2023 (Asamblea Pintado y Guardias)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea26072023)
