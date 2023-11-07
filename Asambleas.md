@@ -1,0 +1,1 @@
+- [26/07/2023 (Asamblea Pintado y Guardias)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea26072023)
