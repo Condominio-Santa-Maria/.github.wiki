@@ -16,6 +16,12 @@
 | 01/02/2023    | 121        | Enero        | 3.000,00 |  6.000,00       |
 | 03/01/2023    | 105        | Diciembre/22 | 3.000,00 |  3.000,00       |
 
+## Beneficios sociales
+
+| Fecha de pago | N° Recibo  |         Detalle            | Monto    | 
+|---------------|------------|----------------------------|----------|
+|  11/11/23     |  240       | Beneficios sociales G-2022 |  3.090,00| 
+
 ## Gastos administrativos
 
 | Detalle de gastos administrativos|   Monto    | Total gastos |
