@@ -14,8 +14,8 @@
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0.00|             |
-|             | Noviembre |    Bs.   0.00|             |
-| 21/10/23    | Octubre   |    Bs. 650.00| 310         |
+| 18/11/23    | Noviembre |    Bs. 500.00| 356         |
+| 21/10/23    | Octubre   |    Bs. 500.00| 310         |
 | 15/09/23    | Septiembre|    Bs. 650.00| 270         |
 | 21/08/23    | Agosto    |    Bs. 650.00| 241         |
 | 04/07/23    | Julio     |    Bs. 650.00| 188         |
@@ -44,5 +44,6 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|    2023     | 18/11/23  | Bs. 350.00| Bs.  700.00  |   357       |
 |    2023     | 21/10/23  | Bs. 350.00| Bs.  350.00  |   310       |
 ### Multas sin multas
