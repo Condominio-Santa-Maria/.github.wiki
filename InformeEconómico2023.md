@@ -38,7 +38,7 @@
 |Portería                         | 69.646,10       |
 |Interlogi                        | 15.329,90       |
 |Limpieza                         | 28.130,35       |
-|Administración                   | 32.904,40       |
+|Administración                   | 39.531.10       |
 |Mantenimiento de la piscina      | 10.749,00       |
 |Mantenimiento de jardinería      |  1.374,00       |
 |Gastos mantenimiento edificio    | 1.5081,48       |
