@@ -4,7 +4,7 @@
 |---------------|------------|--------------|----------|-----------------|
 |               |            | Diciembre    |          |                 |
 |               |            | Noviembre    |          |                 |
-|               |            | Octubre      |          |                 |
+| 01/11/2023    | 234        | Octubre      | 3.090,00 | 33.900,00       |
 | 02/10/2023    | 212        | Septiembre   | 3.090,00 | 30.810,00       |
 | 01/09/2023    | 194        | Agosto       | 3.090,00 | 27.720,00       |
 | 03/08/2023    | 188        | Julio        | 3.090,00 | 24.630,00       |
@@ -26,11 +26,11 @@
 
 | Detalle de gastos administrativos|   Monto    | Total gastos |
 |----------------------------------|------------|--------------|
-| Compra de material de escritorio |     399,40 |     2.094,40 |
-| Gastos juicio Herland            |     510,00 |     1.695,00 |
-| Gastos de transporte por compras |     285,00 |     1.185,00 |
-| Arreglo movilidad Oscar Leaño    |     700,00 |       900,00 |
-| Pago abogado contrato guardias   |     200,00 |       200,00 |
+| Compra de material de escritorio |     400,50 |     2.641,10 |
+| Gastos Abogados                  |     550,00 |     2.240,60 |
+| Gastos de transporte por compras |     795.90 |     1.690,70 |
+| Arreglo movilidad Oscar Leaño    |     700,00 |       894.70 |
+| Depósito saldo Caja Chica        |     194.70 |       194.70 |
 | Personería jurídica (G'2022)     |   2.000,00 |              |
 
 
