@@ -2,7 +2,7 @@
 |----------------|------------|-------------|-----------|-----------------|
 |                |            | Diciembre   |           |                 |
 |                |            | Noviembre   |           |                 |
-|                |            | Octubre     |           |                 |
+| 06/11/2023     | 6241       | Octubre     |   600,00  |  6.600,00       |
 | 02/10/2023     | 6237       | Septiembre  |   600,00  |  6.000,00       |
 | 01/09/2023     | 6233       | Agosto      |   600,00  |  5,400,00       |
 | 08/08/2023     | 6222       | Julio       |   600,00  |  4.800,00       |
@@ -19,6 +19,8 @@ Se realizó un documento privado sobre la compra de instrumentos de la piscina y
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle
 |---------------|------------|-------------|-----------|-----------------|----------------------------|
+|               |            | Diciembre   |     0,00  |      0,00       |                            |
+| 25/11/23      |            | Noviembre   | 1.500,00  |  6.249,00       |1er pago cambio e instalación de filtro de arena para la piscina|
 | 12/6/2023     | 6161       | Junio       |   412,50  |  4.749,00       |4to pago kit de limpieza    |
 | 12/6/2023     | 6190       | Junio       |   416,50  |  4.336,50       |5to pago arreglo skimmer    |
 | 09/5/2023     | 6176       | Mayo        |   412,50  |  3.920,00       |3er pago kit de limpieza    |
