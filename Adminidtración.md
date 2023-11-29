@@ -26,9 +26,9 @@
 
 | Detalle de gastos administrativos|   Monto    | Total gastos |
 |----------------------------------|------------|--------------|
-| Compra de material de escritorio |     400,50 |     2.641,10 |
-| Gastos Abogados                  |     550,00 |     2.240,60 |
-| Gastos de transporte por compras |     795.90 |     1.690,70 |
+| Gastos de transporte por compras |     793,00 |     2.706,20 |
+| Compra de material de escritorio |     468,50 |     1.913,20 |
+| Gastos Abogados                  |     550,00 |     1.444,70 |
 | Arreglo movilidad Oscar Leaño    |     700,00 |       894.70 |
 | Depósito saldo Caja Chica        |     194.70 |       194.70 |
 | Personería jurídica (G'2022)     |   2.000,00 |              |
