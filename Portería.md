@@ -1,7 +1,8 @@
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
 |               |            | Diciembre    |          |                 |                     |
-| 01/11/2023    | 42001      | Noviembre    | 3.832,00 | 69.865,40       |  CyP Multiservicios |
+|               |            | Noviembre    |          |                 |                     |
+| 01/11/2023    | 42001      | Octubre      | 3.832,00 | 69.865,40       |  CyP Multiservicios |
 | 13/10/2023    | 224        | Octubre      | 1.258,00 | 66.033,40       |  Santos Cárdenas    |
 | 13/10/2023    | 225        | Octubre      | 1.258,00 | 64.775,40       |  Vicente Castillo   |
 | 02/10/2023    | 213        | Septiembre   | 2.500,00 | 63.517.40       |  Santos Cárdenas    |
@@ -23,11 +24,10 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------|    
-|Compra de bidones de agua                        |     480,00 |    1.352,70   |
-|Compra de tarjetas de Entel                      |      43,00 |      872,70   |
-|Aparato eléctrico para los mosquitos y pastillas |      64,70 |      829,70   |
-|Compra de un celular para la portería            |     615,00 |      765,00   |
-|Arreglo de la silla para la portería             |     150,00 |      150,00   |
+|Compra de bidones de agua                        |     608,00 |    1.713,70   |
+|Compra de tarjetas de Entel                      |      65,00 |    1.105,70   |
+|Compra de un celular para la portería            |     615,00 |    1.040,70   |
+|Varios                                           |     425,70 |      425,70   |
 
 
 *Excalibur presta servicios con dos guardias de seguridad. Cobra 3.300,00 bs por guardia y se les cancela aparte 360,00 bs por bono de alimentación para el guardia del turno día. Se finalizó el contrato el 12 de julio del 2023. Comenzando el contrato directo con los señores Vicente Castillo y Santos Cardenas por un lapso de 3 meses, dando plazo a Santos Cárdenas a formar su empresa de servicios de portería. Dicha empresa comenzará a prestar servicios al Condominio el 13 de octubre del presente año.
