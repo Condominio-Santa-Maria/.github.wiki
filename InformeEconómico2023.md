@@ -41,7 +41,7 @@
 |Administración                   | 39.531.10       |
 |Mantenimiento de la piscina      | 10.749,00       |
 |Mantenimiento de jardinería      |  1.374,00       |
-|Gastos mantenimiento edificio    | 1.5081,48       |
+|Mantenimiento edificio           | 1.5081,48       |
 
 
 ## Estado actual
