@@ -19,7 +19,7 @@
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0.00|             |
 |             | Noviembre |    Bs.   0.00|             |
-| 16/10/23    | Octubre   |    Bs. 650.00|  306        |
+|             | Octubre   |    Bs.   0.00|             |
 |             | Septiembre|    Bs.   0.00|             |
 |             | Agosto    |    Bs.   0.00|             |
 |             | Julio     |    Bs.   0.00|             |
@@ -27,7 +27,7 @@
 |             | Mayo      |    Bs.   0.00|             |
 |             | Abril     |    Bs.   0.00|             |
 |             | Marzo     |    Bs.   0.00|             |
-|             | Febrero   |    Bs.   0.00|             |
+| 16/10/23    | Febrero   |    Bs. 650.00|  306        |
 | 22/04/23    | Enero     |    Bs. 700.00|  101        |
 #### Gestión 2022
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
