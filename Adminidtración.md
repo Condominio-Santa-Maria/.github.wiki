@@ -20,6 +20,7 @@
 
 | Fecha de pago | N° Recibo  |         Detalle            | Monto    | 
 |---------------|------------|----------------------------|----------|
+|  20/12/23     |  255       | Aguinaldo G-2023           |  3.090,00| 
 |  11/11/23     |  240       | Beneficios sociales G-2022 |  3.090,00| 
 
 ## Gastos administrativos
