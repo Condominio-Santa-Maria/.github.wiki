@@ -1,6 +1,5 @@
 | Fecha de pago  | N° factura | Mes         | Monto     | Total cancelado |
 |----------------|------------|-------------|-----------|-----------------|
-|                |            | Diciembre   |           |                 |
 | 02/12/2023     | 6246       | Noviembre   |   600,00  |  7.200,00       |
 | 06/11/2023     | 6241       | Octubre     |   600,00  |  6.600,00       |
 | 02/10/2023     | 6237       | Septiembre  |   600,00  |  6.000,00       |
@@ -19,14 +18,13 @@ Se realizó un documento privado sobre la compra de instrumentos de la piscina y
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle
 |---------------|------------|-------------|-----------|-----------------|----------------------------|
-| 02/12/2023    | 6246       | Diciembre   | 1.000,00  |  1.000,00       |2do pago cambio e instalación de filtro de arena para la piscina|
-                            |
-| 25/11/23      |            | Noviembre   | 1.500,00  |  6.249,00       |1er pago cambio e instalación de filtro de arena para la piscina|
+| 02/12/2023    | 6246       | Diciembre   | 1.000,00  |  7.249,00       |2do pago cambio e instalación de filtro de arena para la piscina|
+| 25/11/23      | 6244       | Noviembre   | 1.500,00  |  6.249,00       |1er pago cambio e instalación de filtro de arena para la piscina|
 | 12/6/2023     | 6161       | Junio       |   412,50  |  4.749,00       |4to pago kit de limpieza    |
 | 12/6/2023     | 6190       | Junio       |   416,50  |  4.336,50       |5to pago arreglo skimmer    |
 | 09/5/2023     | 6176       | Mayo        |   412,50  |  3.920,00       |3er pago kit de limpieza    |
 | 09/5/2023     | 6175       | Mayo        |   416,50  |  3.507,50       |5to pago arreglo skimmer    |
-| 29/4/2023     | 6169       | Abril       |   600,00  |  3.091,00       |conección eléctrica piscina |
+| 29/4/2023     | 6169       | Abril       |   600,00  |  3.091,00       |conexión eléctrica piscina |
 | 15/4/2023     | 6164       | Abril       |   412,50  |  2.491,00       |2do pago kit de limpieza    |
 | 15/4/2023     | 6163       | Abril       |   416,50  |  2.078,50       |4to pago arreglo skimmer    |
 | 09/3/2023     | 6145       | Marzo       |   412,50  |  1.662,00       |1er pago kit de limpieza    |
