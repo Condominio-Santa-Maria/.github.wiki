@@ -1,7 +1,6 @@
 | Fecha de pago | N° factura | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
-|               |            | Diciembre    |          |                 |
-|               |            | Noviembre    |          |                 |
+| 05/12/2023    | 4714       | Noviembre    | 1.252,80 | 15.033,60       |
 | 03/11/2023    | 3805       | Octubre      | 1.252,80 | 13.780,80       |
 | 02/10/2023    | 2963       | Septiembre   | 1.252,80 | 12.528,00       |
 | 01/09/2023    | 2202       | Agosto       | 1.252,80 | 11.275,20       |
@@ -16,9 +15,10 @@
 
 Reparaciones, mantenimiento de elevadores
 
-| Fecha de pago | N° factura | Mes       | Monto     | Total cancelado |Detalle
-|---------------|------------|-----------|-----------|-----------------|----------------------------|
-| 15/9/2023     | 2590       | Septiembre| 1.170,96  |  2.801,90       |Cambio de 4 engrasadores guia 2 G-8-9 y 2 G-16 para ambos engrasadores|
-| 21/8/2023     | 1939       | Agosto    | 1.470,67  |  1.630,94       |Ascensor A cambio de 12 ruedas excéntricas y un melle de sujetación de cable |
-| 08/3/2023     | 6251       | Marzo     |   160,27  |    160,27       |Ascensor B cambio puente de serie y contacto de serie|
+| Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
+|----------------|------------|-----------|-----------|-----------------|----------------------------|
+| 19/12/2023     | 5184       | Diciembre | 3.241,05  |  5.322,95       |Cambio de tres placas externas y tres pulsadores| 
+| 15/09/2023     | 2590       | Septiembre| 1.170,96  |  2.801,90       |Cambio de 4 engrasadores guia 2 G-8-9 y 2 G-16 para ambos engrasadores|
+| 21/08/2023     | 1939       | Agosto    | 1.470,67  |  1.630,94       |Ascensor A cambio de 12 ruedas excéntricas y un melle de sujetación de cable |
+| 08/03/2023     | 6251       | Marzo     |   160,27  |    160,27       |Ascensor B cambio puente de serie y contacto de serie|
 
