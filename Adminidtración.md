@@ -2,7 +2,6 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
-|               |            | Diciembre    |          |                 |
 | 01/12/2023    | 249        | Noviembre    | 3.090,00 | 36.990,00       |
 | 01/11/2023    | 234        | Octubre      | 3.090,00 | 33.900,00       |
 | 02/10/2023    | 212        | Septiembre   | 3.090,00 | 30.810,00       |
@@ -18,10 +17,11 @@
 
 ## Beneficios sociales
 
-| Fecha de pago | N° Recibo  |         Detalle            | Monto    | 
-|---------------|------------|----------------------------|----------|
-|  20/12/23     |  255       | Aguinaldo G-2023           |  3.090,00| 
-|  11/11/23     |  240       | Beneficios sociales G-2022 |  3.090,00| 
+| Fecha de pago | N° Recibo  |         Detalle            | Monto    |   Total   |
+|---------------|------------|----------------------------|----------|-----------|
+|  20/12/23     |  256       | Canastón navideño          |    200,00|  6.380,00 |
+|  20/12/23     |  255       | Aguinaldo G-2023           |  3.090,00|  6.180,00 |
+|  11/11/23     |  240       | Beneficios sociales G-2022 |  3.090,00|  3.090,00 |
 
 ## Vacaciones
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
@@ -40,14 +40,15 @@
 
 ## Gastos administrativos
 
-| Detalle de gastos administrativos|   Monto    | Total gastos |
-|----------------------------------|------------|--------------|
-| Gastos de transporte por compras |     793,00 |     2.706,20 |
-| Compra de material de escritorio |     468,50 |     1.913,20 |
-| Gastos Abogados                  |     550,00 |     1.444,70 |
-| Arreglo movilidad Oscar Leaño    |     700,00 |       894.70 |
-| Depósito saldo Caja Chica        |     194.70 |       194.70 |
-| Personería jurídica (G'2022)     |   2.000,00 |              |
+|      Detalle de gastos administrativos        |   Monto    | Total gastos |
+|-----------------------------------------------|------------|--------------|
+| Gastos de material de escritorio              |     231,90 |     2.248,40 |
+| Gastos de transporte                          |     535,00 |     2.016,50 |
+| Gastos Abogados                               |     200,00 |     1.481,50 |
+| Arreglo movilidad Oscar Leaño                 |     700,00 |     1.281,50 |
+| Depósito saldo Caja Chica                     |     324,00 |       581,50 |
+| Gastos Juicio Herland Vargas                  |     257,50 |       257,50 |
+| Personería jurídica (G'2022)                  |   2.000,00 |              |
 
 
 ## Inventario
