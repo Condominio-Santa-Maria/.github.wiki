@@ -1,7 +1,6 @@
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
-|               |            | Diciembre    |          |                 |                     |
-|               |            | Noviembre    |          |                 |                     |
+| 01/12/2023    | 42002      | Noviembre    | 5.600,00 | 75.465,40       |  CyP Multiservicios |
 | 01/11/2023    | 42001      | Octubre      | 3.832,00 | 69.865,40       |  CyP Multiservicios |
 | 13/10/2023    | 224        | Octubre      | 1.258,00 | 66.033,40       |  Santos Cárdenas    |
 | 13/10/2023    | 225        | Octubre      | 1.258,00 | 64.775,40       |  Vicente Castillo   |
@@ -24,10 +23,10 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------|    
-|Compra de bidones de agua                        |     608,00 |    1.713,70   |
-|Compra de tarjetas de Entel                      |      65,00 |    1.105,70   |
-|Compra de un celular para la portería            |     615,00 |    1.040,70   |
-|Varios                                           |     425,70 |      425,70   |
+|Compra de bidones de agua                        |     672,00 |    1.803,00   |
+|Compra de tarjetas de Entel                      |      53,00 |    1.131,00   |
+|Compra de un celular para la portería            |     615,00 |    1.078,00   |
+|Varios                                           |     463,00 |      463,00   |
 
 
 *Excalibur presta servicios con dos guardias de seguridad. Cobra 3.300,00 bs por guardia y se les cancela aparte 360,00 bs por bono de alimentación para el guardia del turno día. Se finalizó el contrato el 12 de julio del 2023. Comenzando el contrato directo con los señores Vicente Castillo y Santos Cardenas por un lapso de 3 meses, dando plazo a Santos Cárdenas a formar su empresa de servicios de portería. Dicha empresa comenzará a prestar servicios al Condominio el 13 de octubre del presente año.
@@ -36,10 +35,10 @@ Santos Cárdenas solicito un préstamo de 2000 bs para sacar la licencia de func
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |Nombre del Empresa|          Detalle           |
 |---------------|------------|--------------|----------|-----------------|------------------|----------------------------|
-|               |            | diciembre    |     0,00 |                 |  Santos Cárdenas |                            |
-|               |            | noviembre    |     0,00 |                 |  Santos Cárdenas |                            |
-| 02/10/2023    | 213        | octubre      |   500,00 |  1.000,00       |  Santos Cárdenas | 2do descuento por préstamo |
-| 01/9/2023     | 196        | septiembre   |   500,00 |    500,00       |  Santos Cárdenas | 1er descuento por préstamo |
+| 01/12/2023    | 42002      | Diciembre    |   500,00 |  2.000,00       |  Santos Cárdenas | 4to descuento por préstamo |
+| 01/12/2023    | 42002      | Noviembre    |   500,00 |  1.500,00       |  Santos Cárdenas | 3er descuento por préstamo |
+| 02/10/2023    | 213        | Octubre      |   500,00 |  1.000,00       |  Santos Cárdenas | 2do descuento por préstamo |
+| 01/09/2023    | 196        | Septiembre   |   500,00 |    500,00       |  Santos Cárdenas | 1er descuento por préstamo |
 
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |Nombre del Empresa|
