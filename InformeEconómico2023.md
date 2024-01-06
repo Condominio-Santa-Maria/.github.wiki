@@ -31,7 +31,7 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | **247.132,39**  |
+|    **TOTAL**                    | **305.362,18**  |
 |[SAGUAPAC](SAGUAPAC)             | 71.478,10       |
 |CRE                              | 20.248,30       |
 |Internet                         |  1.716,00       |
@@ -41,7 +41,7 @@
 |Administración                   | 46.815,40       |
 |Mantenimiento de la piscina      | 14.449,00       |
 |Mantenimiento de jardinería      |  1.863,90       |
-|Mantenimiento edificio           | 11.092,28       |
+|Mantenimiento edificio           | 14.358,78       |
 
 
 ## Estado actual
@@ -49,21 +49,22 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo mes anterior       | 19.967,38    |
-|Saldo en efectivo        |    555,40    |
-|Expensas octubre         | 22.779,30    |
-|Cuota extraordinaria     |  3.498,00    | 
-|Total recaudado          | 46.800,08    |
-|Egresos octubre          |-26.860,60    | 
-|             Total Bs.   |  19.939,48   |
+|Saldo mes anterior       | 31.430,58    |
+|Saldo en efectivo        |     39,60    |
+|Expensas diciembre       | 31.450,00    |
+|Cuota extraordinaria     |  6.648,00    | 
+|Total recaudado          | 70.118,18    |
+|Egresos octubre          |-34.527,95    | 
+|Cuota Extraordinaria     |-16.794,00    | 
+|Saldo disponible         | 18.796,23    |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco octubre   | 19.939,48    |
-|Saldo en efectivo        |      0,00    |
-|    **TOTAL**            |**19.939,48** |
+|Saldo en banco diciembre | 35.472.13    |
+|Saldo en efectivo        |    118,10    |
+|    **TOTAL**            |**35.590,23** |
 _________________________________________________________________________
 
 
@@ -104,7 +105,7 @@ _________________________________________________________________________
 |[802](802)| Jimena Villarraga | 0,00     |✅ |✅|✅ |✅|✅ |✅|✅ |✅|✅|✅ |✅|✅ |           0,00|
 |[803](803)| Eliany Añez de Suarez| 0,00  |✅ |✅|✅ |✅|✅ |✅|✅ |✅|✅|✅|700|    |       700,00|
 |[804](804)| Carol Gainsborg   | 0,00     |✅ |✅|✅ |✅|✅ |✅|✅ |✅|✅|✅|✅|    |           0,00|
-|[901](901)| Gabriela Lazzo    | 0,00     |✅ |✅|✅ |✅|✅ |✅|✅ |800|800|800|800|  |     3.200,00|
+|[901](901)| Gabriela Lazzo    | 0,00     |✅ |✅|✅ |✅|✅ |✅|✅ |✅|700|700|700|  |     3.200,00|
 |[902](902)| Oscar Betancourt  | 0,00     |✅ |✅|✅ |✅|✅ |✅|✅ |✅|✅|✅|✅|    |           0,00|
 |[903](903)| Carmen Sonia Añez | 0,00     |✅ |✅|✅ |✅|✅ |✅|✅ |✅|✅|✅|✅|    |           0,00|
 |[904](904)| Cristhian Vega    | 0,00     |✅ |✅|✅ |✅|✅ |✅|✅ |✅|✅|✅|✅|    |          0,00|
