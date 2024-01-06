@@ -33,15 +33,15 @@
 |---------------------------------|-----------------|
 |    **TOTAL**                    | **247.132,39**  |
 |[SAGUAPAC](SAGUAPAC)             | 71.478,10       |
-|CRE                              | 17.149,50       |
-|Internet                         |  1.430,00       |
-|Portería                         | 69.646,10       |
-|Interlogi                        | 15.329,90       |
-|Limpieza                         | 30.776,75       |
-|Administración                   | 39.531.10       |
-|Mantenimiento de la piscina      | 10.749,00       |
-|Mantenimiento de jardinería      |  1.374,00       |
-|Mantenimiento edificio           | 1.5081,48       |
+|CRE                              | 20.248,30       |
+|Internet                         |  1.716,00       |
+|Portería                         | 81.928,40       |
+|Interlogi                        | 20.356,55       |
+|Limpieza                         | 32.147,75       |
+|Administración                   | 45.850,30       |
+|Mantenimiento de la piscina      | 14.449,00       |
+|Mantenimiento de jardinería      |  1.863,90       |
+|Mantenimiento edificio           | 11.092,28       |
 
 
 ## Estado actual
