@@ -42,6 +42,7 @@
 
 |      Detalle de gastos administrativos        |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
+| Compra de tres exintores                      |    1.197,00|     3.445,40 |
 | Gastos de material de escritorio              |     231,90 |     2.248,40 |
 | Gastos de transporte                          |     535,00 |     2.016,50 |
 | Gastos Abogados                               |     200,00 |     1.481,50 |
