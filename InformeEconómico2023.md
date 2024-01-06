@@ -7,8 +7,8 @@
 
 |Detalle          |Monto     |
 |-----------------|----------|
-|Gestión 2023     |39.250,00 |
-|Gestión 2022     |33.600,00 |
+|Gestión 2023     |29.900,00 |
+|Gestión 2022     |32.200,00 |
 
 
 ## Recaudado
@@ -16,14 +16,14 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2023     |  236.827,00   |
+|Gestión 2023     |  297.277,00   |
 
 
 > Total recaudado de la cuota extraordinaria
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2023     |    9.446,00   |
+|Gestión 2023     |   16.794,00   |
 
 
 ## Gastos
@@ -32,7 +32,7 @@
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
 |    **TOTAL**                    | **247.132,39**  |
-|[SAGUAPAC](SAGUAPAC)             | 55.338,20       |
+|[SAGUAPAC](SAGUAPAC)             | 71.478,10       |
 |CRE                              | 17.149,50       |
 |Internet                         |  1.430,00       |
 |Portería                         | 69.646,10       |
