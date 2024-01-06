@@ -14,6 +14,25 @@
 ### Pago de expensas
 #### Gestión 2023
 
+
+#### Gestión 2024
+| Fecha       | Mes       | Monto Pagado |N° de Recibo |
+|-------------|-----------|--------------|-------------|
+|             | Diciembre |    Bs.    ,00|             |
+|             | Noviembre |    Bs.    ,00|             |
+|             | Octubre   |    Bs.    ,00|             |
+|             | Septiembre|    Bs.    ,00|             |
+|             | Agosto    |    Bs.    ,00|             |
+|             | Julio     |    Bs.    ,00|             |
+|             | Junio     |    Bs.    ,00|             |
+|             | Mayo      |    Bs.    ,00|             |
+|             | Abril     |    Bs.    ,00|             |
+|             | Marzo     |    Bs.    ,00|             |
+|             | Febrero   |    Bs.    ,00|             |
+| 02/01/23    | Enero     |    Bs. 650,00|             |         
+
+#### Gestión 2023
+
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 | 08/12/23    | Diciembre |    Bs. 650.00| 381         |
@@ -28,6 +47,7 @@
 | 01/03/23    | Marzo     |    Bs. 650.00| 47          |
 | 05/02/23    | Febrero   |    Bs. 650.00| 14          |
 | 05/01/23    | Enero     |    Bs. 650.00| 2591        |
+
 #### Gestión 2022
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
@@ -47,6 +67,7 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|   2023      |  02/01/24 | Bs. 350.00| Bs.1.400,00  |    415      |
 |   2023      |  08/12/23 | Bs. 350.00| Bs.1.050,00  |    383      |
 |   2023      |  02/11/23 | Bs. 350.00| Bs.  350,00  |    320      |
 |   2023      |  02/11/23 | Bs. 350.00| Bs.  350,00  |    319      |
