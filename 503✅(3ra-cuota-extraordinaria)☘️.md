@@ -10,6 +10,23 @@
 
 ## Estado económico
 ### Pago de expensas
+
+#### Gestión 2024
+| Fecha       | Mes       | Monto Pagado |N° de Recibo |
+|-------------|-----------|--------------|-------------|
+|             | Diciembre |    Bs.    ,00|             |
+|             | Noviembre |    Bs.    ,00|             |
+|             | Octubre   |    Bs.    ,00|             |
+|             | Septiembre|    Bs.    ,00|             |
+|             | Agosto    |    Bs.    ,00|             |
+|             | Julio     |    Bs.    ,00|             |
+|             | Junio     |    Bs.    ,00|             |
+|             | Mayo      |    Bs.    ,00|             |
+|             | Abril     |    Bs.    ,00|             |
+|             | Marzo     |    Bs.    ,00|             |
+|             | Febrero   |    Bs.    ,00| 426         |
+| 02/01/24    | Enero     |    Bs. 650,00| 400         |
+
 #### Gestión 2023
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
@@ -45,5 +62,6 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
-|    2023     |  09/12/23 | Bs. 350.00| Bs.  700.00  |   387       |
-|    2023     |  09/11/23 | Bs. 350.00| Bs.  350.00  |   336       |
+|    2024     |  05/01/24 | Bs. 350.00| Bs.1.050,00  |   387       |
+|    2023     |  09/12/23 | Bs. 350.00| Bs.  700,00  |   387       |
+|    2023     |  09/11/23 | Bs. 350.00| Bs.  350,00  |   336       |
