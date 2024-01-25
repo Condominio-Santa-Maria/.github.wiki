@@ -5,8 +5,10 @@
 - ***Baulera: 
 - ***Mascotas: s/m
 ## Incidencias
-- Departamento rematado por el banco mercantil 
-- Debe desde la gestión 2018 a la fecha 34.800,00 bs; sin contar con cuotas extraordinarias
+- Departamento en remate por el banco mercantil 
+- Detalle de la deuda
+Gestión       Detalle        Total
+
 ## Estado económico
 ### Pago de expensas
 #### Gestión 2024
