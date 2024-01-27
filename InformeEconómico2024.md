@@ -7,8 +7,8 @@
 
 |Detalle          |Monto     |
 |-----------------|----------|
-|Gestión 2023     |29.900,00 |
-|Gestión 2022     |32.200,00 |
+|Gestión 2023     |34.300,00 |
+|Gestión 2022     |31.500,00 |
 
 
 ## Recaudado
@@ -16,6 +16,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
+|Gestión 2024     |   18.750,00   |
 |Gestión 2023     |  297.277,00   |
 
 
@@ -23,7 +24,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2023     |   16.794,00   |
+|Gestión 2023     |   22.744,00   |
 
 
 ## Gastos
@@ -32,16 +33,16 @@
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
 |    **TOTAL**                    | **305.362,18**  |
-|[SAGUAPAC](SAGUAPAC)             | 71.478,10       |
-|CRE                              | 20.248,30       |
-|Internet                         |  1.716,00       |
-|Portería                         | 81.928,40       |
-|Interlogi                        | 20.356,55       |
-|Limpieza                         | 32.147,75       |
-|Administración                   | 46.815,40       |
-|Mantenimiento de la piscina      | 14.449,00       |
-|Mantenimiento de jardinería      |  1.863,90       |
-|Mantenimiento edificio           | 14.358,78       |
+|[SAGUAPAC](SAGUAPAC)             |  5.172,50       |
+|CRE                              |  1.686,90       |
+|Internet                         |    143,00       |
+|Portería                         |  6.683,50       |
+|Interlogi                        |  1.536,80       |
+|Limpieza                         |  2.872,90       |
+|Administración                   |  4.039,00       |
+|Mantenimiento de la piscina      |    600,00       |
+|Mantenimiento de jardinería      |    345,90       |
+|Mantenimiento edificio           |    580,00       |
 
 
 ## Estado actual
