@@ -61,6 +61,7 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
-|2023         |    Bs. 350| Bs. 350.00| Bs.  350.00  |   278       |
+|    2024     |  02/10/23 | Bs. 350.00| Bs.  350.00  |    277      |
+|    2023     |    Bs. 350| Bs. 350.00| Bs.  350.00  |   278       |
 
 ### Multas Debe 2 alquileres: 1. El salón; 2. La churrasquera
