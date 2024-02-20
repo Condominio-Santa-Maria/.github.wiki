@@ -7,7 +7,8 @@
 
 |Detalle          |Monto     |
 |-----------------|----------|
-|Gestión 2023     |34.300,00 |
+|Gestión 2024     |     0,00 |
+|Gestión 2023     |32.200,00 |
 |Gestión 2022     |31.500,00 |
 
 
@@ -16,7 +17,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2024     |   18.750,00   |
+|Gestión 2024     |   39.250,00   |
 |Gestión 2023     |  297.277,00   |
 
 
@@ -24,7 +25,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2023     |   22.744,00   |
+|Gestión 2023     |   30.042,00   |
 
 
 ## Gastos
@@ -50,22 +51,22 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo mes anterior       | 31.430,58    |
-|Saldo en efectivo        |     39,60    |
-|Expensas diciembre       | 31.450,00    |
-|Cuota extraordinaria     |  6.648,00    | 
-|Total recaudado          | 70.118,18    |
-|Egresos octubre          |-34.527,95    | 
-|Cuota Extraordinaria     |-16.794,00    | 
-|Saldo disponible         | 18.796,23    |
+|Saldo mes anterior       | 39.124,93    |
+|Saldo en efectivo        |     10.20    |
+|Expensas enero           | 20.050,00    |
+|Cuota extraordinaria     |  6.650,00    | 
+|Total recaudado          | 62.290,23    |
+|Egresos octubre          |-23.155,10    | 
+|Cuota Extraordinaria     |-23.444,00    | 
+|Saldo disponible         | 15.691,13    |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco diciembre | 35.472.13    |
-|Saldo en efectivo        |    118,10    |
-|    **TOTAL**            |**35.590,23** |
+|Saldo en banco enero     | 39.124,93    |
+|Saldo en efectivo        |     10,20    |
+|    **TOTAL**            |**39.135,13** |
 _________________________________________________________________________
 
 
