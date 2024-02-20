@@ -25,16 +25,16 @@
 |             | Mayo      |    Bs.   0,00|             |
 |             | Abril     |    Bs.   0,00|             |
 |             | Marzo     |    Bs.   0,00|             |
-|             | Febrero   |    Bs.   0,00|             |
-|             | Enero     |    Bs.   0,00|             |
+|  19/02/24   | Febrero   |    Bs. 650,00|  477        |
+|  19/02/24   | Enero     |    Bs. 700,00|  477        |
 
 
 #### Gestión 2023
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|             | Diciembre |    Bs.   0.00|             |
-|             | Noviembre |    Bs.   0.00|             |
+| 19/02/24    | Diciembre |    Bs. 700.00| 477         |
+| 19/02/24    | Noviembre |    Bs. 700.00| 477         |
 | 09/11/23    | Octubre   |    Bs. 700.00| 339         |
 | 09/11/23    | Septiembre|    Bs. 700.00| 339         |
 | 09/11/23    | Agosto    |    Bs. 700.00| 339         |
@@ -64,6 +64,7 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|    2024     | 19/02/24  | Bs. 350.00| Bs.  700.00  |   477       |
 |    2023     | 09/11/23  | Bs. 350.00| Bs.  350.00  |   340       |
 
 ### Multas sin multas
