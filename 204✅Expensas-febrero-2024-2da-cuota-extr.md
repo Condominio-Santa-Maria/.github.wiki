@@ -1,3 +1,5 @@
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/eb91e969-8ae3-445c-bc9a-4f2b6b92e50d)
+
 # Perfil Apto 204
 - Propietaria: Yenny Perrogon
 - Celular: +591 78140861
