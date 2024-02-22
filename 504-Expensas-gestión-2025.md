@@ -1,3 +1,5 @@
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/8f0ab2aa-d6b7-4bbc-99ba-f1de9e76bf22)
+
 # Perfil Apto 504
 Expensas canceladas, gestión 2023 completa 
 - Propietaria: Viviana Miranda
