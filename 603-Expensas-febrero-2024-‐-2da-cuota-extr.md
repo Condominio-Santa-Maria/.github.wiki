@@ -1,3 +1,5 @@
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/60b78eb2-388a-483a-8166-e5970208b108)
+
 # Perfil Apto 603
 - Propietaria: Yenny Perrogon
 - Celular: +591 78140861
