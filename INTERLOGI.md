@@ -1,3 +1,27 @@
+## Gestión 2024
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Mayo        |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|               |            | Enero       |           |                 |
+| 03/01/2024    |   5532     | Diciembre/23| 1.252,80  |    1.252,80     |
+
+Reparaciones, mantenimiento de elevadores
+| Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
+|----------------|------------|-----------|-----------|-----------------|----------------------------|
+| 22/02/2024     |            |  Febrero  |   700,00  |    984,00       |Reparación y mantenimiento de 2 placas | 
+| 09/01/2024     |    284     |   Enero   |   284,00  |    284,00       |Fabricado de 2 pulsadores Led 24v| 
+
+## Gestión 2023
 | Fecha de pago | N° factura | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
 | 05/12/2023    | 4714       | Noviembre    | 1.252,80 | 15.033,60       |
@@ -13,6 +37,7 @@
 | 07/02/2023    | 5489       | Enero        | 1.252,80 |  2.505,60       |
 | 04/01/2023    | 4550       | Diciembre/22 | 1.252,80 |  1.252,80       |
 
+## Gestión 2023
 Reparaciones, mantenimiento de elevadores
 
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
