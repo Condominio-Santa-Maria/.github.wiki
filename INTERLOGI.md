@@ -18,7 +18,7 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
-| 22/02/2024     |            |  Febrero  |   700,00  |    984,00       |Reparación y mantenimiento de 2 placas | 
+| 22/02/2024     |            |  Febrero  |   700,00  |    984,00       |Reparación y mantenimiento de 2 módulos de cpntrol | 
 | 09/01/2024     |    284     |   Enero   |   284,00  |    284,00       |Fabricado de 2 pulsadores Led 24v| 
 
 ## Gestión 2023
