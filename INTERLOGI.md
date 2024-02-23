@@ -12,13 +12,13 @@
 |               |            | Abril       |           |                 |
 |               |            | Marzo       |           |                 |
 |               |            | Febrero     |           |                 |
-|               |            | Enero       |           |                 |
+| 05/02/2024    |   6414     | Enero       | 1.252,80  |    2.505,60     |
 | 03/01/2024    |   5532     | Diciembre/23| 1.252,80  |    1.252,80     |
 
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
-| 22/02/2024     |    375     |  Febrero  |   700,00  |    984,00       |Reparación y mantenimiento de 2 módulos de cpntrol | 
+| 22/02/2024     |    375     |  Febrero  |   700,00  |    984,00       |Reparación y mantenimiento de 2 módulos de control | 
 | 09/01/2024     |    284     |   Enero   |   284,00  |    284,00       |Fabricado de 2 pulsadores Led 24v| 
 
 ## Gestión 2023
