@@ -1,3 +1,31 @@
+## Gestión 2024
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
+|---------------|------------|--------------|----------|-----------------|---------------------|
+| 01/12/2023    | 42002      | Noviembre    | 5.600,00 | 75.465,40       |  CyP Multiservicios |
+| 01/11/2023    | 42001      | Octubre      | 3.832,00 | 69.865,40       |  CyP Multiservicios |
+| 02/10/2023    | 213        | Septiembre   | 2.500,00 | 63.517.40       |  Santos Cárdenas    |
+| 01/9/2023     | 196        | Agosto       | 2.500,00 | 58.017,40       |  Santos Cárdenas    |
+| 02/8/2023     | 184        | Julio        | 1.838,70 | 52.517.40       |  Santos Cárdenas    |
+| 01/7/2023     | 32         | Junio        | 6.600,00 | 46.200,00       |  Excalibur          |
+| 01/6/2023     | 32         | Mayo         | 6.600,00 | 39.600,00       |  Excalibur          |
+| 01/5/2023     | 26         | Abril        | 6.600,00 | 33.000,00       |  Excalibur          |
+| 01/4/2023     | 18         | Marzo        | 6.600,00 | 26.400,00       |  Excalibur          |
+| 01/3/2023     | 15         | Febrero      | 6.600,00 | 19.800,00       |  Excalibur          |
+| 01/2/2023     | 09         | Enero        | 6.600,00 | 13.200,00       |  Excalibur          |
+| 01/1/2023     | 08         | Diciembre/23 | 6.600,00 |  6.600,00       |  Excalibur          |
+
+* Gastos portería
+
+|                    Detalle                      |  Monto     | Total gastado |
+|-------------------------------------------------|------------|---------------|    
+|Compra de bidones de agua                        |     672,00 |    1.803,00   |
+|Compra de tarjetas de Entel                      |      53,00 |    1.131,00   |
+|Compra de un celular para la portería            |     615,00 |    1.078,00   |
+|Varios                                           |     463,00 |      463,00   |
+
+## Gestión 2023
+
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
 | 01/12/2023    | 42002      | Noviembre    | 5.600,00 | 75.465,40       |  CyP Multiservicios |
