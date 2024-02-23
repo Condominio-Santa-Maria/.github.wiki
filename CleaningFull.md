@@ -2,35 +2,35 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
-|               |            | Noviembre    | 2.400,00 |                 |                      |
-|               |            | Octubre      | 2.400,00 |                 |                      |
-|               |            | Septiembre   | 2.080,00 |                 |                      |
-|               |            | Agosto       | 2.400,00 |                 |                      |
+|               |            | Noviembre    |          |                 |                      |
+|               |            | Octubre (16) | 1.238,70 |                 | Cleaning Full        |
+|               |            | Septiembre   | 2.080,00 |                 | Cleaning Full        |
+|               |            | Agosto       | 2.400,00 |                 | Cleaning Full        |
 |               |            | Julio        | 2.400,00 |                 | Cleaning Full        |
 |               |            | Junio        | 2.400,00 |                 | Cleaning Full        |
 |               |            | Mayo         | 2.400,00 |                 | Cleaning Full        |
 |               |            | Abril        | 2.400,00 |                 | Cleaning Full        |
 |               |            | Marzo        | 2.400,00 |                 | Cleaning Full        |
 |               |            | Febrero      | 2.400,00 |                 | Cleaning Full        |
-|               |            | Enero        | 2.400,00 |  4.800,00       | Cleaning Full        |
-|               |            | Diciembre/22 | 2.400,00 |  2.400,00       | Cleaning Full        |
+| 02/02/2024    |     8      | Enero        | 2.400,00 |  4.800,00       | Cleaning Full        |
+| 02/01/2024    |     6      | Diciembre/23 | 2.400,00 |  2.400,00       | Cleaning Full        |
 
 Compras de material de limpieza
 
-|Fecha de compra| N° Recibo  | Mes          | Monto    | Total cancelado |
-|---------------|------------|--------------|----------|-----------------|
-|               |            | Diciembre    |          |                 |
-|               |            | Noviembre    |          |                 |
-|               |            | Octubre      |          |                 |
-|               |            | Septiembre   |          |                 |
-|               |            | Agosto       |          |                 |
-|               |            | Julio        |          |                 |
-|               |            | Junio        |          |                 |
-|               |            | Mayo         |          |                 |
-|               |            | Abril        |          |                 |
-|               |            | Marzo        |          |                 |
-|               |            | Febrero      |          |                 |
-| 04/01/2023    |            | Enero        |          |                 |
+|Fecha de compra| N° Recibo   | Mes          | Monto    | Total cancelado |
+|---------------|-------------|--------------|----------|-----------------|
+|               |             | Diciembre    |          |                 |
+|               |             | Noviembre    |          |                 |
+|               |             | Octubre      |          |                 |
+|               |             | Septiembre   |          |                 |
+|               |             | Agosto       |          |                 |
+|               |             | Julio        |          |                 |
+|               |             | Junio        |          |                 |
+|               |             | Mayo         |          |                 |
+|               |             | Abril        |          |                 |
+|               |             | Marzo        |          |                 |
+| 03/02/2024    | 79388 - 281 | Febrero      |   345,90 |      818,80     |
+| 04/01/2024    |140938 - 267 | Enero        |   472,90 |      472,90     |
 
 ## Gestión 2023
 
