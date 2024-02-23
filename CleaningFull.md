@@ -1,3 +1,39 @@
+## Gestión 2024
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
+|---------------|------------|--------------|----------|-----------------|----------------------|
+|               |            | Noviembre    | 2.400,00 |                 |                      |
+|               |            | Octubre      | 2.400,00 |                 |                      |
+|               |            | Septiembre   | 2.080,00 |                 |                      |
+|               |            | Agosto       | 2.400,00 |                 |                      |
+|               |            | Julio        | 2.400,00 |                 | Cleaning Full        |
+|               |            | Junio        | 2.400,00 |                 | Cleaning Full        |
+|               |            | Mayo         | 2.400,00 |                 | Cleaning Full        |
+|               |            | Abril        | 2.400,00 |                 | Cleaning Full        |
+|               |            | Marzo        | 2.400,00 |                 | Cleaning Full        |
+|               |            | Febrero      | 2.400,00 |                 | Cleaning Full        |
+|               |            | Enero        | 2.400,00 |  4.800,00       | Cleaning Full        |
+|               |            | Diciembre/22 | 2.400,00 |  2.400,00       | Cleaning Full        |
+
+Compras de material de limpieza
+
+|Fecha de compra| N° Recibo  | Mes          | Monto    | Total cancelado |
+|---------------|------------|--------------|----------|-----------------|
+|               |            | Diciembre    |          |                 |
+|               |            | Noviembre    |          |                 |
+|               |            | Octubre      |          |                 |
+|               |            | Septiembre   |          |                 |
+|               |            | Agosto       |          |                 |
+|               |            | Julio        |          |                 |
+|               |            | Junio        |          |                 |
+|               |            | Mayo         |          |                 |
+|               |            | Abril        |          |                 |
+|               |            | Marzo        |          |                 |
+|               |            | Febrero      |          |                 |
+| 04/01/2023    |            | Enero        |          |                 |
+
+## Gestión 2023
+
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
 | 01/12/2023    |   4        | Noviembre    | 2.400,00 | 28.480,00       | Cleaning Full        |
