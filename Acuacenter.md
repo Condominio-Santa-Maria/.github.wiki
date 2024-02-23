@@ -1,3 +1,21 @@
+## Gestión 2024
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Mayo        |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|               |            | Enero       |           |                 |
+| 27/01/2023    |   6253     | Diciembre/23|   600,00  |    600,00       |
+
+## Gestió 2023
 | Fecha de pago  | N° factura | Mes         | Monto     | Total cancelado |
 |----------------|------------|-------------|-----------|-----------------|
 | 02/12/2023     | 6246       | Noviembre   |   600,00  |  7.200,00       |
