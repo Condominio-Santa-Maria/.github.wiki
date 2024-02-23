@@ -17,10 +17,10 @@
 
 * Gastos portería
 
-|                    Detalle                      |  Monto     | Total gastado |    Total      |
-|-------------------------------------------------|------------|---------------|---------------|   
-|Compra de bidones de agua                        |    64,00   |               |       83,50   |
-|Compra de tarjetas de Entel                      |    11,00   |               |
+|                    Detalle                      |  Monto     | Total gastado |
+|-------------------------------------------------|------------|---------------| 
+|Compra de bidones de agua                        |    64,00   |      94,50    |
+|Compra de tarjetas de Entel                      |    11,00   |      30,50    |
 |Varios                                           |    19,50   |      19,50    |
 
 ## Gestión 2023
