@@ -1,6 +1,24 @@
 ![cre-bolivia](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/7544ae72-c997-4cd5-8268-20a1ab457f94)
 
+## Gestión 2024
 
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|               |            | Diciembre   |           |                 |
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Mayo        |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|  15/01/24     |  5874288   | Enero       |  5.172,50 |    5.172,50     |
+
+
+## Gestión 2023
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
