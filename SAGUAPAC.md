@@ -3,6 +3,25 @@
 
 SAGUAPAC es un Cooperativa de servicio de agua potable y saneamiento básico, sin fines de lucro, que presta sus servicios en la ciudad de Santa Cruz de la Sierra
 
+## Gestión 2024
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|               |            | Diciembre   |           |                 |
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Mayo        |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|  15/01/24     |  5874288   | Enero       |  5.172,50 |    5.172,50     |
+
+## Gestió 2023
+
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
 | 20/12/2023    | 5592883    | Diciembre   | 5.488,10  | 71.478,10       |
