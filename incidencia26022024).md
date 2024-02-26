@@ -1,2 +1,0 @@
-# Refacción de cerámica Terraza
-
