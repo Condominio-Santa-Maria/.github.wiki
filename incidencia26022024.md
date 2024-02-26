@@ -3,6 +3,9 @@
 ## Descripción del problema
 
 ## Pagos
+
+1.- Bs 500 para alcides.
+
 [Autorizacion de transferencia](https://github.com/Condominio-Santa-Maria/.github/files/14406660/Autorizaciones.de.transferencias.pdf)
 
 ## Anexos
