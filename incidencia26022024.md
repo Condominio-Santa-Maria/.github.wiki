@@ -2,9 +2,8 @@
 
 ## Descripción del problema
 
-## Pagos
+## Gastos
 
-1.- Bs 500 para alcides.
 |Nº|Descripcion|Costo|
 |--|-----------|-----|
 |1|Pago alcides|BS 500|
