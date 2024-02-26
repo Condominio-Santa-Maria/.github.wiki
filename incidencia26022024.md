@@ -5,6 +5,9 @@
 ## Pagos
 
 1.- Bs 500 para alcides.
+|Nº|Descripcion|Costo|
+|--|-----------|-----|
+|1|Pago alcides|BS 500|
 
 [Autorizacion de transferencia](https://github.com/Condominio-Santa-Maria/.github/files/14406660/Autorizaciones.de.transferencias.pdf)
 
