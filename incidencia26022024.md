@@ -1,6 +1,10 @@
 # Refaccion cerámica Terraza
 
 ## Descripción del problema
+Aquí explicar el porque se estan fregando las ceramicas.
+
+## Solución del problema
+Aquí explicar como se esta solucionando 
 
 ## Gastos
 
