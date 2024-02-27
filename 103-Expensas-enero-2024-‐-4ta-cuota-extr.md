@@ -2,11 +2,11 @@
 - Propietario: Jose Vilagut
 - Celular: +591 72121227
 - Inquilina
-- ***Lorena Leigue
-- ***Celular: 77168987
+- ***Juan Pablo Alvarado
+- ***Celular: 72134205
 - ***Parqueo: s/p
 - ***Baulera: 
-- ***Mascotas: perros
+- ***Mascotas: gatos
 ## Incidencias
 
 
@@ -26,7 +26,7 @@
 |             | Mayo      |    Bs.   0,00|             |
 |             | Abril     |    Bs.   0,00|             |
 |             | Marzo     |    Bs.   0,00|             |
-|             | Febrero   |    Bs.   0,00|             |
+|26/02/24     | Febrero   |    Bs. 650,00| 481         |
 |12/01/24     | Enero     |    Bs. 500,00| 435         |
 
 
@@ -65,6 +65,7 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|   2024      | 12/01/24  | Bs. 350.00| Bs.1.750,00  |  480        |
 |   2024      | 12/01/24  | Bs. 350.00| Bs.1.400,00  |  435        |
 |   2024      | 12/01/24  | Bs. 350.00| Bs.1.050,00  |  435        |
 |   2024      | 12/01/24  | Bs. 350.00| Bs.  700.00  |  435        |
