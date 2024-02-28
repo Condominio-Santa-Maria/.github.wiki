@@ -1,5 +1,5 @@
 # Perfil Apto 404
-Departamento en mora
+
 - Propietarios: Miguel Rivas
 - Celular: +591 75055562
 - Veronica Rau
