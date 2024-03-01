@@ -70,3 +70,5 @@
 |    2023     | 01/12/23  | Bs. 350.00| Bs.1.050,00  |    360      |
 |    2023     | 03/11/23  | Bs. 350.00| Bs.  700,00  |    321      |
 |    2023     | 30/09/23  | Bs. 350.00| Bs.  350,00  |    277      |
+
+![departamento 904](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/d8828e33-1ea7-49b8-9bb0-ad950e3896ef)
