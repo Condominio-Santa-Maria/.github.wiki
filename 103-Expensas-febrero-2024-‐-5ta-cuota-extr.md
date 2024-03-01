@@ -1,3 +1,6 @@
+
+![jose](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/cfcc49c7-7dbe-4347-8fd0-466308a9ab16)
+
 # Perfil Apto 103
 - Propietario: Jose Vilagut
 - Celular: +591 72121227
