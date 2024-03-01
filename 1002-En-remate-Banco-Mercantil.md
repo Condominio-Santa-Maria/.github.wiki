@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/8a10f5c5-a013-4681-b88c-5b72befff82d)
+
 # Perfil Apto 1002
 - Propietario: Banco Mercantil
 - Celular: 
