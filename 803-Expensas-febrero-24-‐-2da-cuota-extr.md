@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/658cc75c-114e-4f7e-98fd-906c87dff065)
+
 # Perfil Apto 803
 - Propietaria: Eliany Añez de Suárez
 - Celular: +591 7000618
