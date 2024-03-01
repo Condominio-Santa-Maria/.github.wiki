@@ -1,4 +1,6 @@
 ![cre-bolivia](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/7544ae72-c997-4cd5-8268-20a1ab457f94)
+## Teléfono de emergencias 176 ó 3366666
+   Código fijo 279607
 
 ## Gestión 2024
 
