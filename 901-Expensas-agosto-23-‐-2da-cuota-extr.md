@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/bdf449e2-19d5-4b51-a827-d8e207fa1191)
+
 # Perfil Apto 901
 - Propietaria: Gabriela Lazzo
 - Celular: +591 71090310
