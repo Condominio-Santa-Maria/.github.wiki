@@ -1,6 +1,9 @@
 
 ![ico_entel](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/3a5fc316-713c-4dd1-b3fd-a25c96fdcca3)
 
+## Código cliente 222046407
+   Código cuenta  251016141
+
 ## Gestión 2024
 
 | Fecha de pago | N° factura | Mes         | Monto  | Total cancelado |
