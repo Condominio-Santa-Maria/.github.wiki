@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/f1da5191-5603-41c8-9792-bf917984d505)
+
 ## Gestión 2024
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
