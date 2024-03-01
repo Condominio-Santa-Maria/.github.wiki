@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/c1f3e831-52b5-4ac7-839d-db587a360f87)
+
 # Perfil Apto 702
 - Propietaria: Roxana Añez de Payo
 - Celular: +591 78140861
