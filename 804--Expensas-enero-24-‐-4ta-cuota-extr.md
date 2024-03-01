@@ -25,6 +25,7 @@
 |             | Marzo     |    Bs.    ,00|             |
 |             | Febrero   |    Bs.    ,00|             |
 | 04/01/24    | Enero     |    Bs. 650,00| 420         | 
+
 #### Gestión 2023
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
