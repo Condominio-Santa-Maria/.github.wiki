@@ -1,7 +1,10 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/49b5d56b-8cb9-49e3-9a87-93a73bc74921)
+
 # Perfil Apto 703
-- Propietaria: Encarnación Yamal
+- Propietaria: Wendy Davila
 - Danny Davila
-- Celular: +591 71091705
+- Celular: +591 76716301
 
 - ***Parqueo: 2
 - ***Baulera: 
