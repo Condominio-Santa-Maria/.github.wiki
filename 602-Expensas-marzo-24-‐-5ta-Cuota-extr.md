@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0e5b719b-1c0a-4d39-8efd-b29763594c3a)
+
 # Perfil Apto 602
 - Propietarios: Victor Hugo Inchausty
 - Celular: +591 63819284
@@ -67,3 +70,6 @@
 |    2023     | 13/12/23  | Bs. 350.00| Bs.1.050,00  |   400       |
 |    2023     | 16/11/23  | Bs. 350.00| Bs.  700,00  |   352       |
 |    2023     | 16/11/23  | Bs. 350.00| Bs.  350,00  |   352       |
+
+![departamento 602](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0153579e-3b47-4875-8e7f-a887d2521a31)
+
