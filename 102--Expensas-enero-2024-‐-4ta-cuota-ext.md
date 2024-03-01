@@ -1,5 +1,5 @@
 
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/ee43f3aa-ea5f-4401-891a-ed17c0e4204f)
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/fcd4312b-8c5f-4a0e-a1d7-3c2a7bf2d1cf)
 
 # Perfil Apto 102
 
