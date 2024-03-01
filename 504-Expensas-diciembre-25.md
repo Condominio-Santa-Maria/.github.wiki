@@ -1,4 +1,5 @@
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/8f0ab2aa-d6b7-4bbc-99ba-f1de9e76bf22)
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/7330c30e-8f96-4cfa-a46f-e9d8a4e99df8)
 
 # Perfil Apto 504
 Expensas canceladas, gestión 2023 completa 
@@ -86,5 +87,8 @@ Expensas canceladas, gestión 2023 completa
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
 |2023         |           | Bs. 350.00| Bs.    0.00  |             |
+
+![departamento 504](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/280219f1-3a14-4eb3-bd7f-aa75fec9db83)
+
 
 ### Multas sin multas
