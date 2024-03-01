@@ -1,5 +1,8 @@
+
+![dehniz](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/dd10242a-aab2-4246-9414-d9781b5337d9)
+
 # Perfil Apto 104
-- Propietario: Denhiz Soliz
+- Propietario: Dehniz Soliz
 - Celular: +591 77008256
 - Inquilinos
 - ***Mario Colomo
