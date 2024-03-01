@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/72428152-508a-4791-a305-09b61b27296a)
+
 # Perfil Apto 402
 Expensas canceladas, gestión 2023 completa 
 - Propietaria: Oscar Diego Leaño
