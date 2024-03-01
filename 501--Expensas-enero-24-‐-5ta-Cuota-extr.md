@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/66aec884-852b-445d-b59b-a1a6296674d8)
+
 # Perfil Apto 501
 - Propietaria: Romana Barbery
 - Celular: +591 77343521
