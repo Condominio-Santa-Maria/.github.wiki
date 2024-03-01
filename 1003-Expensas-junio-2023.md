@@ -1,5 +1,5 @@
 # Perfil Apto 1003
-- Propietario: Katitza Kubber
+- Propietario: Katitza Ivanovic de Kuber
 - Celular: +56 9 88761776
 - ***Parqueo: s/p
 - ***Baulera: 16
