@@ -1,5 +1,5 @@
 
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/9706e441-3c2b-48ef-a350-fe0b156456ce)
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/2e6d1120-671b-47a1-aefe-73c0a1ed21eb)
 
 - Propietaria: Urzula Echazú
 - Celular: +591 75015035
