@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/7ffa3b47-3874-46cf-b4cc-42462bcd6be6)
+
 # Perfil Apto 802
 - Propietaria: Jimena Villarraga
 - Celular: +591 77870868
