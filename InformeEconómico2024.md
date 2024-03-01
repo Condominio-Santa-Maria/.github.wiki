@@ -2,13 +2,13 @@
 
 
 
-## Deudas
+##  Moras
 > Son las moras de lo pagos de las expensas
 
 |Detalle          |Monto     |
 |-----------------|----------|
-|Gestión 2024     |     0,00 |
-|Gestión 2023     |32.200,00 |
+|Gestión 2024     | 5.600,00 |
+|Gestión 2023     |30.800,00 |
 |Gestión 2022     |31.500,00 |
 
 
@@ -17,7 +17,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2024     |   39.250,00   |
+|Gestión 2024     |   58.900,00   |
 |Gestión 2023     |  297.277,00   |
 
 
@@ -25,7 +25,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2023     |   30.042,00   |
+|Gestión 2023     |   32.842,00   |
 
 
 ## Gastos
@@ -34,9 +34,9 @@
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
 |    **TOTAL**                    | **305.362,18**  |
-|[SAGUAPAC](SAGUAPAC)             |  5.172,50       |
-|CRE                              |  1.686,90       |
-|Internet                         |    143,00       |
+|[SAGUAPAC](SAGUAPAC)             | 10.063,40       |
+|CRE                              |  3.195,50       |
+|Internet                         |    286,00       |
 |Portería                         |  6.683,50       |
 |Interlogi                        |  1.536,80       |
 |Limpieza                         |  2.872,90       |
