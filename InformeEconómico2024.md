@@ -33,17 +33,17 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | **305.362,18**  |
+|    **TOTAL**                    | **46.483,69 **  |
 |[SAGUAPAC](SAGUAPAC)             | 10.063,40       |
 |CRE                              |  3.195,50       |
 |Internet                         |    286,00       |
-|Portería                         |  6.683,50       |
-|Interlogi                        |  1.536,80       |
-|Limpieza                         |  2.872,90       |
-|Administración                   |  4.039,00       |
-|Mantenimiento de la piscina      |    600,00       |
-|Mantenimiento de jardinería      |    345,90       |
-|Mantenimiento edificio           |    580,00       |
+|Portería                         | 13.358,80       |
+|Interlogi                        |  3.489,60       |
+|Limpieza                         |  5.618,80       |
+|Administración                   |  6.645,50       |
+|Mantenimiento de la piscina      |  1.200,00       |
+|Mantenimiento de jardinería      |    365,90       |
+|Mantenimiento edificio           |  2.232,59       |
 
 
 ## Estado actual
@@ -51,22 +51,22 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo mes anterior       | 39.124,93    |
+|Saldo mes anterior       | 39.135,13    |
 |Saldo en efectivo        |     10.20    |
-|Expensas enero           | 20.050,00    |
-|Cuota extraordinaria     |  6.650,00    | 
-|Total recaudado          | 62.290,23    |
-|Egresos octubre          |-23.155,10    | 
-|Cuota Extraordinaria     |-23.444,00    | 
-|Saldo disponible         | 15.691,13    |
+|Expensas febrero         | 38.850,00    |
+|Cuota extraordinaria     |  9.398,00    | 
+|Total recaudado          | 87.493,33    |
+|Egresos octubre          |-23.328,59    | 
+|Cuota Extraordinaria     |-32.842,00    | 
+|Saldo disponible         | 31.322,74    |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco enero     | 39.124,93    |
-|Saldo en efectivo        |     10,20    |
-|    **TOTAL**            |**39.135,13** |
+|Saldo en banco febrero   | 63.987,63    |
+|Saldo en efectivo        |    177,11    |
+|    **TOTAL**            |**64.164,74** |
 _________________________________________________________________________
 
 
