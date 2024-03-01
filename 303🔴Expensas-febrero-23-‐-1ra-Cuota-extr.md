@@ -1,5 +1,4 @@
-
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0b196297-5425-4f7b-9218-0a8abfb9b330)
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/a287ab8d-65a6-4b86-83d3-d9d93e6b649e)
 
 # Perfil Apto 303
 - Propietaria: Ana Gloria Ponce de León
