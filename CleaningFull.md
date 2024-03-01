@@ -1,3 +1,6 @@
+## Propietaria Alejandra Rodrigues
+   Celular 68842175
+
 ## Gestión 2024
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
