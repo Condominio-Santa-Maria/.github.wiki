@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/e5834c8c-ff44-414d-a1a7-cc0847b3cbff)
+
 # Perfil Apto 302
 - Propietaria: Urzula Echazú
 - Celular: +591 75015035
