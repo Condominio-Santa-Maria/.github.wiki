@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/65070318-1177-4d8b-8d21-acd88a1a4210)
+
 # Perfil Apto 502
 - Propietaria: Andrés Aguilera
 - Celular: +591 79913000
