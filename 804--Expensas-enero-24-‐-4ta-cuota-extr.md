@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0aa30330-7b2f-42c8-b478-8a2ec3137aaa)
+
 # Perfil Apto 804
 - Propietaria: Carol Gainsborg
 - Celular: +591 77883567
