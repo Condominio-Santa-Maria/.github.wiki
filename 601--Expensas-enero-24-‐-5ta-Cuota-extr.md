@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/83c31b9a-3fe0-4091-ab81-f0ec34ee879a)
+
 # Perfil Apto 601
 - Propietaria: Rommy Moreno
 - Celular: +591 77657496
