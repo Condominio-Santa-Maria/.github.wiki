@@ -1,4 +1,5 @@
 
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/6c8288d2-36c6-4348-a259-03d393a9d7c8)
 
 # Perfil Apto 203
 - Propietaria: Rosa Cordero
@@ -74,5 +75,8 @@
 |    2023     | 05/12/23  | Bs. 348,00| Bs.1.044,00  |    379      |
 |    2023     | 05/11/23  | Bs. 348,00| Bs.  696,00  |    326      |
 |    2023     | 06/10/23  | Bs. 348,00| Bs.  348,00  |    293      |
+
+![departamento 203](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/b5d02f67-cd91-43e2-a26a-02f6ca866353)
+
 
 ### Multas sin multas
