@@ -3,6 +3,9 @@
 
 SAGUAPAC es un Cooperativa de servicio de agua potable y saneamiento básico, sin fines de lucro, que presta sus servicios en la ciudad de Santa Cruz de la Sierra
 
+## Teléfono de emergencia 78000333 ó 3522323
+   Código asociado 050408330
+
 ## Gestión 2024
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
