@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/70dfde34-9c43-4456-aecf-aca9a9fe11ca)
+
 # Perfil Apto 704
 - Propietario: Arturo Payo
 - Celular: +591 77641111
