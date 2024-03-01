@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/43437a74-00df-46d7-886b-a2f9a6b37ca6)
+
 # Perfil Apto 304
 - Propietaria: Jorge Siles
 - Celular: +591 69092755
