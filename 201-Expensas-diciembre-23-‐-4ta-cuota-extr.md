@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/dfceb827-cd5d-43ab-9ad7-b932eb3f5e5c)
+
 # Perfil Apto 201
 - Propietario: Vania LLanos
 - Celular: +591 70841520
@@ -66,4 +69,7 @@
 |   2024      | 23/01/24  | Bs. 350.00| Bs.1.050,00  |  410        |
 |   2024      | 23/01/24  | Bs. 350.00| Bs.  700.00  |  410        |
 |   2024      | 23/01/24  | Bs. 350.00| Bs.  350,00  |  410        |
+
+![departamento 201](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/d68ba31d-7282-4f3b-8799-18c4852782f0)
+
 ### Multas sin multas
