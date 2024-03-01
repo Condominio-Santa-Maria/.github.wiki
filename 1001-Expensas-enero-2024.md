@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/137e8eec-8183-4d67-854d-58f5c84fd558)
+
 # Perfil Apto 1001
 - Propietarios: Daniela Hurtado
 - Celular: +591 60095523
