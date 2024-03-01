@@ -65,4 +65,6 @@
 |    2024     |  10/02/24 | Bs. 350.00| Bs.1.050.00  |   471       |
 |    2023     |  09/12/23 | Bs. 350.00| Bs.  700.00  |   391       |
 |    2023     |  10/11/23 | Bs. 350.00| Bs.  350.00  |   345       |
+
 ### Multas sin multas
+![departamento 302](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/35b73af4-cea7-4e8b-8fe3-648eed663cdd)
