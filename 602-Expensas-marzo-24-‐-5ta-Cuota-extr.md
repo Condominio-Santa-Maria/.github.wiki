@@ -1,5 +1,5 @@
 
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0e5b719b-1c0a-4d39-8efd-b29763594c3a)
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/5b6c25ad-60d5-4ad8-a7da-1d90ab912445)
 
 # Perfil Apto 602
 - Propietarios: Victor Hugo Inchausty
