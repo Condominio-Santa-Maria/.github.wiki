@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/fe7a0bb1-8426-4d8e-97e9-9e670da13e07)
+
 # Perfil Apto 604
 - Propietaria: Edgar Romero
 - Celular: +591 70033935
