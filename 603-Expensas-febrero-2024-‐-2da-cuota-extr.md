@@ -67,3 +67,5 @@
 |    2023     |  02/10/23 | Bs. 350.00| Bs.  350.00  |    278      |
 
 ### Multas Debe 2 alquileres: 1. El salón; 2. La churrasquera
+
+![departamento 603](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/784a840d-6f02-42ad-abc3-8d9674802431)
