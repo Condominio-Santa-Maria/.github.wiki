@@ -1,5 +1,5 @@
 
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/e5834c8c-ff44-414d-a1a7-cc0847b3cbff)
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/edbf53d3-18ab-4ffe-9367-97a60f18c971)
 
 # Perfil Apto 302
 - Propietaria: Urzula Echazú
