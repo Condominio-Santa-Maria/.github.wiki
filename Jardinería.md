@@ -1,3 +1,16 @@
+Gastos de mantenimiento 
+
+## Gestión 2024
+
+| Fecha de compra| N° recibo| Mes       | Monto     |Total cancelado|   Detalle       |
+|----------------|----------|-----------|-----------|---------------|-----------------|
+| 23/01/24       |  277     | Enero     |     10,00 |    345,00     |Compra de dos plantas, 1 dólar y 1 chispita|
+| 11/01/24       |  273     | Enero     |     55,00 |    335,00     |Compra de tierra abonada y transporte|
+| 10/01/24       |  272     | Enero     |    140,00 |    280,00     |Compra de 6 jazmines trepadores a 20 bs c/u y transporte|
+| 09/01/24       |  271     | Enero     |    140,00 |    140,00     |Compra de plantas 2 helechos 25bs  c/u, 1 alas de angel bs 40, 2 jazmines  trepadores 20 bs c/u y tres flores a 5bs c/u; trasporte bs 20|
+
+## Gestión 2023
+
 | Fecha de pago | N° recibo| Mes         | Monto     | Total cancelado |
 |---------------|----------|-------------|-----------|-----------------|
 | 24/07/2023    | 180      | Julio       |    150,00 |         730,00  |
