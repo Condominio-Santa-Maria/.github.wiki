@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/fff3cb99-b44b-442f-9a9b-1fc60aeef147)
+
 # Perfil Apto 903
 - Propietaria: Carmen Sonia Añez
 - Celular: +591 77301654
