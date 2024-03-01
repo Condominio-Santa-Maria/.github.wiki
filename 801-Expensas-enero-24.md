@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/ea1c01c9-66b9-4bb8-aa6a-7e18a5a12ae2)
+
 # Perfil Apto 801
 - Propietaria: Magaly Sandy Encinas
 - Celular: +591 72886513
