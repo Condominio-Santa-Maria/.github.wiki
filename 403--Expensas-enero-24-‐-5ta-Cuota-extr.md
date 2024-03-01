@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/cfbae24d-1ed1-4699-b9a5-c96b1ff7272c)
+
 # Perfil Apto 403
 - Propietaria: María Norah Zubieta
 - Celular: +591 75637331
@@ -67,3 +70,5 @@
 |    2023     |  07/12/23 | Bs. 350.00| Bs.1.050,00  |   380       |
 |    2023     |  04/11/23 | Bs. 350.00| Bs.  700,00  |   325       |
 |    2023     |  03/10/23 | Bs. 350.00| Bs.  350,00  |   283       |
+
+![departamento 403](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/70aefb2c-6b63-4f7a-8f9b-8d6446bf8a9c)
