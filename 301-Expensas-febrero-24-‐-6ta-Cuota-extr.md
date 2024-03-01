@@ -1,3 +1,7 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0e9e8f68-d146-4eb6-b5e6-7fec3869790c)
+
+
 # Perfil Apto 301
 - Propietaria: Gloria Vera Viaña
 - Celular: +591 76006515
