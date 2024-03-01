@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/3eac00c4-bb47-40e0-b462-052452e7ff6c)
+
 # Perfil Apto 902
 - Propietario: Oscar Betancourt
 - Celular: +591 77398089
