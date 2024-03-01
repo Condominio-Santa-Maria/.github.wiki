@@ -1,6 +1,7 @@
-# Perfil Apto 303
-(Con compromiso de pago)
 
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0b196297-5425-4f7b-9218-0a8abfb9b330)
+
+# Perfil Apto 303
 - Propietaria: Ana Gloria Ponce de León
 - Celular: +591 78413135
 - **Ana Gloria Ponce de León (hija)
