@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/ba379014-9eab-43a7-b1b2-08f9548a6abb)
+
 # Perfil Apto 404
 
 - Propietarios: Miguel Rivas
@@ -66,3 +69,5 @@
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
 |2023         |           | Bs. 350.00| Bs.    0.00  |             |
+
+![departamento 404](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/24e9c76c-7933-417e-b76d-7efab5725836)
