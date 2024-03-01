@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/12a1bd82-49a4-4968-b679-2b62d2d3475f)
+
 # Perfil Apto 701
 - Propietaria: Viviana Roca
 - Celular: +591 77611550
