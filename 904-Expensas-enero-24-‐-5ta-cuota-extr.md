@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/f94ea5c4-b82f-4721-9446-c478cd370b12)
+
 # Perfil Apto 904
 - Propietario: Cristhian Vega
 - Celular: +591 71623332
