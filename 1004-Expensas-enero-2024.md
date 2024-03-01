@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/7060d5cb-3a98-4622-93ae-687a6527d24c)
+
 # Perfil Apto 1004
 - Propietaria: Lorena Landivar
 - Celular: +591 76076028
