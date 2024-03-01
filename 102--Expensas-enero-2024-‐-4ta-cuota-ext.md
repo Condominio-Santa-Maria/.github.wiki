@@ -74,4 +74,7 @@
 |    2023     | 29/12/23  | Bs. 350.00| Bs.  350.00  |   410       |
 |    2023     | 08/11/23  | Bs. 350.00| Bs.  350.00  |   338       |
 
+![departamento 102](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/46cc5f92-7ffa-4399-912a-7d80fd3e21aa)
+
+
 ### Multas sin multas
