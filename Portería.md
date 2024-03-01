@@ -1,3 +1,6 @@
+## Propietario Santos Cárdenas
+   Celular 75609914
+
 ## Gestión 2024
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
