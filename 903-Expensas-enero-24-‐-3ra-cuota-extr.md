@@ -68,3 +68,6 @@
 | Gestion     |   Fecha   |   Cuota    | Monto Pagado |N° de Recibo |
 |-------------|-----------|------------|--------------|-------------|
 |    2024     |  10/02/24 | Bs.1.000,00| Bs.1.000,00  |    469      |
+
+![departamento 903](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/20993813-c1cb-495a-9c13-10de1b871f51)
+
