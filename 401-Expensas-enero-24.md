@@ -1,3 +1,6 @@
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/a4fc282a-0974-4e44-a930-f664a80a9cf4)
+
 # Perfil Apto 401
 - Propietaria: Milka Barrientos
 - Celular: +591 68937866
