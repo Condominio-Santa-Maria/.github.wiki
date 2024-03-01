@@ -1,4 +1,7 @@
-# Perfil Apto 503
+
+![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/4561c88c-6942-459d-9614-3962966e41d6)
+
+# # Perfil Apto 503
 - Propietaria: Edith Loma
 - Celular: +591 77024136
 
