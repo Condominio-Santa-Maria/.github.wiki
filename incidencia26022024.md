@@ -1,10 +1,11 @@
-# Refaccion cerámica Terraza
+# Refacción cerámica Terraza
 
 ## Descripción del problema
-Aquí explicar el porque se estan fregando las ceramicas.
+El  calor tan fuerte esta haciendo saltar las cerámicas, además que según Alcides han pintado con ricuplast el piso antes de colocar las cerámicas
 
 ## Solución del problema
-Aquí explicar como se esta solucionando 
+Se esta utilizando cemento cola para porcelanato, para uso de exteriores, porque tiene mas durabilidad. También se esta utilizando sika como impermeabilizante con el cemento cola, para ayudar a la impermeabilización. Por este motivo también se quiere ver el cemento cola de sika que ya viene con impermeabilizante.
+Este trabajo de reacomodar las cerámicas se viene realizando desde el 2023
 
 ## Gastos
 
