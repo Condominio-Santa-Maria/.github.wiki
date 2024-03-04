@@ -28,8 +28,8 @@
 |             | Mayo      |    Bs.   0,00|             |
 |             | Abril     |    Bs.   0,00|             |
 |             | Marzo     |    Bs.   0,00|             |
-|             | Febrero   |    Bs.   0,00|             |
-| 07/02/24    | Enero     |    Bs. 700,00|             |
+| 04/03/24    | Febrero   |    Bs. 650,00|   492       |
+| 07/02/24    | Enero     |    Bs. 700,00|   466       |
 
 
 #### Gestión 2023
@@ -67,6 +67,7 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota    | Monto Pagado |N° de Recibo |
 |-------------|-----------|------------|--------------|-------------|
+|    2024     |  04/03/24 | Bs.  500,00| Bs.1.500,00  |    469      |
 |    2024     |  10/02/24 | Bs.1.000,00| Bs.1.000,00  |    469      |
 
 ![departamento 903](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/20993813-c1cb-495a-9c13-10de1b871f51)
