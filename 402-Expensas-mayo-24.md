@@ -24,7 +24,7 @@ Expensas canceladas, gestión 2023 completa
 |             | Agosto    |    Bs.   0.00|             |
 |             | Julio     |    Bs.   0.00|             |
 |             | Junio     |    Bs.   0.00|             |
-|             | Mayo      |    Bs.   0.00|             |
+|  01/03/24   | Mayo      |    Bs. 650.00|  488        |
 |  10/01/24   | Abril     |    Bs. 650.00|  433        |
 |  01/12/23   | Marzo     |    Bs. 650.00|  361        |
 |  01/11/23   | Febrero   |    Bs. 650.00|  315        |
