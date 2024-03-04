@@ -11,7 +11,7 @@ Este trabajo de reacomodar las cerámicas se viene realizando desde el 2023
 
 |   Fecha   |                           Descripción                                | Costo Bs. | Responsable del arreglo |  Recibo |
 |-----------|----------------------------------------------------------------------|-----------|-------------------------|---------|
-|  29/02/24 |Refacción del piso de la terraza recolocado de  39 cerámicas 1er pago |   100,00  |   pagado a Alcides Barba|  288    |
+|  29/02/24 |Refacción del piso de la terraza recolocado de 74 cerámicas 1er pago  |   100,00  |   pagado a Alcides Barba|  288    |
 |  28/02/24 |Compra de esmeril, disco de desgaste para limpiar las cerámicas       |    70,00  |                         | 9088301 |
 |  27/02/24 |Compra de cemento cola sika con impermeabilizante                     |    61,66  |                         |  204743 |
 |  27/02/24 |Refacción del piso de la terraza recolocado de  17 cerámicas          |   100,00  |   pagado a Alcides Barba|  288    |
