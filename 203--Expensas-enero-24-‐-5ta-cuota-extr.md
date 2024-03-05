@@ -2,13 +2,10 @@
 ![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/6c8288d2-36c6-4348-a259-03d393a9d7c8)
 
 # Perfil Apto 203
-- Propietaria: Rosa Cordero
+- Propietaria: Rosa Carreño de Cordero
 - Celular: +591 70820363
 -Inquilinos
-- ***Ariel Ortega
-- ***Celular: 70012656
-- ***Teresa Días
-- ***Celular: 70282020
+-
 - ***Parqueo: 12
 - ***Baulera: 
 - ***Mascotas: s/m
@@ -70,6 +67,7 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|    2024     | 05/04/24  | Bs. 348,00| Bs.2.100,00  |    503      |
 |    2024     | 03/02/24  | Bs. 348,00| Bs.1.740,00  |    452      |
 |    2024     | 04/01/24  | Bs. 348,00| Bs.1.392,00  |    423      |
 |    2023     | 05/12/23  | Bs. 348,00| Bs.1.044,00  |    379      |
