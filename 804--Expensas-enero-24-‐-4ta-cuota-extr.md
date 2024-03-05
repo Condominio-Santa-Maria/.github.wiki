@@ -26,7 +26,7 @@
 |             | Mayo      |    Bs.    ,00|             |
 |             | Abril     |    Bs.    ,00|             |
 |             | Marzo     |    Bs.    ,00|             |
-|             | Febrero   |    Bs.    ,00|             |
+| 04/03/24    | Febrero   |    Bs. 650,00| 497         |
 | 04/01/24    | Enero     |    Bs. 650,00| 420         | 
 
 #### Gestión 2023
