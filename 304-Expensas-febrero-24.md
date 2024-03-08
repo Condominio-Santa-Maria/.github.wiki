@@ -28,7 +28,7 @@
 |             | Mayo      |    Bs.   0,00|             |
 |             | Abril     |    Bs.   0,00|             |
 |             | Marzo     |    Bs.   0,00|             |
-|             | Febrero   |    Bs.   0,00|             |
+|  7/03/24    | Febrero   |    Bs. 500,00|    514      |
 |  11/02/24   | Enero     |    Bs. 500,00|    472      |
 
 
