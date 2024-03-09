@@ -8,6 +8,9 @@
 - ***Baulera: 
 - ***Mascotas: s/m
 ## Incidencias
+![BMS solicitud de pago](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/114638d9-fa7b-46f4-bc85-5a78f6b7a456)
+![BMS solicitud de pago2](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/a73d4b5e-511c-4d52-bac7-11eeea2f8dba)
+
 - Departamento en remate por el banco mercantil 
   Último pago registrado fue el 17 de octubre de 2018 correspondiente al mes de septiembre/18 
 - Detalle de la deuda
