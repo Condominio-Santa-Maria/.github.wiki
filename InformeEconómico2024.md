@@ -1,6 +1,4 @@
 
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/684cc60e-78e5-4280-b083-ec54b597887a)
-
 # Informe económico 2024
 
 
