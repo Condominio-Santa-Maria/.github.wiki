@@ -12,7 +12,9 @@
 ![BMS solicitud de pago2](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/a73d4b5e-511c-4d52-bac7-11eeea2f8dba)
 
 - Departamento en remate por el banco mercantil 
+
   Último pago registrado fue el 17 de octubre de 2018 correspondiente al mes de septiembre/18 
+
 - Detalle de la deuda
 
 | Gestión |  Detalle   |Expensas | Total Expensas| Multa por mes  | total Multa | Total deuda por año | Total de la deuda  |
