@@ -26,11 +26,12 @@
 |   2018  |   3 meses  | 500,00  |    1.500,00   |     100,00     |    300,00   |       1.800,00      |           1.800,00 |           
 
 ##Cuotas extraordinarias no canceladas
-##Total de mora en cuotas extraordinarias 9.520.42
 
-##1 de octubre de 2023 se comenzó a cobrar la cuota extraordinaria para el pintado y arreglo de la fachada del edificio 4.267,92 bs 
-##25 de septiembre del 2019 cuota extraordinaria 800,00 bs cambio de piso de la terraza y colocado de baranda
-##2 de febrero del 2012 cuota extraordinaria refacción y pintado del edificio 4.452,50 bs.  no cancelada
+- Total de mora en cuotas extraordinarias 9.520.42
+
+- 1 de octubre de 2023 se comenzó a cobrar la cuota extraordinaria para el pintado y arreglo de la fachada del edificio 4.267,92 bs 
+- 25 de septiembre del 2019 cuota extraordinaria 800,00 bs cambio de piso de la terraza y colocado de baranda
+- 2 de febrero del 2012 cuota extraordinaria refacción y pintado del edificio 4.452,50 bs.  no cancelada
 
 ## Estado económico
 ### Pago de expensas
