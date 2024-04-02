@@ -1,4 +1,4 @@
-## Propietaria Alejandra Rodrigues
+## Propietaria Alejandra Rodriguez
    Celular 68842175
 
 ## Gestión 2024
@@ -14,26 +14,27 @@
 |               |            | Mayo         | 2.400,00 |                 | Cleaning Full        |
 |               |            | Abril        | 2.400,00 |                 | Cleaning Full        |
 |               |            | Marzo        | 2.400,00 |                 | Cleaning Full        |
-|               |            | Febrero      | 2.400,00 |                 | Cleaning Full        |
+| 01/03/2024    |    12      | Febrero      | 2.400,00 |  7.200,00       | Cleaning Full        |
 | 02/02/2024    |     8      | Enero        | 2.400,00 |  4.800,00       | Cleaning Full        |
 | 02/01/2024    |     6      | Diciembre/23 | 2.400,00 |  2.400,00       | Cleaning Full        |
 
 Compras de material de limpieza
-
-|Fecha de compra| N° Recibo   | Mes          | Monto    | Total cancelado |
-|---------------|-------------|--------------|----------|-----------------|
-|               |             | Diciembre    |          |                 |
-|               |             | Noviembre    |          |                 |
-|               |             | Octubre      |          |                 |
-|               |             | Septiembre   |          |                 |
-|               |             | Agosto       |          |                 |
-|               |             | Julio        |          |                 |
-|               |             | Junio        |          |                 |
-|               |             | Mayo         |          |                 |
-|               |             | Abril        |          |                 |
-|               |             | Marzo        |          |                 |
-| 03/02/2024    | 79388 - 281 | Febrero      |   345,90 |      818,80     |
-| 04/01/2024    |140938 - 267 | Enero        |   472,90 |      472,90     |
+  
+|Fecha de compra| N° Recibo   | Mes          | Monto    | Total cancelado |               Concepto           |
+|---------------|-------------|--------------|----------|-----------------|----------------------------------|
+|               |             | Diciembre    |          |                 |                                  |
+|               |             | Noviembre    |          |                 |                                  |
+|               |             | Octubre      |          |                 |                                  |
+|               |             | Septiembre   |          |                 |                                  |
+|               |             | Agosto       |          |                 |                                  |
+|               |             | Julio        |          |                 |                                  |
+|               |             | Junio        |          |                 |                                  |
+|               |             | Mayo         |          |                 |                                  |
+|               |             | Abril        |          |                 |                                  |
+| 04/03/2024    | 293         | Marzo        |    80,00 |    1.377,90     |Apoyo en la limpieza del depósito |
+| 04/03/2024    | 1093-297-83392-309 | Marzo |   479,10 |    1.297,90     |Compra de material y transporte   |
+| 03/02/2024    | 79388 - 281 | Febrero      |   345,90 |      818,80     |Compra de material y transporte   |
+| 04/01/2024    |140938 - 267 | Enero        |   472,90 |      472,90     |Compra de material y transporte   |
 
 ## Gestión 2023
 
