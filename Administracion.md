@@ -12,7 +12,7 @@
 |               |            | Mayo         |     0,00 |      0,00       |
 |               |            | Abril        |     0,00 |      0,00       |
 |               |            | Marzo        |     0,00 |      0,00       |
-|               |            | Febrero      |     0,00 |      0,00       |
+| 01/03/2024    |    295     | Febrero      | 3.090,00 |  9.720,00       |
 | 02/02/2024    |    278     | Enero        | 3.090,00 |  6.180,00       |
 | 03/01/2024    |    264     | Diciembre/23 | 3.090,00 |  3.090,00       |
 
@@ -25,6 +25,7 @@
 ## Vacaciones
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
 |---------|-------------------|------------------|------------------|
+|  2023   |         1         |       30/03/2024 |      10          |
 |  2023   |         4         | 14 al 17/02/2024 |      11          |
 |  2022   |    Completa       |                  |       0          |
 
@@ -33,9 +34,9 @@
 
 |      Detalle de gastos administrativos        |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
-| Gastos de material de escritorio              |      86,00 |      86,50   |
-| Compras oficina mouse, teclado y parlantes    |     318,50 |     318,50   |
-| Gastos de transporte                          |      70,00 |      70,00   |
+| Gastos de material de escritorio              |      86,00 |     514,50   |
+| Compras oficina mouse, teclado y parlantes    |     318,50 |     428,50   |
+| Gastos de transporte                          |     110,00 |     110,00   |
 | Gastos Abogados                               |       0,00 |       0,00   |
 
 
