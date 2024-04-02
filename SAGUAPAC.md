@@ -19,7 +19,7 @@ SAGUAPAC es un Cooperativa de servicio de agua potable y saneamiento básico, si
 |               |            | Junio       |           |                 |
 |               |            | Mayo        |           |                 |
 |               |            | Abril       |           |                 |
-|               |            | Marzo       |           |                 |
+|  13/03/24     |  6440390   | Marzo       |  4.357,30 |   14.420,70     |
 |  23/02/24     |  6157627   | Febrero     |  4.890,90 |   10.063,40     |
 |  15/01/24     |  5874288   | Enero       |  5.172,50 |    5.172,50     |
 
