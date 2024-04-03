@@ -66,7 +66,7 @@
 |05/02/22     | Enero     |    Bs. 650.00| 2225        |         
 
 ### Cuotas pintado
-| Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
+| Gestión     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
 |   2024      | 20/03/24  | Bs. 350.00| Bs.2.100,00  |  530        |
 |   2024      | 26/02/24  | Bs. 350.00| Bs.1.750,00  |  480        |
