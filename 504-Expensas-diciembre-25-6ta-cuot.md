@@ -86,7 +86,12 @@ Expensas canceladas, gestión 2023 completa
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
-|2023         |           | Bs. 350.00| Bs.    0.00  |             |
+|   2024      | 02/04/24  | Bs. 350.00| Bs.2.100,00  |  542        |
+|   2024      | 02/04/24  | Bs. 350.00| Bs.1.750,00  |  542        |
+|   2024      | 02/04/24  | Bs. 350.00| Bs.1.400,00  |  542        |
+|   2024      | 02/04/24  | Bs. 350.00| Bs.1.050,00  |  542        |
+|   2024      | 02/04/24  | Bs. 350.00| Bs.  700.00  |  542        |
+|   2024      | 02/04/24  | Bs. 350.00| Bs.  350,00  |  542        |
 
 ![departamento 504](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/280219f1-3a14-4eb3-bd7f-aa75fec9db83)
 
