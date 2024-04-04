@@ -34,6 +34,13 @@ Dado que se ha ofrecido un precio preferencial para el condominio:
 1. **Reconocimiento del Adelanto**: Asegurar que el adelanto de 2000 bs entregado al abogado sea reconocido y descontado del monto total del servicio.
 2. **Definición de Pagos Futuros**: Establecer un cronograma y montos de pagos futuros, considerando los servicios que se requieran y cualquier costo adicional que pueda surgir.
 
+
+## Adecuación
+
+Requisitos para obtener la personeria Jurídica.
+
+[Descargar Aquí https://gacetaoficial.santacruz.gob.bo](https://gacetaoficial.santacruz.gob.bo/archivos/Federacion%20-%20confederacion%20-%20personas%20juridicas.pdf)
+
 ## Conclusión
 
 La obtención de la personería jurídica para el Condominio Santa Maria 1 no es solo un paso administrativo, sino una afirmación de la identidad y seriedad del condominio en su gestión y relaciones externas. Con la guía legal adecuada y el compromiso de todos los residentes, este proceso se llevará a cabo exitosamente, brindando un marco legal sólido para futuras gestiones y decisiones.
