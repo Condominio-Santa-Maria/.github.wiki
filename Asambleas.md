@@ -1,3 +1,4 @@
 - [13/10/2023 (Asamblea 2 Arreglo de facha)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea13102023)
 - [26/07/2023 (Asamblea Pintado y Guardias)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea26072023)
 - [06/03/2024 (Asamblea Pintado 2)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea06032024)
+- [04/04/2024 (Asamblea + Arquitecta)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea03042024
