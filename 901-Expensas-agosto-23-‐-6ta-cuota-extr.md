@@ -71,5 +71,7 @@
 |    2024     | 05/03/24  | Bs. 350.00| Bs.1.050.00  |   505       |
 |    2023     | 16/12/23  | Bs. 350.00| Bs.  700.00  |   404       |
 |    2023     | 17/11/23  | Bs. 350.00| Bs.  350.00  |   354       |
+![plan de pagos 901](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/4ae145e8-de32-4208-907c-c5cc35303f48)
+
 
 ![departamento 901](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/3b79b749-423b-4757-8bef-a3798a10b136)
