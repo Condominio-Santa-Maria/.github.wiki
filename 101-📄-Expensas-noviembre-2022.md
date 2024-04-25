@@ -1,6 +1,8 @@
 
 ![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0c81d5fe-3cb9-49f0-b9ca-b24eb62e664e)
 
+![WhatsApp Image 2024-04-25 at 09 06 39](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/68158531-aad1-4a4a-b84f-44a42acc877c)
+
 # Perfil Apto 101 
   (Con compromiso de pago)
 - Propietarios: Gabriela Moreno
