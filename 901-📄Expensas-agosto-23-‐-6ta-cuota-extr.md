@@ -37,7 +37,7 @@
 |             | Diciembre |    Bs.   0.00|             |
 |             | Noviembre |    Bs.   0.00|             |
 |             | Octubre   |    Bs.   0.00|             |
-|             | Septiembre|    Bs.   0.00|             |
+| 07/05/24    | Septiembre|    Bs. 400.00| 604         |
 | 17/12/23    | Agosto    |    Bs. 800.00| 403         |
 | 06/11/23    | Julio     |    Bs. 700.00| 334         |
 | 30/09/23    | Junio     |    Bs. 700.00| 275         |
