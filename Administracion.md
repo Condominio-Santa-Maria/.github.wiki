@@ -30,6 +30,8 @@
 |  2023   |         1         |       30/03/2024 |      10          |
 |  2023   |         4         | 14 al 17/02/2024 |      11          |
 |  2022   |    Completa       |                  |       0          |
+
+
 Solicitudes
 
 Se solicitó doblar el horario de trabajo el dia martes 21 de mayo por motivos personales y trabajar doble turno el dia miercoles 22 de mayo (aprobada)
