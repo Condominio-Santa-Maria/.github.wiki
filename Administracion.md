@@ -26,10 +26,12 @@
 ## Vacaciones
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
 |---------|-------------------|------------------|------------------|
+|  2023   |         2         | 29 al 30/04/2024 |       8          |
 |  2023   |         1         |       30/03/2024 |      10          |
 |  2023   |         4         | 14 al 17/02/2024 |      11          |
 |  2022   |    Completa       |                  |       0          |
 
+Se solicitó doblar el horario de trabajo el dia martes 21 de mayo por motivos personales y trabajar doble turno el dia miercoles 22 de mayo
 
 ## Gastos administrativos
 
