@@ -35,6 +35,7 @@
 Solicitudes
 
 Se solicitó doblar el horario de trabajo el dia martes 21 de mayo por motivos personales y trabajar doble turno el dia miercoles 22 de mayo (aprobada)
+Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condominio el dia 1ro de junio, de esta forma se reponen las horas
 
 ## Gastos administrativos
 
