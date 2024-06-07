@@ -50,11 +50,11 @@
 |             | Abril     |    Bs.   0.00|             |
 |             | Marzo     |    Bs.   0.00|             |
 |             | Febrero   |    Bs.   0.00|             |
-|             | Enero     |    Bs.   0.00|             |
+|04/06/24     | Enero     |    Bs. 550,00| 632 - 633   |
 #### Gestión 2022
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|26/04/24     | Diciembre |    Bs. 350.00| 576         |
+|26/04/24     | Diciembre |    Bs. 800.00| 576 - 632   |
 |10/01/24     | Noviembre |    Bs. 800.00| 432 - 575   |
 |11/12/23     | Octubre   |    Bs. 800.00| 395         |
 |11/11/23     | Septiembre|    Bs. 800.00| 349         |
