@@ -42,7 +42,7 @@ Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condomin
 
 ## Gastos administrativos
 
-|      Detalle de gastos administrativos        |   Monto    | Total gastos |
+|    Detalle de gastos administrativos G-2024   |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
 | Gastos de material de escritorio              |      86,00 |     514,50   |
 | Compras oficina mouse, teclado y parlantes    |     318,50 |     428,50   |
