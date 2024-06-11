@@ -10,9 +10,9 @@
 |               |            | Agosto      |           |                 |
 |               |            | Julio       |           |                 |
 |               |            | Junio       |           |                 |
-|               |            | Mayo        |           |                 |
-|               |            | Abril       |           |                 |
-| 01/04/2024    |            | Marzo       |           |                 |
+|               |            | Mayo        | 1.252,80  |    8.769,60     |
+| 03/05/2024    |   8518     | Abril       | 1.252,80  |    6.264,00     |
+| 02/04/2024    |   8085     | Marzo       | 1.252,80  |    5.011,20     |
 | 05/03/2024    |   7239     | Febrero     | 1.252,80  |    3.758,40     |
 | 05/02/2024    |   6414     | Enero       | 1.252,80  |    2.505,60     |
 | 03/01/2024    |   5532     | Diciembre/23| 1.252,80  |    1.252,80     |
@@ -20,6 +20,8 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
+| 17/05/2024     |    9503    |  Mayo     | 2.467,38  |  5.562,05       |Cambio de resorte de seguridad, guiador inferior compact 9263029-1 y deslizadera contrap para G-51 en ambos elevadores |
+| 15/04/2024     |    8518    |  Abril    | 1.470,67  |  3.094,67       |Cambio de placa externa y dos pulsadores P5 | 
 | 12/03/2024     |    416     |  Marzo    |   640,00  |  1.624,00       |Reparación y mantenimiento de 2 módulos de control | 
 | 22/02/2024     |    375     |  Febrero  |   700,00  |    984,00       |Reparación y mantenimiento de 2 módulos de control | 
 | 09/01/2024     |    284     |   Enero   |   284,00  |    284,00       |Fabricado de 2 pulsadores Led 24v| 
