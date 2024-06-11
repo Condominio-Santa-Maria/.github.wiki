@@ -8,9 +8,8 @@
 |               |            | Septiembre   |     0,00 |      0,00       |
 |               |            | Agosto       |     0,00 |      0,00       |
 |               |            | Julio        |     0,00 |      0,00       |
-|               |            | Junio        |     0,00 |      0,00       |
-|               |            | Mayo         |     0,00 |      0,00       |
-|               |            | Abril        |     0,00 |      0,00       |
+| 01/06/2024    |    331     | Junio        | 3.182,70 | 18.632,70       |
+| 02/05/2024    |    322     | Abril        | 3.090,00 | 15.450,00       |
 | 01/04/2024    |    310     | Marzo        | 3.090,00 | 12.360,00       |
 | 01/03/2024    |    295     | Febrero      | 3.090,00 |  9.720,00       |
 | 02/02/2024    |    278     | Enero        | 3.090,00 |  6.180,00       |
@@ -18,10 +17,13 @@
 
 ## Beneficios sociales
 
-| Fecha de pago | N° Recibo  |         Detalle            | Monto    |   Total   |
-|---------------|------------|----------------------------|----------|-----------|
-|  15/04/24     |  314       | Beneficios sociales G-2022 |  3.090,00|  6.180,00 |
-|  11/11/23     |  240       | Beneficios sociales G-2022 |  3.090,00|  3.090,00 |
+| Fecha de pago | N° Recibo  |                   Detalle                 | Monto    |   Total   |
+|---------------|------------|-------------------------------------------|----------|-----------|
+|  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50|  3.553,50 |
+|  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|  3.090,00 |
+
+Gestión 2023
+|  11/11/23     |  240       | Beneficios sociales G-2022                |  3.090,00|  3.090,00 |
 
 ## Vacaciones
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
