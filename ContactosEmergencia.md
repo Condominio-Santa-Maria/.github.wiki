@@ -6,23 +6,10 @@
 |Pintor|Mario|79855456|
 |Carpintero y tapicero|Pablo|75678997|
 
+|Electrico y plomero|Enrique Chantey|62099890|
+|Eléctrico, plomero y técnico de calefón|Alvaro Vega|77011811|
+|Tecnico de secadoras de ropa, lavadoras y calefón|Sin nombre|77367959|
+|Aires acondicionados|Sin nombre|78590445|
+|Aires Acondicionados|David|68804995|
 
-  
 
-**Enrique Chantey
-  Cel 62099890
-  Electrico y plomero
-
-**Alvaro Vega
-  Cel 77011811
-  Eléctrico, plomero y técnico de calefón
-
-**Tecnico de secadoras de ropa, lavadoras y calefón
-  Cel 77367959
-
-**Aires acondicionados
-  Cel 78590445
-
-** David
-   Cel 68804995
-   Aires Acondicionados
