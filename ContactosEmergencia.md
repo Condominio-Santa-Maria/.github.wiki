@@ -16,5 +16,6 @@
 |Aires Acondicionados|David|[68804995](https://wa.me/+59168804995)|
 |Aires Acondicionados|Erminio|[75034199](https://wa.me/+59175034199)|
 |Calefon|Luis Parada|[77663600](https://wa.me/+59177663600)|
+|Plomero|Rolando|[63586737](https://wa.me/+59163586737)|
 
 
