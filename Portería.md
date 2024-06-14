@@ -11,9 +11,9 @@
 |               |            | Agosto       | 6.600,00 |                 |  CyP Multiservicios |
 |               |            | Julio        | 6.600,00 |                 |  CyP Multiservicios |
 |               |            | Junio        | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Mayo         | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Abril        | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Marzo        | 6.600,00 |                 |  CyP Multiservicios |
+|  01/06/2024   |  9029555   | Mayo         | 6.600,00 |   39.600,00     |  CyP Multiservicios |
+|  03/05/2024   |  9029554   | Abril        | 6.600,00 |   33.000,00     |  CyP Multiservicios |
+|  01/04/2024   |  9029553   | Marzo        | 6.600,00 |   26.400,00     |  CyP Multiservicios |
 |  01/03/2024   |  9029552   | Febrero      | 6.600,00 |   19.800,00     |  CyP Multiservicios |
 |  02/02/2024   |  9029551   | Enero        | 6.600,00 |   13.200,00     |  CyP Multiservicios |
 |  02/01/2024   |  42004     | Diciembre/23 | 6.600,00 |    6.600,00     |  CyP Multiservicios |
@@ -22,9 +22,9 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |   192,00   |     233,50    |
-|Compra de tarjetas de Entel                      |    22,00   |      41,50    |
-|Varios                                           |    19,50   |      19,50    |
+|Compra de bidones de agua                        |   304,00   |     496,00    |
+|Compra de tarjetas de Entel                      |    22,00   |     192,00    |
+|Varios                                           |   170,10   |     170,10    |
 
 ## Gestión 2023
 
@@ -54,7 +54,7 @@
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------|    
 |Compra de bidones de agua                        |     672,00 |    1.803,00   |
-|Compra de tarjetas de Entel                      |      53,00 |    1.131,00   |
+|Compra de tarjetas de Entel                      |      63,00 |    1.131,00   |
 |Compra de un celular para la portería            |     615,00 |    1.078,00   |
 |Varios                                           |     463,00 |      463,00   |
 
