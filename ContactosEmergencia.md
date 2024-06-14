@@ -14,5 +14,7 @@
 |Tecnico de secadoras de ropa, lavadoras y calefón|Sin nombre|[77367959](https://wa.me/+59177367959)|
 |Aires acondicionados|Sin nombre|[78590445](https://wa.me/+59178590445)|
 |Aires Acondicionados|David|[68804995](https://wa.me/+59168804995)|
+|Aires Acondicionados|Erminio|[75034199](https://wa.me/+59175034199)|
+|Calefon|Luis Parada|[77663600](https://wa.me/+59177663600)|
 
 
