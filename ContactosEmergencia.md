@@ -2,6 +2,9 @@
 
 | Tipo | Nombre | Télefono |
 |-|-|-|
+|Porteria 1|Santos Cardenas|[75609914](https://wa.me/+59175609914)|
+|Porteria 2|Vicente Castillo|[72628863](https://wa.me/+59172628863)|
+|Limpieza|Elizabeth Montero|[75681464](https://wa.me/+59175681464)|
 |Eléctrico plomero, pintor y albañil|Alcides Barba|[71608879](https://wa.me/+59171608879)|
 |Eléctrico plomero y albañil|Joaquin|[75042810](https://wa.me/+59175042810)|
 |Pintor|Mario|[79855456](https://wa.me/+59179855456)|
