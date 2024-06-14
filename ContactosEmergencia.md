@@ -8,7 +8,7 @@
 |Electrico y plomero|Enrique Chantey|[62099890](https://wa.me/+59162099890)|
 |Eléctrico, plomero y técnico de calefón|Alvaro Vega|[77011811](https://wa.me/+59177011811)|
 |Tecnico de secadoras de ropa, lavadoras y calefón|Sin nombre|[77367959](https://wa.me/+59177367959)|
-|Aires acondicionados|Sin nombre|78590445|
-|Aires Acondicionados|David|68804995|
+|Aires acondicionados|Sin nombre|[78590445](https://wa.me/+59178590445)|
+|Aires Acondicionados|David|[68804995](https://wa.me/+59168804995)|
 
 
