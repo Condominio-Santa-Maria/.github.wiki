@@ -2,7 +2,7 @@
 
 | Tipo | Nombre | Télefono |
 |-|-|-|
-|Eléctrico plomero y albañil|Joaquin|75042810|
+|Eléctrico plomero y albañil|Joaquin|[https://wa.me/+59175042810](75042810)|
 |Pintor|Mario|79855456|
 |Carpintero y tapicero|Pablo|75678997|
 |Electrico y plomero|Enrique Chantey|62099890|
