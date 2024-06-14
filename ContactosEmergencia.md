@@ -2,6 +2,7 @@
 
 | Tipo | Nombre | Télefono |
 |-|-|-|
+|Eléctrico plomero, pintor y albañil|Alcides Barba|[71608879](https://wa.me/+59171608879)|
 |Eléctrico plomero y albañil|Joaquin|[75042810](https://wa.me/+59175042810)|
 |Pintor|Mario|[79855456](https://wa.me/+59179855456)|
 |Carpintero y tapicero|Pablo|[75678997](https://wa.me/+59175678997)|
