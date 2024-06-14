@@ -1,16 +1,13 @@
 # Contactos de emergencia
 
-**Joaquin 
-  Cel 75042810
-  Eléctrico plomero y albañil
+| Tipo | Nombre | Télefono |
+|-|-|-|
+|Eléctrico plomero y albañil|Joaquin|75042810|
+|Pintor|Mario|79855456|
+|Carpintero y tapicero|Pablo|75678997|
 
-**Mario
-  Cel 79855456
-  Pintor
 
-**Pablo 
-  Cel 75678997
-  Carpintero y tapicero
+  
 
 **Enrique Chantey
   Cel 62099890
