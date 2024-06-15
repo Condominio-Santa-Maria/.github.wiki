@@ -1,8 +1,7 @@
 # Manual de funciones
 **MANUAL DEL ADMINISTRADOR 
-El Administrador
 
-Es la persona idónea designada por el Directorio para desempeñar el cargo administrativo del Condominio Santa María. El Administrador deberá contar como mínimo con los requisitos siguientes: responsabilidad, disciplina, honradez, moral y breñas costumbres, capacidad de gestión e iniciativa propia.
+El Administrador es la persona idónea designada por el Directorio para desempeñar el cargo administrativo del Condominio Santa María. El Administrador deberá contar como mínimo con los requisitos siguientes: responsabilidad, disciplina, honradez, moral y breñas costumbres, capacidad de gestión e iniciativa propia.
 Labor del Administrador
 La labor del Administrador se enmarca en el estricto cumplimiento de las tareas asignadas para su desempeño detalladas en este manual.
 FUNCIONES BÁSICAS
