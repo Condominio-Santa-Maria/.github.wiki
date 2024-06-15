@@ -1,6 +1,7 @@
 # Manual de funciones
 **MANUAL DEL ADMINISTRADOR 
 El Administrador
+
 Es la persona idónea designada por el Directorio para desempeñar el cargo administrativo del Condominio Santa María. El Administrador deberá contar como mínimo con los requisitos siguientes: responsabilidad, disciplina, honradez, moral y breñas costumbres, capacidad de gestión e iniciativa propia.
 Labor del Administrador
 La labor del Administrador se enmarca en el estricto cumplimiento de las tareas asignadas para su desempeño detalladas en este manual.
@@ -57,6 +58,7 @@ d.	Asesorar, cuando así sea requerido, en temas administrativos a la Dirección
 e.	Cualquier otra tarea de carácter administrativo afín que pueda serle encomendada por necesidades del servicio.
 
 ** MANUAL PARA EL PERSONAL DE MANTENIMIENTO
+
 El objetivo del manual de funciones para el personal de mantenimiento es para que se ejecuten las actividades y tareas de reparación y mantenimiento asignadas al personal a su cargo de manera organizada y eficiente.
 El encargado de realizar los trabajos de mantenimiento debe contar con conocimiento y experiencia sobre electricidad, plomería, hidrosanitarios y albañilería, además de contar con experiencia en el manejo de productos, insumos y herramientas.
 Para la ejecución de los trabajos el personal de mantenimiento deberá contar con las herramientas adecuadas y elementos de protección y seguridad personal.
@@ -69,6 +71,7 @@ Para la ejecución de los trabajos el personal de mantenimiento deberá contar c
 inventario de las herramientas en uso y en desuso semestralmente.
 
 ** MANUAL PARA EL PERSONAL DE LIMPIEZA
+
 El objetivo del manual de Limpieza es principalmente el de contribuir a realizar la limpieza de manera eficiente y organizada para mantener el edificio en condiciones higiénicas y con buena imagen. Además, de mejorar el trabajo del personal a su cargo.
 Personal de Limpieza. - La persona o personas que estén a cargo de la limpieza del edificio deben cumplir a cabalidad lo establecido en este manual, que además, les servirá de guía para realizar su trabajo de manera organizada durante la jomada de trabajo diario.
 El personal deberá utilizar diariamente el uniforme de trabajo.
