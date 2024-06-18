@@ -1,6 +1,6 @@
 # Contactos de emergencia
 
-| Tipo | Nombre | Télefono |
+| Tipo | Nombre | Télefono |Observaciones|
 |-|-|-|-|
 |Porteria 1|Santos Cardenas|[75609914](https://wa.me/+59175609914)||
 |Porteria 2|Vicente Castillo|[72628863](https://wa.me/+59172628863)||
