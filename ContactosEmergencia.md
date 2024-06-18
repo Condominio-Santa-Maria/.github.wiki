@@ -1,7 +1,7 @@
 # Contactos de emergencia
 
 | Tipo | Nombre | Télefono |
-|-|-|-|
+|-|-|-|-|
 |Porteria 1|Santos Cardenas|[75609914](https://wa.me/+59175609914)|
 |Porteria 2|Vicente Castillo|[72628863](https://wa.me/+59172628863)|
 |Limpieza|Elizabeth Montero|[75681464](https://wa.me/+59175681464)|
@@ -13,7 +13,7 @@
 |Eléctrico, plomero y técnico de calefón|Alvaro Vega|[77011811](https://wa.me/+59177011811)|
 |Tecnico de secadoras de ropa, lavadoras y calefón|Sin nombre|[77367959](https://wa.me/+59177367959)|
 |Aires acondicionados|Sin nombre|[78590445](https://wa.me/+59178590445)|
-|Aires Acondicionados|David|[68804995](https://wa.me/+59168804995)|
+|Aires Acondicionados|David|[68804995](https://wa.me/+59168804995)|702 llamo a este contacto|
 |Aires Acondicionados|Erminio|[75034199](https://wa.me/+59175034199)|
 |Calefon|Luis Parada|[77663600](https://wa.me/+59177663600)|
 |Plomero|Rolando|[63586737](https://wa.me/+59163586737)|
