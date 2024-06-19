@@ -28,15 +28,15 @@
 |             | Mayo      |    Bs.   0,00|             |
 |             | Abril     |    Bs.   0,00|             |
 |             | Marzo     |    Bs.   0,00|             |
-|             | Febrero   |    Bs.   0,00|             |
-|             | Enero     |    Bs.   0,00|             |
+|  18/06/24   | Febrero   |    Bs. 300,00|  657        |
+|  18/06/24   | Enero     |    Bs. 600,00|  657        |
 
 
 #### Gestión 2023
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|             | Diciembre |    Bs.   0.00|             |
+| 18/06/24    | Diciembre |    Bs. 600.00| 657         |
 | 15/03/24    | Noviembre |    Bs. 600.00| 522         |
 | 14/02/24    | Octubre   |    Bs. 600.00| 474         |
 | 09/12/23    | Septiembre|    Bs. 500.00| 386         |
