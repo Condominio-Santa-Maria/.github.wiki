@@ -19,24 +19,24 @@
 |             | Septiembre|    Bs.   0,00|             |
 |             | Agosto    |    Bs.   0,00|             |
 |             | Julio     |    Bs.   0,00|             |
-|             | Junio     |    Bs.   0,00|             |
-|             | Mayo      |    Bs.   0,00|             |
-|             | Abril     |    Bs.   0,00|             |
-|             | Marzo     |    Bs.   0,00|             |
-|             | Febrero   |    Bs.   0,00|             |
-|             | Enero     |    Bs.   0,00|             |
+| 25/06/24    | Junio     |    Bs. 600,00|   658       |
+| 25/06/24    | Mayo      |    Bs. 600,00|   658       |
+| 25/06/24    | Abril     |    Bs. 600,00|   658       |
+| 25/06/24    | Marzo     |    Bs. 600,00|   658       |
+| 25/06/24    | Febrero   |    Bs. 600,00|   658       |
+| 25/06/24    | Enero     |    Bs. 600,00|   658       |
 
 
 #### Gestión 2023
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|             | Diciembre |    Bs.   0.00|             |
-|             | Noviembre |    Bs.   0.00|             |
-|             | Octubre   |    Bs.   0.00|             |
-|             | Septiembre|    Bs.   0.00|             |
-|             | Agosto    |    Bs.   0.00|             |
-|             | Julio     |    Bs.   0.00|             |
+| 25/06/24    | Diciembre |    Bs. 600.00| 658         |
+| 25/06/24    | Noviembre |    Bs. 600.00| 658         |
+| 25/06/24    | Octubre   |    Bs. 600.00| 658         |
+| 25/06/24    | Septiembre|    Bs. 600.00| 658         |
+| 25/06/24    | Agosto    |    Bs. 600.00| 658         |
+| 25/06/24    | Julio     |    Bs. 600.00| 658         |
 | 03/08/23    | Junio     |    Bs. 500.00| 212         |
 | 03/08/23    | Mayo      |    Bs. 500.00| 212         |
 | 03/08/23    | Abril     |    Bs. 500.00| 212         |
