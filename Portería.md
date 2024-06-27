@@ -22,8 +22,8 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |   336,00   |     496,00    |
-|Compra de tarjetas de Entel                      |    32,00   |     192,00    |
+|Compra de bidones de agua                        |   336,00   |     538,10    |
+|Compra de tarjetas de Entel                      |    32,00   |     202,00    |
 |Varios                                           |   170,10   |     170,10    |
 
 ## Gestión 2023
