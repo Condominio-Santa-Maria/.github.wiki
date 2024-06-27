@@ -6,11 +6,11 @@
 ##  Moras
 > Son las moras de lo pagos de las expensas
 
-|Detalle          |Monto     |
-|-----------------|----------|
-|Gestión 2024     |16.400,00 |
-|Gestión 2023     |30.000,00 |
-|Gestión 2022     |30.450,00 |
+|Detalle          |Monto     |Total en Mora|
+|-----------------|----------|-------------|
+|Gestión 2024     |20.400,00 |  75.100,00  |
+|Gestión 2023     |24.700,00 |
+|Gestión 2022     |30.000,00 |
 
 
 ## Recaudado
