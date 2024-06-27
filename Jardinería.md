@@ -4,6 +4,10 @@ Gastos de mantenimiento
 
 | Fecha de compra| N° recibo| Mes       | Monto     |Total cancelado|   Detalle       |
 |----------------|----------|-----------|-----------|---------------|-----------------|
+| 14/06/24       |  335     | Enero     |    160,00 |    615,00     |Compra de fertilizantes, 1 palmera y plantas rastreras, tres flores y una planta chica para el ingreso y transporte|
+
+| 23/04/24       |  319 - 320| Abril    |     90,00 |    455,00     |Compra de y planta pedro segundo y dos chicas para maseta de la entrada, 5 bolsas de yute y transporte|
+| 11/01/24       |  273     | Febrero   |     20,00 |    365,00     |Compra de pita para la maquina de cortar pasto|
 | 23/01/24       |  277     | Enero     |     10,00 |    345,00     |Compra de dos plantas, 1 dólar y 1 chispita|
 | 11/01/24       |  273     | Enero     |     55,00 |    335,00     |Compra de tierra abonada y transporte|
 | 10/01/24       |  272     | Enero     |    140,00 |    280,00     |Compra de 6 jazmines trepadores a 20 bs c/u y transporte|
