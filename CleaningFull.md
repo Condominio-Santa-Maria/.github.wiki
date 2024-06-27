@@ -28,6 +28,7 @@ Compras de material de limpieza
 |               |                        | Septiembre   |          |                 |                                  |
 |               |                        | Agosto       |          |                 |                                  |
 |               |                        | Julio        |          |                 |                                  |
+| 24/06/2024    | 233005 - 336           | Junio        |    55,30 |    2.425,10     |Compra de material y transporte   |
 | 03/06/2024    | 189884 - 332           | Junio        |   293,60 |    2.369,80     |Compra de material y transporte   |
 | 03/06/2024    | 40332 - 327            | Mayo         |   318,40 |    2.076,20     |Compra de material y transporte   |
 | 04/05/2024    | 63421 - 315 - 94733 - 315 | Abril     |   379,90 |    1.757,80     |Compra de material y transporte   |
