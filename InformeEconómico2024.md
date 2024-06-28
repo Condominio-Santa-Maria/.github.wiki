@@ -18,7 +18,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2024     |   99.100,00   |
+|Gestión 2024     |  146.200,00   |
 |Gestión 2023     |  297.277,00   |
 
 
@@ -26,7 +26,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2023     |   49.442,00   |
+|Gestión 2024     |   64.842,00   |
 
 
 ## Gastos
@@ -38,13 +38,13 @@
 |[SAGUAPAC](SAGUAPAC)             | 28.860,60       |
 |CRE                              |  9.662,10       |
 |Internet                         |    858,00       |
-|Portería                         | 40.096,00       |
+|Portería                         | 40.138,10       |
 |Interlogi                        | 13.080,65       |
-|Limpieza                         | 16.769,80       |
-|Administración                   | 22.700,70       |
+|Limpieza                         | 16.825,10       |
+|Administración                   | 23.130,70       |
 |Mantenimiento de la piscina      |  3.600,00       |
-|Mantenimiento de jardinería      |    365,00       |
-|Mantenimiento edificio           |  7.064,79       |
+|Mantenimiento de jardinería      |    615,00       |
+|Mantenimiento edificio           |  9.456,84       |
 
 
 ## Estado actual
@@ -52,22 +52,22 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo mes anterior       | 65.467,53    |
-|Saldo en efectivo        |    301,31    |
-|Expensas marzo           | 22.000,00    |
-|Cuota extraordinaria     |  8.050,00    | 
-|Total recaudado          | 95.818,84    |
-|Egresos octubre          |-27.040,37    | 
-|Cuota Extraordinaria     |-49.442,00    | 
-|Saldo disponible         | 19.336,47    |
+|Saldo mes anterior       | 71.902,88    |
+|Saldo en efectivo        |     53,66    |
+|Expensas marzo           | 29.550,00    |
+|Cuota extraordinaria     |  5.250,00    | 
+|Total recaudado          |106.756,54    |
+|Egresos octubre          |-22.330,20    | 
+|Cuota Extraordinaria     |-64.842,00    | 
+|Saldo disponible         | 19.584,34    |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco abril     | 68.737,36    |
-|Saldo en efectivo        |     41,11    |
-|    **TOTAL**            |**68.778,47** |
+|Saldo en banco abril     | 84.196,38    |
+|Saldo en efectivo        |    229,96    |
+|    **TOTAL**            |**84.426,38** |
 _________________________________________________________________________
 
 
@@ -81,7 +81,7 @@ _________________________________________________________________________
 |[103](103)| Jose Vilaguth         |        |☑️|☑️ |☑️|☑️ |☑️|   |   |   |   |   |   |   |           |
 |[104](104)| Denhiz Soliz          |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |   |   |   |   |           |
 |[201](201)| Vania LLanos          |        |☑️|☑️ |☑️|700|700|   |   |   |   |   |   |    |   1.400,00|
-|[202](202)| Carolina Inturias     |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |   |   |   |    |          |
+|[202](202)| Carolina Inturias     |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️ |   |   |   |   |    |          |
 |[203](203)| Rosa Cordero          |        |☑️|☑️ |☑️|☑️ |☑️|   |   |   |   |   |   |    |          |
 |[204](204)| Yenny Perrogon        |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |   |   |    |   |           |       
 |[301](301)| Gloria Vera           |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |   |   |    |   |           |
@@ -114,6 +114,6 @@ _________________________________________________________________________
 |[904](904)| Cristhian Vega        |        |☑️ |☑️|☑️|☑️ |500|    |    |    |    |   |    |   |     500,00|
 |[1001](1001)| Daniela Hurtado     |        |☑️ |☑️|☑️|☑️ |☑️|    |    |    |    |   |    |   |           |
 |[1002](1002)| Zunner Valverde     |  37.200|600|600|600|600|600|   |    |    |    |   |    |    |  43.200,00|
-|[1003](1003)| Katitza Kubber      |   3.600|600|600|600|600|600|   |    |    |    |   |   |     |   6.600,00|
+|[1003](1003)| Katitza Kubber      |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |    |    |    |   |   |     |   6.600,00|
 |[1004](1004)| Lorena Landivar     |        |☑️ |☑️|☑️|☑️ |☑️|   |   |    |     |   |   |     |          |
     
