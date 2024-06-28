@@ -1,3 +1,24 @@
+# Refacción techo de las bauleras cerámicas sueltas
+
+## Descripción del problema
+El  calor hizo saltar las cerámicas, además que según Alcides han pintado con ricuplast el piso antes de colocar las cerámicas y por eso se sueltan tanto
+
+## Solución del problema
+Se esta utilizando cemento cola para porcelanato y piscina, para uso de exteriores, porque tiene más durabilidad. También se esta utilizando sika como impermeabilizante con el cemento cola, para ayudar a la impermeabilización. 
+Este trabajo de reacomodar las comenzó este año en el techo de las bauleras, saltaron muchas y cuando llueve pasa la filtración del agua
+
+## Gastos
+
+|   Fecha   |                           Descripción                                | Costo Bs. | Responsable del arreglo |  Recibo |
+|-----------|----------------------------------------------------------------------|-----------|-------------------------|---------|
+|           |Compra de esmeril, disco de desgaste para limpiar las cerámicas       |    70,00  |                         | 9088301 |
+|  26/06/24 |Refacción del techo de la baulera de 84, Alcides cobra asi por que reutiliza las cerámicas, las limpia de cemento anterior y además está limpiando el piso de la pintura para que agarre mejor el cemento cola con sika |   300,00  |   pagado a Alcides Barba|  288    |
+|  20/06/24 |Compra de disco de desgaste para limpiar las cerámicas, 2 cemento cola de porcelanato y piscina, bolsas de yute para los escombros y 20 bs transporte  |    133,00  |                         | 9084032 - 338 |
+|  19/06/24 |Compra de 5 bolsas de cemento cola para porcelanato y piscina y 5 litros de Sika  y transporte      |  250,00  |                         | 9084025 |
+
+
+
+
 
 
 
