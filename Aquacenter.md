@@ -4,6 +4,8 @@
 ## Propietario David Colque
    Celular: 73154868
 
+** El 5 de diciembre del 2022 se cambió la bomba de la piscina, y en el transcurso del 2023 se compró todos los implementos nuevos para su mantenimiento y se le hizo los arreglos de filtración, elevación de la bomba y conección eléctrica 
+
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
 |               |            | Noviembre   |           |                 |
