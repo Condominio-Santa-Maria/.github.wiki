@@ -65,9 +65,9 @@
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco abril     | 84.196,38    |
-|Saldo en efectivo        |    229,96    |
-|    **TOTAL**            |**84.426,38** |
+|Saldo en banco junio     | 85.196,38    |
+|Saldo en efectivo        |     16,26    |
+|    **TOTAL**            |**85.196,38** |
 _________________________________________________________________________
 
 
