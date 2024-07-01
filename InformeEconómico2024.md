@@ -34,16 +34,16 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | **100.527,76 ** |
+|    **TOTAL**                    | **146.440,90 ** |
 |[SAGUAPAC](SAGUAPAC)             | 28.860,60       |
 |CRE                              |  9.662,10       |
 |Internet                         |    858,00       |
-|Portería                         | 40.138,10       |
+|Portería                         | 40.155,30       |
 |Interlogi                        | 13.080,65       |
 |Limpieza                         | 16.825,10       |
 |Administración                   | 23.130,70       |
 |Mantenimiento de la piscina      |  3.600,00       |
-|Mantenimiento de jardinería      |    615,00       |
+|Mantenimiento de jardinería      |    711,50       |
 |Mantenimiento edificio           |  9.456,84       |
 
 
@@ -59,7 +59,7 @@
 |Total recaudado          |106.756,54    |
 |Egresos octubre          |-22.330,20    | 
 |Cuota Extraordinaria     |-64.842,00    | 
-|Saldo disponible         | 19.584,34    |
+|Saldo disponible         | 20.020,64    |
 
 
 *Saldo en cuenta bancaria
