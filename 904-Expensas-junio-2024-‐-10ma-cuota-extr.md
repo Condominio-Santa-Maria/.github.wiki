@@ -1,9 +1,9 @@
 
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/f94ea5c4-b82f-4721-9446-c478cd370b12)
+
 
 # Perfil Apto 904
-- Propietario: Cristhian Vega
-- Celular: +591 71623332
+- Propietario: Oriana Hoyos
+- Celular: +591 72120133
 - ***Parqueo: 
 - ***Baulera: 24
 - ***Mascotas: s/m
@@ -22,8 +22,8 @@
 |             | Septiembre|    Bs.   0,00|             |
 |             | Agosto    |    Bs.   0,00|             |
 |             | Julio     |    Bs.   0,00|             |
-|             | Junio     |    Bs.   0,00|             |
-|             | Mayo      |    Bs.   0,00|             |
+| 03/07/24    | Junio     |    Bs. 700,00|  676        |
+| 03/07/24    | Mayo      |    Bs. 700,00|  675        |
 | 14/05/24    | Abril     |    Bs. 700,00|  610        |
 | 01/04/24    | Marzo     |    Bs. 650,00|  537        |
 | 02/03/24    | Febrero   |    Bs. 650,00|  512        |
@@ -65,6 +65,8 @@
 ### Cuotas pintado
 | Gestión     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|    2024     | 03/07/24  | Bs. 350.00| Bs.3.400.00  |    676      |
+|    2024     | 03/07/24  | Bs. 350.00| Bs.3.150.00  |    675      |
 |    2024     | 15/05/24  | Bs. 350.00| Bs.2.800.00  |    610      |
 |    2024     | 01/04/24  | Bs. 350.00| Bs.2.450,00  |    537      |
 |    2024     | 02/03/24  | Bs. 350.00| Bs.2.100,00  |    512      |
