@@ -1,5 +1,224 @@
 
-# Informe económico 2024
+# Informes económicos de la gestión 2024
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/Mauro/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/Mauro/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl64
+	{mso-number-format:Standard;}
+.xl65
+	{font-weight:700;}
+.xl66
+	{font-size:9.0pt;
+	text-align:center;}
+.xl67
+	{font-weight:700;
+	mso-number-format:Standard;}
+.xl68
+	{color:windowtext;
+	font-weight:700;
+	mso-number-format:Standard;}
+.xl69
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;}
+.xl70
+	{font-weight:700;
+	mso-number-format:Standard;
+	vertical-align:middle;}
+.xl71
+	{color:windowtext;
+	font-weight:700;
+	mso-number-format:Standard;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+.xl72
+	{color:windowtext;
+	mso-number-format:Standard;
+	border:.5pt solid windowtext;}
+.xl73
+	{color:red;
+	font-weight:700;
+	mso-number-format:Standard;
+	border:.5pt solid windowtext;}
+.xl74
+	{mso-number-format:Standard;
+	border-top:none;
+	border-right:none;
+	border-bottom:2.0pt double windowtext;
+	border-left:none;}
+.xl75
+	{font-size:14.0pt;
+	font-weight:700;
+	text-align:center;}
+.xl76
+	{font-size:10.0pt;
+	font-weight:700;
+	text-align:center;}
+.xl77
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl78
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+.xl79
+	{text-align:left;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl80
+	{text-align:left;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+.xl81
+	{text-align:left;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+.xl82
+	{color:red;
+	font-weight:700;
+	text-align:left;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl83
+	{color:red;
+	font-weight:700;
+	text-align:left;
+	border-top:.5pt solid windowtext;
+	border-right:none;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+.xl84
+	{color:red;
+	font-weight:700;
+	text-align:left;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:none;}
+-->
+</style>
+</head>
+
+<body link=blue vlink=purple>
+
+
+CONDOMINIO |   |   |   |  
+-- | -- | -- | -- | --
+SANTA MARIA |   |   |   |  
+  |   |   |   |  
+INFORME ECONOMICO
+Correspondiente al   mes de Junio/2024
+  |   |   |   |  
+INGRESOS |   |   |   |  
+  |   |   |   |  
+Saldo del   mes anterior |   |   | 71.902,88
+Saldo en   efectivo |   |   | 53,66
+Expensas   junio |   |   | 30.200,00
+Cuota   Extraodinaria |   |   | 5.600,00
+Otros |   |   |   | 0,00
+  |   |   |   |  
+  | Total ingresos |   | 107.756,54
+  |   |   |   |  
+EGRESOS |   |   |   |  
+Administracion |   |   | 3.182,70
+Limpieza |   |   |   | 2.400,00
+Mantenimiento   de piscina |   | 600,00
+Servicio de   Porteria Santos Cardenas |   | 6.600,00
+INTERLOGI   mantenimiento de elevadores | 1.254,60
+  |   |   |   |  
+CA   050408330  SAGUAPAC  junio/24 |   | 4.628,90
+CF   279607          CRE junio/24 |   | 1.499,10
+CC   251016141   ENTEL  Internet mayo/24 | 143,00
+  |   |   |   |  
+Gastos   Varios |   |   |  
+Administración |   |   | 0,00
+Limpieza |   |   |   | 348,90
+Portería |   |   |   | 59,20
+Piscina |   |   |   | 0,00
+Elevadores |   |   |   | 0,00
+Mantenimiento   del edificio |   | 1.571,00
+Mantenimiento   de jardineria |   | 256,50
+  | Total egresos |   | 22.543,90
+  |   |   |   |  
+  |   | Saldo al 30 de junio/2024 | 85.212,64
+  |   |   |   |  
+  | Saldo en efectivo |   | 16,26
+  | Saldo en Banco |   | 85.196,38
+  |   |   |   |  
+  | Saldo cierre | 85.212,64
+  |   |   |   |  
+  | Cuota   Extraordinaria | 65.192,00
+  | Saldo   disponible | 20.020,64
+
+
+
+</body>
+
+</html>
 
 
 
