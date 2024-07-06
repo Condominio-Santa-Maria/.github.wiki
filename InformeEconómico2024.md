@@ -2,8 +2,6 @@
 # Informes económicos de la gestión 2024
 
 
-
-
 ##  Moras
 > Son las moras de lo pagos de las expensas
 
