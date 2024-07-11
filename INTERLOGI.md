@@ -9,7 +9,7 @@
 |               |            | Septiembre  |           |                 |
 |               |            | Agosto      |           |                 |
 |               |            | Julio       |           |                 |
-|               |            | Junio       |           |                 |
+| 01/07/2024    |    720     | Junio       | 1.254,60  |    8.773,20     |
 | 04/06/2024    |   9911     | Mayo        | 1.254,60  |    7.518,60     |
 | 03/05/2024    |   8518     | Abril       | 1.252,80  |    6.264,00     |
 | 02/04/2024    |   8085     | Marzo       | 1.252,80  |    5.011,20     |
@@ -20,6 +20,7 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
+| 01/07/2024     |    716     |  Julio    |   954,89  |  6.516,94       | Placa externa -1 ARCA III Retrocompatible 5124530-1 piso 7 |
 | 17/05/2024     |    9503    |  Mayo     | 2.467,38  |  5.562,05       |Cambio de resorte de seguridad, guiador inferior compact 9263029-1 y deslizadera contrap para G-51 en ambos elevadores |
 | 15/04/2024     |    8518    |  Abril    | 1.470,67  |  3.094,67       |Cambio de placa externa y dos pulsadores P5 | 
 | 12/03/2024     |    416     |  Marzo    |   640,00  |  1.624,00       |Reparación y mantenimiento de 2 módulos de control | 
