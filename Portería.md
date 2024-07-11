@@ -10,7 +10,7 @@
 |               |            | Septiembre   | 6.600,00 |                 |  CyP Multiservicios |
 |               |            | Agosto       | 6.600,00 |                 |  CyP Multiservicios |
 |               |            | Julio        | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Junio        | 6.600,00 |                 |  CyP Multiservicios |
+|  01/07/2024   |  9029556   | Junio        | 6.600,00 |   46.200,00     |  CyP Multiservicios |
 |  01/06/2024   |  9029555   | Mayo         | 6.600,00 |   39.600,00     |  CyP Multiservicios |
 |  03/05/2024   |  9029554   | Abril        | 6.600,00 |   33.000,00     |  CyP Multiservicios |
 |  01/04/2024   |  9029553   | Marzo        | 6.600,00 |   26.400,00     |  CyP Multiservicios |
