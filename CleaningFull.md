@@ -10,7 +10,7 @@
 |               |            | Septiembre   | 2.080,00 |                 | Cleaning Full        |
 |               |            | Agosto       | 2.400,00 |                 | Cleaning Full        |
 |               |            | Julio        | 2.400,00 |                 | Cleaning Full        |
-|               |            | Junio        | 2.400,00 |                 | Cleaning Full        |
+| 01/07/2024    |    24      | Junio        | 2.400,00 | 16.800,00       | Cleaning Full        |
 | 01/06/2024    |    20      | Mayo         | 2.400,00 | 14.400,00       | Cleaning Full        |
 | 01/06/2024    |    16      | Abril        | 2.400,00 | 12.000,00       | Cleaning Full        |
 | 03/04/2024    |    14      | Marzo        | 2.400,00 |  9.600,00       | Cleaning Full        |
@@ -21,21 +21,21 @@
 Compras de material de limpieza
   
 |Fecha de compra|         N° Recibo      | Mes          | Monto    | Total cancelado |               Concepto           |
-|---------------|------------------------|--------------|----------|-----------------|----------------------------------|
-|               |                        | Diciembre    |          |                 |                                  |
-|               |                        | Noviembre    |          |                 |                                  |
-|               |                        | Octubre      |          |                 |                                  |
-|               |                        | Septiembre   |          |                 |                                  |
-|               |                        | Agosto       |          |                 |                                  |
-|               |                        | Julio        |          |                 |                                  |
-| 24/06/2024    | 233005 - 336           | Junio        |    55,30 |    2.425,10     |Compra de material y transporte   |
-| 03/06/2024    | 189884 - 332           | Junio        |   293,60 |    2.369,80     |Compra de material y transporte   |
-| 03/06/2024    | 40332 - 327            | Mayo         |   318,40 |    2.076,20     |Compra de material y transporte   |
-| 04/05/2024    | 63421 - 315 - 94733 - 315 | Abril     |   379,90 |    1.757,80     |Compra de material y transporte   |
+|---------------|------------------------|--------------|----------|-----------------|------------------------------|
+|               |                        | Diciembre    |          |                 |                              |
+|               |                        | Noviembre    |          |                 |                              |
+|               |                        | Octubre      |          |                 |                              |
+|               |                        | Septiembre   |          |                 |                              |
+|               |                        | Agosto       |          |                 |                              |
+| 02/07/2024    | 59630  - 347           | Julio        |   238,30 |    2.663,40     |Compra de material y transporte|
+| 24/06/2024    | 233005 - 336           | Junio        |    55,30 |    2.425,10     |Compra de material y transporte|
+| 03/06/2024    | 189884 - 332           | Junio        |   293,60 |    2.369,80     |Compra de material y transporte|
+| 03/06/2024    | 40332 - 327            | Mayo         |   318,40 |    2.076,20     |Compra de material y transporte|
+| 04/05/2024    | 63421 - 315 - 94733 - 315 | Abril     |   379,90 |    1.757,80     |Compra de material y transporte|
 | 04/03/2024    | 293                    | Marzo        |    80,00 |    1.377,90     |Apoyo en la limpieza del depósito |
-| 04/03/2024    | 109370- 297-83392-309  | Marzo        |   479,10 |    1.297,90     |Compra de material y transporte   |
-| 03/02/2024    | 79388 - 281            | Febrero      |   345,90 |      818,80     |Compra de material y transporte   |
-| 04/01/2024    |140938 - 267            | Enero        |   472,90 |      472,90     |Compra de material y transporte   |
+| 04/03/2024    | 109370- 297-83392-309  | Marzo        |   479,10 |    1.297,90     |Compra de material y transporte|
+| 03/02/2024    | 79388 - 281            | Febrero      |   345,90 |      818,80     |Compra de material y transporte|
+| 04/01/2024    |140938 - 267            | Enero        |   472,90 |      472,90     |Compra de material y transporte|
 
 ## Gestión 2023
 
