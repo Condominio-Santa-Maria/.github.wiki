@@ -45,11 +45,10 @@ Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condomin
 
 |    Detalle de gastos administrativos G-2024   |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
-| Compra de estante para la documentación       |     390,00 |     994,50   |
-| Gastos de material de escritorio              |      86,00 |     554,50   |
-| Compras oficina mouse, teclado y parlantes    |     318,50 |     468,50   |
-| Gastos de transporte                          |     150,00 |     150,00   |
-| Gastos Abogados                               |       0,00 |       0,00   |
+| Compra de estante para la documentación       |     390,00 |   1.092,50   |
+| Gastos de material de escritorio              |     214,00 |     702,50   |
+| Compras oficina mouse, teclado y parlantes    |     318,50 |     488,50   |
+| Gastos de transporte                          |     170,00 |     170,00   |
 
 
 ## Gestión 2023
