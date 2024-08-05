@@ -6,10 +6,8 @@
 - Propietaria: Gloria Vera Viaña
 - Celular: +591 76006515
 -Inquilinos
-- ***Jaime Negrete
-- ***Celular: 73273787
-- ***Janina Inchausty
-- ***Celular: 76224903
+- ***
+- ***
 - ***Parqueo: s/p
 - ***Baulera: 18
 - ***Mascotas: s/m
@@ -26,7 +24,7 @@
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
 |             | Septiembre|    Bs.   0,00|             |
-|             | Agosto    |    Bs.   0,00|             |
+| 03/08/2024  | Agosto    |    Bs. 500,00|  725        |
 | 03/07/2024  | Julio     |    Bs. 500,00|  674        |
 | 04/06/2024  | Junio     |    Bs. 500,00|  635        |
 | 06/05/2024  | Mayo      |    Bs. 500,00|  569 - 601  |
@@ -71,6 +69,7 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|    2024     |03/08/2024 | Bs. 350.00| Bs. 4.200,00 |   725       |
 |    2024     |03/07/2024 | Bs. 350.00| Bs. 3.850,00 |   674       |
 |    2024     |04/06/2024 | Bs. 350.00| Bs. 3.500,00 |   635       |
 |    2024     |06/05/2024 | Bs. 350.00| Bs. 3.150,00 |   601       |
