@@ -2,7 +2,7 @@
 ![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/ea1c01c9-66b9-4bb8-aa6a-7e18a5a12ae2)
 
 # Perfil Apto 801
-- Propietaria: Magaly Sandy Encinas
+- Propietaria: Ángela Eva Encinas
 - Celular: +591 72886513
 -Inquilina
 - ***Paola Gomez
@@ -12,6 +12,7 @@
 - ***Mascotas: gatos
 ## Incidencias
 - Humedad en la pared de la cocina, respiradero del edificio. Se está esperando que seque la pared para pintar
+Se arregló toda la humedad
 
 ## Estado económico
 ### Pago de expensas
@@ -45,7 +46,7 @@
 | 05/08/23    | Julio     |    Bs. 650.00| 178         |
 | 04/07/23    | Junio     |    Bs. 650.00| 144         |
 | 02/06/23    | Mayo      |    Bs. 650.00| 111         |
-| 04/0/5/23    | Abril     |    Bs. 650.00| 76          |
+| 04/05/23    | Abril     |    Bs. 650.00| 76          |
 | 04/04/23    | Marzo     |    Bs. 650.00| 43          |
 | 05/03/23    | Febrero   |    Bs. 650.00| 12          |
 | 06/02/23    | Enero     |    Bs. 650.00| 2582        |
