@@ -1,6 +1,6 @@
 # Reglamento
 
-**I. REGLAMENTO DE CONVIVENCIA
+## I. REGLAMENTO DE CONVIVENCIA
 Para garantizar la buena vecindad y normas de convivencia que respeten la tranquilidad y comodidad de los copropietarios y habitantes del Condominio se establecen las siguientes normas
 
 1.	TRABAJOS EN DEPARTAMENTOS
@@ -33,7 +33,7 @@ utilizar los ascensores, pasillos o escaleras como área de juegos.
 
 
 
-**II. REGLAMENTO PAGO DE EXPENSAS
+## II. REGLAMENTO PAGO DE EXPENSAS
 
 1.	Expensas. - Se entiende por expensas comunes a los aportes mensuales efectuados por cada copropietario para solventar los gastos que demandan, la conservación mantenimiento, reparación, seguridad, servicios básicos, mejoras en áreas comunes del condominio y todo gasto que se origine como consecuencia de la resolución válida de los copropietarios sobre asuntos de interés común.
 2.	Responsabilidad. - La persona responsable por el pago de expensas es el copropietario titular del departamento. En caso de que este sea ocupado por inquilinos, estos deberán realizar los pagos de acuerdo al reglamento, sin embargo, en caso de mora por abandono del edificio por parte de los inquilinos, las sanciones deberá asumirlas el copropietario.
@@ -47,7 +47,7 @@ b)	Por el retraso de 2 meses o más: Intimación por escrito, publicación del n
 c)	Por retraso de 4 meses o más: Aplicación del Alt- 33° del Reglamento principal de Copropiedad, Una vez transcurridos ciento veinte días corridos desde la última fecha que debió realizarse el pago, previa notificación notariada de la Junta Administrativa, el copropietario moroso podrá ser demandado conforme a ley vía ejecutiva. El Certificado de Deuda extendido por la Administración, será suficiente título ejecutivo, con cantidad liquida exigible de conformidad con sus atribuciones y lo estipulado por el Art. 487 del Código de Procedimiento Civil. Esta sanción se aplicará sin perjuicio de cobro de multas señaladas en el inciso a.
 
 
-**III. REGLAMENTO PARA EL MANTENIMIENTO DEL EDIFICIO
+## III. REGLAMENTO PARA EL MANTENIMIENTO DEL EDIFICIO
 
 El objetivo de este reglamento es el de establecer directrices que orienten a la buena conservación tanto de las áreas privadas, como áreas comunes, y a la ejecución de las tareas de mantenimiento del edificio de manera organizada y eficiente.
 Conforme establece el Reglamento Principal de Copropiedad y Administración aprobado por el Gobierno Municipal de Santa Cruz, insertamos en este reglamento lo concerniente al mantenimiento del edificio.
@@ -77,7 +77,7 @@ Las reparaciones en áreas privadas se clasifican en Reparaciones Simples y Comp
 5.	De la Información sobre las Empresas que prestan los Servicios Básicos
 La Administración deberá recabar y contar con la normativa y todo tipo de información vigente relacionada a las empresas que presentan los servicios básicos y otros de uso en el condominio.
 
-**IV. REGLAMENTO PARA EL USO DE ÁREAS COMUNES
+## IV. REGLAMENTO PARA EL USO DE ÁREAS COMUNES
 
 1.	DEL USO DE LA TERRAZA EN GENERAL
 a.	La terraza por encontrarse a una altura considerable y ser el espacio de acceso a la azotea donde se encuentran el tanque de agua, la maquinaria de los ascensores, el pararrayos y los tragaluces constituye un peligro muy grande sobre todo para los niños. Por este motivo, queda prohibido el ingreso de menores no acompañados, a la terraza del edificio.
@@ -106,7 +106,7 @@ Prohibiciones
 6.	USO DE CARROS DE MANO
 6.1. Las personas que utilicen los carritos de mano para el transporte a sus departamentos deben devolverlos personalmente a su lugar. No está permitido que se queden con ellos, tampoco que los dejen en los ascensores.
  
-**REGLAMENTO DE SEGURIDAD
+## REGLAMENTO DE SEGURIDAD
 
 Para realizar la tarea de control del ingreso de personas y contar con un informe detallado de los visitantes se ha clasificado los ingresos de personas en las siguientes categorías.
 1.	VISITAS SOCIALES
