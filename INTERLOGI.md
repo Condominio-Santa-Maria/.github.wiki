@@ -8,7 +8,7 @@
 |               |            | Octubre     |           |                 |
 |               |            | Septiembre  |           |                 |
 |               |            | Agosto      |           |                 |
-|               |            | Julio       |           |                 |
+| 02/08/2024    |   1706     | Julio       | 1.254,60  |   10.027,80     |
 | 01/07/2024    |    720     | Junio       | 1.254,60  |    8.773,20     |
 | 04/06/2024    |   9911     | Mayo        | 1.254,60  |    7.518,60     |
 | 03/05/2024    |   8518     | Abril       | 1.252,80  |    6.264,00     |
@@ -20,6 +20,8 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
+| 16/08/2024     |    3049152 |  Agosto   | 1.350,00  |  8.216,94       | Contacto de puerta de piso Ascensor A pisos 7,6,5,4,3,2 y Ascensor B 8,7,6,2,1 queda el pago de dos para el próximo mes|
+| 10/08/2024     |    3049153 |  Agosto   |   350,00  |  6.866,94       | Cambio de un contacto y puente de serie para cabina y un contacto y puente de serie para un enclavamiento piso 8|
 | 01/07/2024     |    716     |  Julio    |   954,89  |  6.516,94       | Placa externa -1 ARCA III Retrocompatible 5124530-1 piso 7 |
 | 17/05/2024     |    9503    |  Mayo     | 2.467,38  |  5.562,05       |Cambio de resorte de seguridad, guiador inferior compact 9263029-1 y deslizadera contrap para G-51 en ambos elevadores |
 | 15/04/2024     |    8518    |  Abril    | 1.470,67  |  3.094,67       |Cambio de placa externa y dos pulsadores P5 | 
