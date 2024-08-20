@@ -6,7 +6,7 @@
 |               |            | Noviembre    |     0,00 |      0,00       |
 |               |            | Octubre      |     0,00 |      0,00       |
 |               |            | Septiembre   |     0,00 |      0,00       |
-|               |            | Agosto       |     0,00 |      0,00       |
+| 01/08/2024    |    356     | Agosto       | 3.182,70 | 24.998,10       |
 | 01/07/2024    |    344     | Julio        | 3.182,70 | 21.815,40       |
 | 01/06/2024    |    331     | Junio        | 3.182,70 | 18.632,70       |
 | 02/05/2024    |    322     | Abril        | 3.090,00 | 15.450,00       |
@@ -45,10 +45,10 @@ Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condomin
 
 |    Detalle de gastos administrativos G-2024   |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
-| Compra de estante para la documentación       |     390,00 |   1.092,50   |
-| Gastos de material de escritorio              |     214,00 |     702,50   |
-| Compras oficina mouse, teclado y parlantes    |     318,50 |     488,50   |
-| Gastos de transporte                          |     170,00 |     170,00   |
+| Compra de estante para la documentación       |     390,00 |   1.166,50   |
+| Gastos de material de escritorio              |     268,00 |     776,50   |
+| Compras oficina mouse, teclado y parlantes    |     318,50 |     508,50   |
+| Gastos de transporte                          |     190,00 |     190,00   |
 
 
 ## Gestión 2023
