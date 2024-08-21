@@ -7,8 +7,8 @@
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2024     |20.400,00 |  75.100,00  |
-|Gestión 2023     |24.700,00 |
+|Gestión 2024     |25.400,00 |  72.050,00  |
+|Gestión 2023     |16.650,00 |
 |Gestión 2022     |30.000,00 |
 
 
@@ -17,7 +17,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2024     |  146.850,00   |
+|Gestión 2024     |  200.050,00   |
 |Gestión 2023     |  297.277,00   |
 
 
@@ -25,7 +25,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2024     |   65.192,00   |
+|Gestión 2024     |   84.842,00   |
 
 
 ## Gastos
@@ -33,17 +33,17 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | **146.440,90 ** |
-|[SAGUAPAC](SAGUAPAC)             | 28.860,60       |
-|CRE                              |  9.662,10       |
-|Internet                         |    858,00       |
-|Portería                         | 40.155,30       |
-|Interlogi                        | 13.080,65       |
-|Limpieza                         | 16.825,10       |
-|Administración                   | 23.130,70       |
-|Mantenimiento de la piscina      |  3.600,00       |
+|    **TOTAL**                    | *195.928,18*    |
+|[SAGUAPAC](SAGUAPAC)             | 37.129,60       |
+|CRE                              | 12.676,70       |
+|Internet                         |  1.144,00       |
+|Portería                         | 53.564,60       |
+|Interlogi                        | 18.244,74       |
+|Limpieza                         | 22.241,60       |
+|Administración                   | 19.644,10       |
+|Mantenimiento de la piscina      |  4.800,00       |
 |Mantenimiento de jardinería      |    711,50       |
-|Mantenimiento edificio           |  9.456,84       |
+|Mantenimiento edificio           | 14.516,74       |
 
 
 ## Estado actual
