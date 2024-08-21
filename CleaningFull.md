@@ -6,10 +6,10 @@
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
 |               |            | Noviembre    |          |                 |                      |
-|               |            | Octubre (16) | 1.238,70 |                 | Cleaning Full        |
-|               |            | Septiembre   | 2.080,00 |                 | Cleaning Full        |
+|               |            | Octubre (16) | 1.280,00 |                 | Cleaning Full        |
+|               |            | Septiembre   | 2.400,00 |                 | Cleaning Full        |
 |               |            | Agosto       | 2.400,00 |                 | Cleaning Full        |
-|               |            | Julio        | 2.400,00 |                 | Cleaning Full        |
+| 01/08/2024    |    28      | Julio        | 2.400,00 |                 | Cleaning Full        |
 | 01/07/2024    |    24      | Junio        | 2.400,00 | 16.800,00       | Cleaning Full        |
 | 01/06/2024    |    20      | Mayo         | 2.400,00 | 14.400,00       | Cleaning Full        |
 | 01/06/2024    |    16      | Abril        | 2.400,00 | 12.000,00       | Cleaning Full        |
@@ -41,14 +41,14 @@ Compras de material de limpieza
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
-| 01/12/2023    |   4        | Noviembre    | 2.400,00 | 28.480,00       | Cleaning Full        |
-| 01/11/2023    |   1        | Octubre      | 1.200,00 | 26.080,00       | Cleaning Full        |
-| 14/10/2023    | 227        | Octubre      |   880,00 | 24.880,00       | Josefa Lino          |
-| 02/10/2023    | 216        | Septiembre   |   320,00 | 24.560,00       | Josefa Lino          |
-| 04/10/2023    | 214        | Septiembre   | 2.080,00 | 23.680,00       | Alejandra Rodrigues  |
-| 01/09/2023    | 193        | Agosto       | 2.400,00 | 21.600,00       | Alejandra Rodrigues  |
-| 02/08/2023    | 187        | Julio        | 2.400,00 | 16.800,00       | Alejandra Rodrigues  |
-| 03/07/2023    | 172        | Junio        | 2.400,00 | 16.800,00       | Alejandra Rodrigues  |
+| 01/12/2023    |   4        | Noviembre    | 2.400,00 | 30.560,00       | Cleaning Full        |
+| 01/11/2023    |   1        | Octubre      | 1.200,00 | 28.160,00       | Cleaning Full        |
+| 14/10/2023    | 227        | Octubre      |   880,00 | 26.960,00       | Josefa Lino          |
+| 02/10/2023    | 216        | Septiembre   |   320,00 | 26.080,00       | Josefa Lino          |
+| 04/10/2023    | 214        | Septiembre   | 2.080,00 | 26.400,00       | Alejandra Rodrigues  |
+| 01/09/2023    | 193        | Agosto       | 2.400,00 | 24.000,00       | Alejandra Rodrigues  |
+| 02/08/2023    | 187        | Julio        | 2.400,00 | 21.600,00       | Alejandra Rodrigues  |
+| 03/07/2023    | 172        | Junio        | 2.400,00 | 19.200,00       | Alejandra Rodrigues  |
 | 01/06/2023    | 163        | Mayo         | 2.400,00 | 14.400,00       | Alejandra Rodrigues  |
 | 02/05/2023    | 145        | Abril        | 2.400,00 | 12.000,00       | Alejandra Rodrigues  |
 | 03/04/2023    | 136        | Marzo        | 2.400,00 |  9.600,00       | Alejandra Rodrigues  |
