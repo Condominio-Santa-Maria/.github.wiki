@@ -9,7 +9,7 @@
 |               |            | Octubre (14) | 2.980,60 |                 |  CyP Multiservicios |
 |               |            | Septiembre   | 6.600,00 |                 |  CyP Multiservicios |
 |               |            | Agosto       | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Julio        | 6.600,00 |                 |  CyP Multiservicios |
+|  01/08/2024   |  9029557   | Julio        | 6.600,00 |   52.800,00     |  CyP Multiservicios |
 |  01/07/2024   |  9029556   | Junio        | 6.600,00 |   46.200,00     |  CyP Multiservicios |
 |  01/06/2024   |  9029555   | Mayo         | 6.600,00 |   39.600,00     |  CyP Multiservicios |
 |  03/05/2024   |  9029554   | Abril        | 6.600,00 |   33.000,00     |  CyP Multiservicios |
@@ -22,9 +22,9 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |   368,00   |     587,30    |
-|Compra de tarjetas de Entel                      |    32,00   |     219.30    |
-|Varios                                           |   187,30   |     187.30    |
+|Compra de bidones de agua                        |   416,00   |     748,60    |
+|Compra de tarjetas de Entel                      |    42,00   |     332,60    |
+|Varios                                           |   290,60   |     290,60    |
 
 ## Gestión 2023
 
