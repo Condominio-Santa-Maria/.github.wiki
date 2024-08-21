@@ -9,7 +9,7 @@
 |               |            | Octubre (16) | 1.280,00 |                 | Cleaning Full        |
 |               |            | Septiembre   | 2.400,00 |                 | Cleaning Full        |
 |               |            | Agosto       | 2.400,00 |                 | Cleaning Full        |
-| 01/08/2024    |    28      | Julio        | 2.400,00 |                 | Cleaning Full        |
+| 01/08/2024    |    28      | Julio        | 2.400,00 | 19.200,00       | Cleaning Full        |
 | 01/07/2024    |    24      | Junio        | 2.400,00 | 16.800,00       | Cleaning Full        |
 | 01/06/2024    |    20      | Mayo         | 2.400,00 | 14.400,00       | Cleaning Full        |
 | 01/06/2024    |    16      | Abril        | 2.400,00 | 12.000,00       | Cleaning Full        |
@@ -26,7 +26,7 @@ Compras de material de limpieza
 |               |                        | Noviembre    |          |                 |                              |
 |               |                        | Octubre      |          |                 |                              |
 |               |                        | Septiembre   |          |                 |                              |
-|               |                        | Agosto       |          |                 |                              |
+| 02/08/2024    | 84553 -  357           | Agosto       |   378,20 |    3.041,60     |Compra de material y transporte|
 | 02/07/2024    | 59630  - 347           | Julio        |   238,30 |    2.663,40     |Compra de material y transporte|
 | 24/06/2024    | 233005 - 336           | Junio        |    55,30 |    2.425,10     |Compra de material y transporte|
 | 03/06/2024    | 189884 - 332           | Junio        |   293,60 |    2.369,80     |Compra de material y transporte|
