@@ -53,9 +53,9 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------|    
-|Compra de bidones de agua                        |     672,00 |    1.803,00   |
-|Compra de tarjetas de Entel                      |      63,00 |    1.131,00   |
-|Compra de un celular para la portería            |     615,00 |    1.078,00   |
+|Compra de bidones de agua                        |     704,00 |    1.835,00   |
+|Compra de tarjetas de Entel                      |      63,00 |    1.131,60   |
+|Compra de un celular para la portería            |     615,60 |    1.078,00   |
 |Varios                                           |     463,00 |      463,00   |
 
 
