@@ -22,7 +22,7 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |   416,00   |     748,60    |
+|Compra de bidones de agua                        |   400,00   |     732,60    |
 |Compra de tarjetas de Entel                      |    42,00   |     332,60    |
 |Varios                                           |   290,60   |     290,60    |
 
