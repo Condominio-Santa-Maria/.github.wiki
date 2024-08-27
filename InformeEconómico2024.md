@@ -25,9 +25,9 @@
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |   21.109,50   |
+|Saldo a la fecha                   |   33.319,50   |
 |Primera Fase Refacción fachada     |(-)63.732,50   |
-|Total recaudado a la fecha         |   84.842,00   |
+|Total recaudado a la fecha         |   88.342,00   |
 
 
 
@@ -56,21 +56,21 @@
 |-------------------------|--------------|
 |Saldo mes anterior       |101.548,19    |
 |Saldo en efectivo        |    105,66    |
-|Expensas mes actual      | 24.650,00    |
-|Cuota extraordinaria     | 10.900,00    | 
-|Total recaudado          |137.353,25    |
-|Egresos                  |-52.002,90    | 
-|Cuota Extraordinaria     |-56.162,50    | 
-|Previsión pintado        | 15.000,00    |
-|Saldo disponible         | 14.187,85    |
+|Expensas mes actual      | 28.300,00    |
+|Cuota extraordinaria     | 14.400,00    | 
+|Total recaudado          |144.353,25    |
+|Egresos                  |-78.295,90    | 
+|Cuota Extraordinaria     |-33.719,50    | 
+|Previsión pintado        | 18.000,00    |
+|Saldo disponible         | 14.337,85    |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco agosto    | 84.801,79    |
-|Saldo en efectivo        |    548,56    |
-|    **TOTAL**            |**85.350,35** |
+|Saldo en banco agosto    | 65.858,79    |
+|Saldo en efectivo        |    198,56    |
+|    **TOTAL**            |**66.057,35** |
 _________________________________________________________________________
 
 
@@ -112,7 +112,7 @@ _________________________________________________________________________
 |[803](803)| Eliany Añez de Suarez |        |☑️ |☑️|☑️|☑️ |☑️|700|700|    |    |    |   |   |   1.400,00|
 |[804](804)| Carol Gainsborg       |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|    |    |    |   |   |           |
 |[901](901)| Gabriela Lazzo        |   2.400|800|800|800|☑️|☑️|☑️ |700|    |    |    |   |   |    5.500,00|
-|[902](902)| Oscar Betancourt      |        |☑️ |☑️|600|600|600|600|600|    |    |    |   |   |    3.000,00|
+|[902](902)| Oscar Betancourt      |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|☑️ |    |    |   |   |            |
 |[903](903)| Carmen Sonia Añez     |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|    |    |   |    |   |            |
 |[904](904)| Oriana Hoyos          |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |500|    |    |   |    |   |     500,00|
 |[1001](1001)| Daniela Hurtado     |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|    |    |   |    |   |           |
