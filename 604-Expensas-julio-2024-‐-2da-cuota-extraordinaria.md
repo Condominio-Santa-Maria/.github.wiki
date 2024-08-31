@@ -69,7 +69,8 @@
 |04/05/22     | Enero     |    Bs. 700.00| 2381        |         
 
 ### Cuotas pintado
-| Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
+| Gestión     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
-|2023         |           | Bs. 350.00| Bs.    0.00  |             |
+|   2024      | 19/08/24  | Bs. 250.00| Bs.  600.00  |   757       |
+|   2024      | 19/08/24  | Bs. 350.00| Bs.  350.00  |   757       |
 ### Multas 
