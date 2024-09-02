@@ -21,14 +21,14 @@
 |             | Diciembre |    Bs.   0,00|             |
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
-|             | Septiembre|    Bs.   0,00|             |
-|             | Agosto    |    Bs.   0,00|             |
-|             | Julio     |    Bs.   0,00|             |
-|             | Junio     |    Bs.   0,00|             |
-|             | Mayo      |    Bs.   0,00|             |
-|             | Abril     |    Bs.   0,00|             |
-|             | Marzo     |    Bs.   0,00|             |
-|  18/06/24   | Febrero   |    Bs. 300,00|  657        |
+|  31/08/24   | Septiembre|    Bs. 300,00|  673        |
+|  31/08/24   | Agosto    |    Bs. 600,00|  673        |
+|  31/08/24   | Julio     |    Bs. 600,00|  673        |
+|  31/08/24   | Junio     |    Bs. 600,00|  673        |
+|  31/08/24   | Mayo      |    Bs. 600,00|  673        |
+|  31/08/24   | Abril     |    Bs. 600,00|  673        |
+|  31/08/24   | Marzo     |    Bs. 600,00|  673        |
+|  18/06/24   | Febrero   |    Bs. 600,00|  657 - 673  |
 |  18/06/24   | Enero     |    Bs. 600,00|  657        |
 
 
