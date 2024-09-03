@@ -18,7 +18,7 @@
 |             | Diciembre |    Bs.    ,00|             |
 |             | Noviembre |    Bs.    ,00|             |
 |             | Octubre   |    Bs.    ,00|             |
-|             | Septiembre|    Bs.    ,00|             |
+| 02/09/24    | Septiembre|    Bs. 650,00|  769        |
 | 01/08/04    | Agosto    |    Bs. 650,00|  718        |
 | 02/07/24    | Julio     |    Bs. 650,00|  671        |
 | 03/06/24    | Junio     |    Bs. 650,00|  626        |
