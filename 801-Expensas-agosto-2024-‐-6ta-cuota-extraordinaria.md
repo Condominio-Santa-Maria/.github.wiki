@@ -24,7 +24,7 @@ Se arregló toda la humedad
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
 |             | Septiembre|    Bs.   0,00|             |
-|             | Agosto    |    Bs.   0,00|             |
+|  01/09/24   | Agosto    |    Bs. 650,00|   767       |
 |  05/08/24   | Julio     |    Bs. 650,00|   728       |
 |  05/07/24   | Junio     |    Bs. 650,00|   689       |
 |  04/06/24   | Mayo      |    Bs. 650,00|   634       |
