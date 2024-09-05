@@ -24,7 +24,7 @@
 |             | Diciembre |    Bs.    ,00|             |
 |             | Noviembre |    Bs.    ,00|             |
 |             | Octubre   |    Bs.    ,00|             |
-|             | Septiembre|    Bs.    ,00|             |
+| 05/09/24    | Septiembre|    Bs. 650,00|  780        |
 | 06/08/24    | Agosto    |    Bs. 650,00|  733        |
 | 08/07/24    | Julio     |    Bs. 650,00|  695        |
 | 04/06/24    | Junio     |    Bs. 650,00|  629        |
@@ -68,8 +68,9 @@
 |01/01/22     | Enero     |    Bs. 650.00| 2190        |         
 
 ### Cuotas pintado
-| Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
+| Gestión     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|   2024      |  05/09/24 | Bs. 350.00| Bs.4.200,00  |    781      |
 |   2024      |  06/08/24 | Bs. 350.00| Bs.3.850,00  |    734      |
 |   2024      |  08/07/24 | Bs. 350.00| Bs.3.500,00  |    696      |
 |   2024      |  02/06/24 | Bs. 350.00| Bs.3.150,00  |    628      |
