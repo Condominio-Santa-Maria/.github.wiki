@@ -17,7 +17,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2024     |  205.855,00   |
+|Gestión 2024     |  213.300,00   |
 |Gestión 2023     |  297.277,00   |
 
 
@@ -25,9 +25,10 @@
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |   33.319,50   |
-|Primera Fase Refacción fachada     |(-)63.732,50   |
-|Total recaudado a la fecha         |   88.342,00   |
+|Saldo a la fecha                   |        0,00   |
+|Segunda Fase compra de pintura     |(-)41.531,90   |
+|Primera Fase Refacción fachada     |(-)51.622,50   |
+|Total recaudado a la fecha         |   91.492,00   |
 
 
 
@@ -36,17 +37,17 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | *195.073,58*    |
+|    **TOTAL**                    | *195.843,58*    |
 |[SAGUAPAC](SAGUAPAC)             | 37.129,60       |
 |CRE                              | 12.676,70       |
 |Internet                         |  1.144,00       |
 |Portería                         | 53.564,60       |
 |Interlogi                        | 18.244,74       |
 |Limpieza                         | 22.241,60       |
-|Administración                   | 29.644,10       |
+|Administración                   | 30.044,10       |
 |Mantenimiento de la piscina      |  4.800,00       |
 |Mantenimiento de jardinería      |    711,50       |
-|Mantenimiento edificio           | 14.516,74       |
+|Mantenimiento edificio           | 15.286,74       |
 
 
 ## Estado actual
@@ -54,23 +55,23 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo mes anterior       |101.548,19    |
-|Saldo en efectivo        |    105,66    |
-|Expensas mes actual      | 28.300,00    |
-|Cuota extraordinaria     | 14.400,00    | 
-|Total recaudado          |144.353,25    |
-|Egresos                  |-78.295,90    | 
-|Cuota Extraordinaria     |-33.719,50    | 
-|Previsión pintado        | 18.000,00    |
-|Saldo disponible         | 14.337,85    |
+|Saldo mes anterior       | 101.548,19   |
+|Saldo en efectivo        |     105,06   |
+|Expensas mes actual      |  33.700,00   |
+|Cuota extraordinaria     |  14.550,00   | 
+|Total recaudado          | 149.933,25   |
+|Egresos                  |-119.847,80   | 
+|Cuota Extraordinaria     |       0,00   | 
+|Previsión pintado        |   9.560,00   |
+|Saldo disponible         |  20.495,45   |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco agosto    | 65.858,79    |
-|Saldo en efectivo        |    198,56    |
-|    **TOTAL**            |**66.057,35** |
+|Saldo en banco septiembre| 29.876,00    |
+|Saldo en efectivo        |    179,45    |
+|    **TOTAL**            |**20.495,45** |
 _________________________________________________________________________
 
 
@@ -84,17 +85,17 @@ _________________________________________________________________________
 |[103](103)| Jose Vilaguth         |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️|    |   |   |   |   |           |
 |[104](104)| Denhiz Soliz          |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |   |   |           |
 |[201](201)| Vania LLanos          |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |400|   |   |   |   |    |    400,00|
-|[202](202)| Carolina Inturias     |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |   |    |          |
-|[203](203)| Rosa Cordero          |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️|    |   |   |   |    |          |
+|[202](202)| Carolina Inturias     |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️ |   |   |    |          |
+|[203](203)| Rosa Cordero          |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |   |    |          |
 |[204](204)| Yenny Perrogon        |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |    |   |           |       
 |[301](301)| Gloria Vera           |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |    |   |           |
-|[302](302)| Urzula Echazú         |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |   |   |   |   |    |   |     700,00|
+|[302](302)| Urzula Echazú         |        |☑️|☑️ |☑️|☑️ |☑️|☑️ |700|   |   |   |    |   |     700,00|
 |[303](303)| Ana Gloria Ponce de León| 2.800|800|800|800|800|800|☑️ |☑️|    |   |   |   |    |  6.800,00|
-|[304](304)| Jorge Siles           |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |500|   |   |   |    |   |     500,00|
+|[304](304)| Jorge Siles           |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|    |   |   |    |   |       0,00|
 |[401](401)| Milka Barrientos      |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|   |   |   |    |   |           |
 |[402](402)| Oscar Diego Leaños    |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|☑️ |☑️ |    |   |   |            |
 |[403](403)| Maria Norah Zubieta   |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|    |   |    |   |   |           |
-|[404](404)| Miguel Rivas          |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |800|   |   |   |   |    |      800,00|
+|[404](404)| Miguel Rivas          |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |800|   |   |   |   |    |      850,00|
 |[501](501)| Romana Barbery        |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |700|   |   |    |   |   |      700,00|
 |[502](502)| Andrés Aguilera       |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|   |    |   |   |    |           |
 |[503](503)| Edith Loma            |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|☑️ |   |    |   |   |           |
@@ -109,7 +110,7 @@ _________________________________________________________________________
 |[704](704)| Arturo Payo           |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|     |    |   |   |    |           |
 |[801](801)| Magaly Encinas        |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|    |    |   |   |    |           |
 |[802](802)| Jimena Villarraga     |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|☑️ |    |    |   |    |           |
-|[803](803)| Eliany Añez de Suarez |        |☑️ |☑️|☑️|☑️ |☑️|700|700|    |    |    |   |   |   1.400,00|
+|[803](803)| Eliany Añez de Suarez |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |700|    |    |    |   |   |   1.400,00|
 |[804](804)| Carol Gainsborg       |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|    |    |    |   |   |           |
 |[901](901)| Gabriela Lazzo        |   2.400|800|800|800|☑️|☑️|☑️ |700|    |    |    |   |   |    5.500,00|
 |[902](902)| Oscar Betancourt      |        |☑️ |☑️|☑️|☑️ |☑️|☑️ |☑️|☑️ |    |    |   |   |            |
