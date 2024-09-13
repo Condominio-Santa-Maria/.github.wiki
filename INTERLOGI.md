@@ -32,20 +32,20 @@ Reparaciones, mantenimiento de elevadores
 
 ## Cambio de placas y pulsadores
 
-|      Elevador A     |  Placas cambiadas  |  
-|---------------------|--------------------| 
-| Pulsadores y placas |                    |     
-| Piso PB             |                    |  
-| Piso 1              | mal pero funciona  | 
-| Piso 2              | no sirve           |  
-| Piso 3              | mal pero funciona  |  
-| Piso 4              | no sirve           |  
-| Piso 5              | sirve pero occidada| 
-| Piso 6              | Nuevo              |  
-| Piso 7              | Nuevo              |  
-| Piso 8              | sirve pero occidada| 
-| Piso 9              | Nuevo              |  
-| Piso 10             | Nuevo              |  
+|      Elevador A     |  Placas cambiadas  |
+|---------------------|--------------------|
+| Pulsadores y placas |                    |  
+| Piso PB             |                    |
+| Piso 1              | mal pero funciona  |
+| Piso 2              | no sirve           |
+| Piso 3              | mal pero funciona  |
+| Piso 4              | no sirve           |
+| Piso 5              | sirve pero occidada|
+| Piso 6              | Nuevo              |
+| Piso 7              | Nuevo              |
+| Piso 8              | sirve pero occidada|
+| Piso 9              | Nuevo              |
+| Piso 10             | Nuevo              |
 
 
 ## Gestión 2023
