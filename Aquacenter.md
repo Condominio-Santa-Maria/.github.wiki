@@ -49,7 +49,7 @@ Se realizó un documento privado sobre la compra de instrumentos de la piscina y
 | 12/6/2023     | 6190       | Junio       |   416,50  |  4.336,50       |5to pago arreglo skimmer    |
 | 09/5/2023     | 6176       | Mayo        |   412,50  |  3.920,00       |3er pago kit de limpieza    |
 | 09/5/2023     | 6175       | Mayo        |   416,50  |  3.507,50       |5to pago arreglo skimmer    |
-| 29/4/2023     | 6169       | Abril       |   600,00  |  3.091,00       |conexión eléctrica piscina |
+| 29/4/2023     | 6169       | Abril       |   600,00  |  3.091,00       |conexión eléctrica piscina  |
 | 15/4/2023     | 6164       | Abril       |   412,50  |  2.491,00       |2do pago kit de limpieza    |
 | 15/4/2023     | 6163       | Abril       |   416,50  |  2.078,50       |4to pago arreglo skimmer    |
 | 09/3/2023     | 6145       | Marzo       |   412,50  |  1.662,00       |1er pago kit de limpieza    |
