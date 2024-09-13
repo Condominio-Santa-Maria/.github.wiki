@@ -31,8 +31,8 @@ Reparaciones, mantenimiento de elevadores
 
 ## Cambio de placas y pulsadores
 
-|      Elevador A     |  placas cambiadas  |  
-| ------------------- | ------------------ | 
+|      Elevador A     |  Placas cambiadas  |  
+|---------------------|--------------------| 
 | Pulsadores y placas |                    |     
 | Piso PB             |                    |  
 | Piso 1              | mal pero funciona  | 
