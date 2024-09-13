@@ -29,6 +29,7 @@ Reparaciones, mantenimiento de elevadores
 | 22/02/2024     |    375     |  Febrero  |   700,00  |    984,00       |Reparación y mantenimiento de 2 módulos de control | 
 | 09/01/2024     |    284     |   Enero   |   284,00  |    284,00       |Fabricado de 2 pulsadores Led 24v| 
 
+
 ## Cambio de placas y pulsadores
 
 |      Elevador A     |  Placas cambiadas  |  
@@ -48,6 +49,7 @@ Reparaciones, mantenimiento de elevadores
 
 
 ## Gestión 2023
+
 | Fecha de pago | N° factura | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
 | 05/12/2023    | 4714       | Noviembre    | 1.252,80 | 15.033,60       |
