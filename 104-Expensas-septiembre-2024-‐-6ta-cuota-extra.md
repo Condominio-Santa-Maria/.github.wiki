@@ -24,7 +24,7 @@
 |             | Diciembre |    Bs.   0,00|             |
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
-|             | Septiembre|    Bs.   0,00|             |
+| 13/09/2024  | Septiembre|    Bs. 650,00|   795       |
 | 13/08/2024  | Agosto    |    Bs. 650,00|   750       |
 | 16/07/2024  | Julio     |    Bs. 650,00|   705       |
 | 14/06/2024  | Junio     |    Bs. 650,00|   656       |
