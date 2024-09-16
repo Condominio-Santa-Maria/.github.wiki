@@ -11,7 +11,7 @@
 |Carpintero y tapicero|Pablo|[75678997](https://wa.me/+59175678997)||
 |Electrico y plomero|Enrique Chantey|[62099890](https://wa.me/+59162099890)||
 |Eléctrico, plomero y técnico de calefón|Alvaro Vega|[77011811](https://wa.me/+59177011811)||
-|Tecnico de secadoras de ropa, lavadoras y calefón|Sin nombre|[77367959](https://wa.me/+59177367959)||
+|Tecnico de secadoras de ropa, lavadoras, calefón y refrigeradores|Saul Rocha|[77367959](https://wa.me/+59177367959)|reparo en el 101 y 102|
 |Aires acondicionados|Sin nombre|[78590445](https://wa.me/+59178590445)||
 |Aires Acondicionados|David|[68804995](https://wa.me/+59168804995)|702 llamó a este contacto|
 |Aires Acondicionados|Erminio|[75034199](https://wa.me/+59175034199)|202 llamó a este contacto|
