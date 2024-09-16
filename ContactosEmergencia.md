@@ -17,5 +17,4 @@
 |Aires Acondicionados|Erminio|[75034199](https://wa.me/+59175034199)|202 llamó a este contacto|
 |Calefon|Luis Parada|[77663600](https://wa.me/+59177663600)|202 llamó a este contacto|
 |Plomero|Rolando|[63586737](https://wa.me/+59163586737)|202 llamó a este contacto|
-
-
+|Cortinero|Cortinas Morón|[72676243](https://wa.me/+59172676243)
