@@ -20,7 +20,7 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
-| 10/09/2024     |    3049154 | Septiembre|   300,00  |  8.500,94       | Saldo trabajo anterior     |
+| 10/09/2024     |    3049154 | Septiembre|   300,00  |  8.516,94       | Saldo trabajo anterior     |
 | 16/08/2024     |    3049152 |  Agosto   | 1.350,00  |  8.216,94       | Contacto de puerta de piso Ascensor A pisos 7,6,5,4,3,2 y Ascensor B 8,7,6,2,1 queda el pago de dos para el próximo mes|
 | 10/08/2024     |    3049153 |  Agosto   |   350,00  |  6.866,94       | Cambio de un contacto y puente de serie para cabina y un contacto y puente de serie para un enclavamiento piso 8|
 | 01/07/2024     |    716     |  Julio    |   954,89  |  6.516,94       | Placa externa -1 ARCA III Retrocompatible 5124530-1 piso 7 |
