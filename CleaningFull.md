@@ -6,9 +6,10 @@
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
 |               |            | Noviembre    |          |                 |                      |
-|               |            | Octubre (16) | 1.280,00 |                 | Cleaning Full        |
+|               |            | Octubre      |      ,00 |                 | Cleaning Full        |
+| 16/10/2024    |            | Octubre      | 1.371,40 |                 | Cleaning Full        |
 |               |            | Septiembre   | 2.400,00 |                 | Cleaning Full        |
-|               |            | Agosto       | 2.400,00 |                 | Cleaning Full        |
+| 02/09/2024    |    31      | Agosto       | 2.400,00 | 21.600,00       | Cleaning Full        |
 | 01/08/2024    |    28      | Julio        | 2.400,00 | 19.200,00       | Cleaning Full        |
 | 01/07/2024    |    24      | Junio        | 2.400,00 | 16.800,00       | Cleaning Full        |
 | 01/06/2024    |    20      | Mayo         | 2.400,00 | 14.400,00       | Cleaning Full        |
@@ -25,7 +26,7 @@ Compras de material de limpieza
 |               |                        | Diciembre    |          |                 |                              |
 |               |                        | Noviembre    |          |                 |                              |
 |               |                        | Octubre      |          |                 |                              |
-|               |                        | Septiembre   |          |                 |                              |
+| 03/09/2024    | 81789 -  370           | Septiembre   |   252.60 |    3.284,20     | Compra de material y transporte|
 | 02/08/2024    | 84553 -  357           | Agosto       |   378,20 |    3.041,60     |Compra de material y transporte|
 | 02/07/2024    | 59630  - 347           | Julio        |   238,30 |    2.663,40     |Compra de material y transporte|
 | 24/06/2024    | 233005 - 336           | Junio        |    55,30 |    2.425,10     |Compra de material y transporte|
