@@ -49,6 +49,22 @@ Reparaciones, mantenimiento de elevadores
 | Piso 10             | Nuevo              |
 
 
+|      Elevador B     |  Placas cambiadas  |
+|---------------------|--------------------|
+| Pulsadores y placas |                    |  
+| Piso PB             |                    |
+| Piso 1              | en buen estado     |
+| Piso 2              | en buen estado     |
+| Piso 3              | en buen estado     |
+| Piso 4              | en buen estado     |
+| Piso 5              | en buen estado     |
+| Piso 6              | sirve pero occidada|
+| Piso 7              | en buen estado     |
+| Piso 8              | en buen estado     |
+| Piso 9              | en buen estado     |
+| Piso 10             | en buen estado     |
+
+
 ## Gestión 2023
 
 | Fecha de pago | N° factura | Mes          | Monto    | Total cancelado |
