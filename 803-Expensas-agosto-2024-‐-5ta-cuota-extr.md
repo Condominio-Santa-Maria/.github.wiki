@@ -22,8 +22,8 @@
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
 |             | Septiembre|    Bs.   0,00|             |
-|             | Agosto    |    Bs.   0,00|             |
-|             | Julio     |    Bs.   0,00|             |
+|  02/10/24   | Agosto    |    Bs. 700,00|  812        |
+|  02/10/24   | Julio     |    Bs. 700,00|  812        |
 |  28/08/24   | Junio     |    Bs. 700,00|  761        |
 |  26/06/24   | Mayo      |    Bs. 700,00|  659        |
 |  26/06/24   | Abril     |    Bs. 700,00|  659        |
