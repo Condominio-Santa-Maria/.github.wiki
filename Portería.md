@@ -6,9 +6,8 @@
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
 |               |            | Noviembre    |          |                 |                     |
-|               |            | Octubre      | 3.620,00 |                 |  CyP Multiservicios |
-|  14/10/2024   |            | Octubre      | 2.980,00 |                 |  CyP Multiservicios |
-|               |            | Septiembre   | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Octubre      |          |                 |  CyP Multiservicios |
+|  01/10/2024   |  9029559   | Septiembre   | 6.600,00 |   66.000,00     |  CyP Multiservicios |
 |  02/09/2024   |  9029558   | Agosto       | 6.600,00 |   59.400,00     |  CyP Multiservicios |
 |  01/08/2024   |  9029557   | Julio        | 6.600,00 |   52.800,00     |  CyP Multiservicios |
 |  01/07/2024   |  9029556   | Junio        | 6.600,00 |   46.200,00     |  CyP Multiservicios |
