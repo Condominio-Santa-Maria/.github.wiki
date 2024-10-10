@@ -24,7 +24,8 @@ Compras de material de limpieza
 |---------------|------------------------|--------------|----------|-----------------|------------------------------|
 |               |                        | Diciembre    |          |                 |                              |
 |               |                        | Noviembre    |          |                 |                              |
-|               |                        | Octubre      |          |                 |                              |
+| 08/10/2024    | 268705 - 382           | Octubre      |    42,30 |   3.637,40      | Compra de ácido nítrico, clorosan y transporte         |
+| 02/10/2024    | 90295 - 89544 - 380    | Octubre      |   310,90 |   3.326,50      | Compra de material y transporte|
 | 03/09/2024    | 81789 -  370           | Septiembre   |   252.60 |    3.284,20     | Compra de material y transporte|
 | 02/08/2024    | 84553 -  357           | Agosto       |   378,20 |    3.041,60     |Compra de material y transporte|
 | 02/07/2024    | 59630  - 347           | Julio        |   238,30 |    2.663,40     |Compra de material y transporte|
