@@ -6,7 +6,7 @@
 |---------------|------------|-------------|-----------|-----------------|
 |               |            | Noviembre   |           |                 |
 |               |            | Octubre     |           |                 |
-|               |            | Septiembre  |           |                 |
+| 01/10/2024    |   3426     | Septiembre  | 1.254,60  |   12.537,10     |
 | 03/09/2024    |   2571     | Agosto      | 1.254,60  |   11.282,50     |
 | 02/08/2024    |   1706     | Julio       | 1.254,60  |   10.027,80     |
 | 01/07/2024    |    720     | Junio       | 1.254,60  |    8.773,20     |
@@ -20,6 +20,7 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
+| 02/10/2024     |    3049155 | Octubre   |   650,00  |  9.166,94       | Cambio de placa elevador piso 4 elevador A|
 | 10/09/2024     |    3049154 | Septiembre|   300,00  |  8.516,94       | Saldo trabajo anterior     |
 | 16/08/2024     |    3049152 |  Agosto   | 1.350,00  |  8.216,94       | Contacto de puerta de piso Ascensor A pisos 7,6,5,4,3,2 y Ascensor B 8,7,6,2,1 queda el pago de dos para el próximo mes|
 | 10/08/2024     |    3049153 |  Agosto   |   350,00  |  6.866,94       | Cambio de un contacto y puente de serie para cabina y un contacto y puente de serie para un enclavamiento piso 8|
