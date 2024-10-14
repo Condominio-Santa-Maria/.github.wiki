@@ -47,8 +47,9 @@ Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condomin
 
 |    Detalle de gastos administrativos G-2024   |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
-| Compra de estante para la documentación       |     390,00 |   1.092,50   |
-| Gastos de material de escritorio              |     194,00 |     776,50   |
+| Compra de estante para la documentación       |     390,00 |   1.492,50   |
+| Depositos saldo de Caja Chica                 |     400,00 |   1.102,50   |
+| Gastos de material de escritorio              |     194,00 |     702,50   |
 | Compras oficina mouse, teclado y parlantes    |     318,50 |     508,50   |
 | Gastos de transporte                          |     190,00 |     190,00   |
 
