@@ -6,7 +6,7 @@
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
 |               |            | Noviembre    |          |                 |                      |
-|               |            | Octubre      |          |                 | Cleaning Full        |
+|               |            | Octubre      |          |                 |                      |
 | 01/10/2024    |    33      | Septiembre   | 2.400,00 | 24.000,00       | Cleaning Full        |
 | 02/09/2024    |    31      | Agosto       | 2.400,00 | 21.600,00       | Cleaning Full        |
 | 01/08/2024    |    28      | Julio        | 2.400,00 | 19.200,00       | Cleaning Full        |
@@ -25,8 +25,8 @@ Compras de material de limpieza
 |               |                        | Diciembre    |          |                 |                              |
 |               |                        | Noviembre    |          |                 |                              |
 | 08/10/2024    | 268705 - 382           | Octubre      |    42,30 |   3.637,40      | Compra de ácido nítrico, clorosan y transporte         |
-| 02/10/2024    | 90295 - 89544 - 380    | Octubre      |   310,90 |   3.326,50      | Compra de material y transporte|
-| 03/09/2024    | 81789 -  370           | Septiembre   |   252.60 |    3.284,20     | Compra de material y transporte|
+| 02/10/2024    | 90295 - 89544 - 380    | Octubre      |   310,90 |   3.595,10      | Compra de material y transporte|
+| 03/09/2024    | 81789 -  370           | Septiembre   |   252.60 |    3.294,10     | Compra de material y transporte|
 | 02/08/2024    | 84553 -  357           | Agosto       |   378,20 |    3.041,60     |Compra de material y transporte|
 | 02/07/2024    | 59630  - 347           | Julio        |   238,30 |    2.663,40     |Compra de material y transporte|
 | 24/06/2024    | 233005 - 336           | Junio        |    55,30 |    2.425,10     |Compra de material y transporte|
