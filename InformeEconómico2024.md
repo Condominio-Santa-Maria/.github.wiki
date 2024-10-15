@@ -7,7 +7,7 @@
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2024     |17.600,00 |  63.050,00  |
+|Gestión 2024     |17.450,00 |  63.500,00  |
 |Gestión 2023     |16.050,00 |
 |Gestión 2022     |30.000,00 |
 
@@ -17,7 +17,7 @@
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2024     |  213.300,00   |
+|Gestión 2024     |  234.100,00   |
 |Gestión 2023     |  297.277,00   |
 
 
@@ -25,10 +25,10 @@
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |        0,00   |
+|Saldo a la fecha                   |    2.987,60   |
 |Segunda Fase compra de pintura     |(-)41.531,90   |
-|Primera Fase Refacción fachada     |(-)51.622,50   |
-|Total recaudado a la fecha         |   91.492,00   |
+|Primera Fase Refacción fachada     |(-)54.622,50   |
+|Total recaudado a la fecha         |   99.142,00   |
 
 
 
@@ -37,17 +37,18 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | *195.843,58*    |
-|[SAGUAPAC](SAGUAPAC)             | 37.129,60       |
-|CRE                              | 12.676,70       |
-|Internet                         |  1.144,00       |
-|Portería                         | 53.564,60       |
-|Interlogi                        | 18.244,74       |
-|Limpieza                         | 22.241,60       |
-|Administración                   | 30.044,10       |
-|Mantenimiento de la piscina      |  4.800,00       |
+|    **TOTAL**                    | *313.244,88*    |
+|[SAGUAPAC](SAGUAPAC)             | 41.532,50       |
+|CRE                              | 13.926,50       |
+|Internet                         |  1.287,00       |
+|Portería                         | 60.370.60       |
+|Interlogi                        | 19.799,44       |
+|Limpieza                         | 24.894,10       |
+|Administración                   | 33.226,80       |
+|Mantenimiento de la piscina      |  5.400,00       |
 |Mantenimiento de jardinería      |    711,50       |
-|Mantenimiento edificio           | 15.286,74       |
+|Mantenimiento edificio           | 15.942,14       |
+|Arreglo de la fachada y pintado  | 96.154,40       |
 
 
 ## Estado actual
@@ -55,23 +56,22 @@
 
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo mes anterior       | 101.548,19   |
-|Saldo en efectivo        |     105,06   |
-|Expensas mes actual      |  33.700,00   |
-|Cuota extraordinaria     |  14.550,00   | 
-|Total recaudado          | 149.933,25   |
-|Egresos                  |-119.847,80   | 
-|Cuota Extraordinaria     |       0,00   | 
-|Previsión pintado        |   9.560,00   |
-|Saldo disponible         |  20.495,45   |
+|Saldo mes anterior       |  29.876,00   |
+|Saldo en efectivo        |     179,45   |
+|Expensas mes actual      |  20.800,00   |
+|Cuota extraordinaria     |  10.250,00   | 
+|Total recaudado          |  61.105,45   |
+|Egresos                  | -21.246,90   | 
+|Cuota Extraordinaria     | -10.250,00   | 
+|Saldo disponible         |  29.608,55   |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |Monto         |
 |-------------------------|--------------|
-|Saldo en banco septiembre| 29.876,00    |
-|Saldo en efectivo        |    179,45    |
-|    **TOTAL**            |**20.495,45** |
+|Saldo en banco septiembre| 39.793,89    |
+|Saldo en efectivo        |     64,66    |
+|    **TOTAL**            |**39.793,89** |
 _________________________________________________________________________
 
 
