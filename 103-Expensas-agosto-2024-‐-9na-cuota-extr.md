@@ -78,4 +78,4 @@
 |   2024      | 12/01/24  | Bs. 350.00| Bs.  700.00  |  435        |
 |   2024      | 12/01/24  | Bs. 350.00| Bs.  350,00  |  435        |
 
-### Multas 50 bs por accidente de perro 
+### Sin multas
