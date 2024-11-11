@@ -19,7 +19,7 @@
 |             | Diciembre |    Bs.   0,00|             |
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
-|             | Septiembre|    Bs.   0,00|             |
+|  09/11/24   | Septiembre|    Bs. 700,00|  877        |
 |  04/10/24   | Agosto    |    Bs. 700,00|  819        |
 |  07/09/24   | Julio     |    Bs. 700,00|  786        |
 |  06/07/24   | Junio     |    Bs. 650,00|  691        |
@@ -35,7 +35,7 @@
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0.00|             |
-|             | Noviembre |    Bs.   0.00|             |
+| 09/11/24    | Noviembre |    Bs. 400.00| 878         |
 | 15/10/24    | Octubre   |    Bs. 800.00| 703 - 837   |
 | 07/05/24    | Septiembre|    Bs. 800.00| 604 - 644   |
 | 17/12/23    | Agosto    |    Bs. 800.00| 403         |
