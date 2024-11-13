@@ -68,6 +68,8 @@
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
-|2023         |           | Bs. 350.00| Bs.    0.00  |             |
+|    2024     | 13/11/24  | Bs. 350.00| Bs.1.050,00  |   880       |
+|    2024     | 13/11/24  | Bs. 350.00| Bs.  700,00  |   880       |
+|    2024     | 13/11/24  | Bs. 350.00| Bs.  350,00  |   880       |
 
 ![departamento 404](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/24e9c76c-7933-417e-b76d-7efab5725836)
