@@ -10,7 +10,7 @@
 |---------------|------------|-------------|-----------|-----------------|
 |               |            | Noviembre   |           |                 |
 |               |            | Octubre     |           |                 |
-|               |            | Septiembre  |   600,00  |  6.000,00       |
+| 01/10/2024    |   6504     | Septiembre  |   600,00  |  6.000,00       |
 | 02/09/2024    |   6520     | Agosto      |   600,00  |  5.400,00       |
 | 01/08/2024    |   6220     | Julio       |   600,00  |  4.800,00       |
 | 01/07/2024    |   6263     | Junio       |   600,00  |  4.200,00       |
@@ -20,6 +20,13 @@
 | 14/03/2024    |   6455     | Febrero     |   600,00  |  1.800,00       |
 | 05/02/2024    |   6259     | Enero       |   600,00  |  1.200,00       |
 | 27/01/2023    |   6253     | Diciembre/23|   600,00  |    600,00       |
+
+## Mantenimiento y repuestos
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle
+|---------------|------------|-------------|-----------|-----------------|----------------------------|
+| 14/10/2024    | 6505       | Octubre     |   250,00  |      250,00     |Cambio de canastillo Prefiltro de motor y skimmer    |
+
 
 ## Gestión 2023
 
@@ -40,6 +47,7 @@
 
 Se realizó un documento privado sobre la compra de instrumentos de la piscina y el arreglo del skimmer, debido a la filtración que tiene la piscina. Se está realizando mediante un crédito de 6 meses de pago.
 
+## Mantenimiento y repuestos
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle
 |---------------|------------|-------------|-----------|-----------------|----------------------------|
