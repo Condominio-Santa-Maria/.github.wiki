@@ -38,9 +38,9 @@
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
 |    **TOTAL**                    | *313.244,88*    |
-|[SAGUAPAC](SAGUAPAC)             | 41.532,50       |
-|CRE                              | 13.926,50       |
-|Internet                         |  1.287,00       |
+|[SAGUAPAC](SAGUAPAC)             | 49.859,50       |
+|CRE                              | 16.769,00       |
+|Internet                         |  1.573,00       |
 |Portería                         | 60.370.60       |
 |Interlogi                        | 19.799,44       |
 |Limpieza                         | 24.894,10       |
