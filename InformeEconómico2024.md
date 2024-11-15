@@ -44,9 +44,9 @@
 |Portería                         | 74.119,60       |
 |Interlogi                        | 23.744,64       |
 |Limpieza                         | 30.037,40       |
-|Administración                   | 34.574,20       |
+|Administración                   | 37.756,90       |
 |Mantenimiento de la piscina      |  6.850,00       |
-|Mantenimiento de jardinería      |    711,50       |
+|Mantenimiento de jardinería      |    887,50       |
 |Mantenimiento edificio           | 15.942,14       |
 |Arreglo de la fachada y pintado  | 96.154,40       |
 
