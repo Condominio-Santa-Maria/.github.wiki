@@ -22,10 +22,10 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |   496,00   |   1.519,60    |
-|Compra de tarjetas de Entel                      |    53,00   |   1.023,60    |
+|Compra de bidones de agua                        |   544,00   |   1.725,60    |
+|Compra de tarjetas de Entel                      |    43,00   |   1.023,60    |
 |Compra de ventilador para la portería            |   680,00   |     970,60    |
-|Varios                                           |   290,60   |     290,60    |
+|Varios                                           |   458,60   |     290,60    |
 
 ## Gestión 2023
 
