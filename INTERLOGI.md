@@ -20,6 +20,7 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
+| 23/10/2024     |    3049160 | Octubre   |   750,00  |  9.916,94       | Cambio de placa externa elevador piso 2 elevador A|
 | 02/10/2024     |    3049155 | Octubre   |   650,00  |  9.166,94       | Cambio de placa elevador piso 4 elevador A|
 | 10/09/2024     |    3049154 | Septiembre|   300,00  |  8.516,94       | Saldo trabajo anterior     |
 | 16/08/2024     |    3049152 |  Agosto   | 1.350,00  |  8.216,94       | Contacto de puerta de piso Ascensor A pisos 7,6,5,4,3,2 y Ascensor B 8,7,6,2,1 queda el pago de dos para el próximo mes|
