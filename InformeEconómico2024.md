@@ -37,7 +37,7 @@
 
 |Gestión 2023                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | *313.244,88*    |
+|    **TOTAL**                    | *352.898,48*    |
 |[SAGUAPAC](SAGUAPAC)             | 49.859,50       |
 |CRE                              | 16.769,00       |
 |Internet                         |  1.573,00       |
@@ -47,7 +47,7 @@
 |Administración                   | 37.756,90       |
 |Mantenimiento de la piscina      |  6.850,00       |
 |Mantenimiento de jardinería      |    983,50       |
-|Mantenimiento edificio           | 15.942,14       |
+|Mantenimiento edificio           | 18.518,04       |
 |Arreglo de la fachada y pintado  | 96.154,40       |
 
 
