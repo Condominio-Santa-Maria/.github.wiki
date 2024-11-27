@@ -39,10 +39,10 @@ Reparaciones, mantenimiento de elevadores
 |---------------------|--------------------|
 | Pulsadores y placas |                    |  
 | Piso PB             |                    |
-| Piso 1              | mal pero funciona  |
-| Piso 2              | no sirve           |
+| Piso 1              | Nuevo              |
+| Piso 2              | Nuevo              |
 | Piso 3              | mal pero funciona  |
-| Piso 4              | no sirve           |
+| Piso 4              | Nuevo              |
 | Piso 5              | sirve pero occidada|
 | Piso 6              | Nuevo              |
 | Piso 7              | Nuevo              |
