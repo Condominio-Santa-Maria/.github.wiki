@@ -29,7 +29,7 @@ Expensas canceladas, gestión 2023 completa
 |             | Abril     |    Bs.       |             |
 |             | Marzo     |    Bs.       |             |
 |             | Febrero   |    Bs.       |             |
-|             | Enero     |    Bs.       |             |
+|  01/12/24   | Enero     |    Bs. 650,00|    887      |
 
 #### Gestión 2024
 
@@ -84,6 +84,7 @@ Expensas canceladas, gestión 2023 completa
 ### Cuotas pintado
 | Gestion     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
+|    2024     |  01/12/24 | Bs. 350.00| Bs.3.850,00  |    888      |
 |    2024     |  31/10/24 | Bs. 350.00| Bs.3.500,00  |    848      |
 |    2024     |  31/10/24 | Bs. 350.00| Bs.3.150,00  |    847      |
 |    2024     |  01/10/24 | Bs. 350.00| Bs.2.800,00  |    808      |
