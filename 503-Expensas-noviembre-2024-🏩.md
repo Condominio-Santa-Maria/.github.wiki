@@ -34,7 +34,7 @@
 #### Gestión 2024
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|             | Diciembre |    Bs.    ,00|             |
+| 03/12/24    | Diciembre |    Bs. 500,00| 891         |
 | 05/11/24    | Noviembre |    Bs. 500,00| 866         |
 | 04/10/24    | Octubre   |    Bs. 500,00| 816         |
 | 02/09/24    | Septiembre|    Bs. 500,00| 771         |
