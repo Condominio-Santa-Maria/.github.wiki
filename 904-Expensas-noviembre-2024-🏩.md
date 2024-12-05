@@ -35,7 +35,7 @@
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0,00|             |
-|             | Noviembre |    Bs.   0,00|             |
+| 04/12/24    | Noviembre |    Bs. 500,00|  893        |
 | 06/11/24    | Octubre   |    Bs. 500,00|  872        |
 | 07/10/24    | Septiembre|    Bs. 500,00|  830        |
 | 02/09/24    | Agosto    |    Bs. 500,00|  772        |
