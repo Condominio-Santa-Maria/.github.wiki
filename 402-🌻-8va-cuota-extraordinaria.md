@@ -13,6 +13,24 @@ Expensas canceladas, gestión 2023 completa
 
 ## Estado económico
 ### Pago de expensas
+
+#### Gestión 2025
+
+| Fecha       | Mes       | Monto Pagado |N° de Recibo |
+|-------------|-----------|--------------|-------------|
+|             | Diciembre |    Bs.       |             |
+|             | Noviembre |    Bs.       |             |
+|             | Octubre   |    Bs.       |             |
+|             | Septiembre|    Bs.       |             |
+|             | Agosto    |    Bs.       |             |
+|             | Julio     |    Bs.       |             |
+|             | Junio     |    Bs.       |             |
+|             | Mayo      |    Bs.       |             |
+|             | Abril     |    Bs.       |             |
+|             | Marzo     |    Bs.       |             |
+|             | Febrero   |    Bs.       |             |
+|             | Enero     |    Bs.       |             |
+
 #### Gestión 2024
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
@@ -29,6 +47,7 @@ Expensas canceladas, gestión 2023 completa
 |  01/12/23   | Marzo     |    Bs. 650.00|  361        |
 |  01/11/23   | Febrero   |    Bs. 650.00|  315        |
 |  11/10/23   | Enero     |    Bs. 650.00|  300        |
+
 #### Gestión 2023
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
@@ -45,6 +64,7 @@ Expensas canceladas, gestión 2023 completa
 | 01/04/23    | Marzo     |    Bs. 650.00| 73          |
 | 01/03/23    | Febrero   |    Bs. 650.00| 41          |
 | 12/01/22    | Enero     |    Bs. 650.00| 2           |
+
 #### Gestión 2022
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
