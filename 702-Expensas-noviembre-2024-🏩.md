@@ -15,10 +15,27 @@
 
 ## Estado económico
 ### Pago de expensas
-#### Gestión 2023
+
+#### Gestión 2025
+
+| Fecha       | Mes       | Monto Pagado |N° de Recibo |
+|-------------|-----------|--------------|-------------|
+|             | Diciembre |    Bs.       |             |
+|             | Noviembre |    Bs.       |             |
+|             | Octubre   |    Bs.       |             |
+|             | Septiembre|    Bs.       |             |
+|             | Agosto    |    Bs.       |             |
+|             | Julio     |    Bs.       |             |
+|             | Junio     |    Bs.       |             |
+|             | Mayo      |    Bs.       |             |
+|             | Abril     |    Bs.       |             |
+|             | Marzo     |    Bs.       |             |
+|             | Febrero   |    Bs.       |             |
+|             | Enero     |    Bs.       |             |
 
 
 #### Gestión 2024
+
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.    ,00|             |
@@ -52,6 +69,7 @@
 | 05/01/23    | Enero     |    Bs. 650.00| 2591        |
 
 #### Gestión 2022
+
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |03/12/22     | Diciembre |    Bs. 650.00| 2550        |
