@@ -2,8 +2,8 @@
 ![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/8a10f5c5-a013-4681-b88c-5b72befff82d)
 
 # Perfil Apto 1002
-- Propietario: Banco Mercantil
-- Celular: 
+- Propietario: Sunner Valverde
+- Celular: 78370000
 - ***Parqueo: s/p
 - ***Baulera: 
 - ***Mascotas: s/m
@@ -19,7 +19,7 @@
 
 | Gestión |  Detalle   |Expensas | Total Expensas| Multa por mes  | total Multa | Total deuda por año | Total de la deuda  |
 |---------|------------|---------|---------------|----------------|-------------|---------------------|--------------------|
-|   2024  |   3 meses  | 500,00  |    1.500,00   |     100,00     |    300,00   |       1.800,00      |          39.600,00 |               
+|   2024  |  12 meses  | 500,00  |    6.000,00   |     100,00     |  1.200,00   |       7.200,00      |          39.600,00 |               
 |   2023  |  12 meses  | 500,00  |    6.000,00   |     100,00     |  1.200,00   |       7.200,00      |          37.800,00 |
 |   2022  |  12 meses  | 500,00  |    6.000,00   |     100,00     |  1.200,00   |       7.200,00      |          30.600,00 |
 |   2021  |  12 meses  | 500,00  |    6.000,00   |     100,00     |  1.200,00   |       7.200,00      |          23.400,00 |
