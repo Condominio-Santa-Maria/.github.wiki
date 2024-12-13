@@ -45,7 +45,7 @@
 |Interlogi                        | 23.708,54       |
 |Limpieza                         | 30.047,40       |
 |Administración                   | 39.592,20       |
-|Mantenimiento de la piscina      |  6.850,00       |
+|Mantenimiento de la piscina      |  7.200,00       |
 |Mantenimiento de jardinería      |    983,50       |
 |Mantenimiento edificio           | 18.518,04       |
 |Arreglo de la fachada y pintado  | 96.154,40       |
