@@ -1,15 +1,13 @@
 
 ![ico_entel](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/3a5fc316-713c-4dd1-b3fd-a25c96fdcca3)
 
-## Código cliente 222046407
-   Código cuenta  251016141
 
 ## Gestión 2024
 
 | Fecha de pago | N° factura | Mes         | Monto  | Total cancelado |
 |---------------|------------|-------------|--------|-----------------|
-|               |            | Noviembre   |        |                 |
-|               |            | Octubre     | 143,00 |      1.573,00   |
+|               |            | Noviembre   | 143,00 |      1.716,00   |
+|  27/11/24     |   6511322  | Octubre     | 143,00 |      1.573,00   |
 |  28/10/24     |  5108526   | Septiembre  | 143,00 |      1.430,00   |
 |  27/09/24     |  5108526   | Agosto      | 143,00 |      1.287,00   |
 |  15/08/24     |  361501    | Julio       | 143,00 |      1.144,00   |
