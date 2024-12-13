@@ -47,7 +47,7 @@
 |Administración                   | 43.014,90       |
 |Mantenimiento de la piscina      |  7.200,00       |
 |Mantenimiento de jardinería      |    983,50       |
-|Mantenimiento edificio           | 18.518,04       |
+|Mantenimiento edificio           | 19.556,34       |
 |Arreglo de la fachada y pintado  | 96.154,40       |
 
 
