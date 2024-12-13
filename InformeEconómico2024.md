@@ -42,7 +42,7 @@
 |CRE                              | 18.313,60       |
 |Internet                         |  1.716,00       |
 |Portería                         | 74.325,60       |
-|Interlogi                        | 23.708,54       |
+|Interlogi                        | 25.663,14       |
 |Limpieza                         | 30.047,40       |
 |Administración                   | 39.592,20       |
 |Mantenimiento de la piscina      |  7.200,00       |
