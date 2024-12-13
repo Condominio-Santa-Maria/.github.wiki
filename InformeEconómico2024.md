@@ -40,7 +40,7 @@
 |    **TOTAL**                    | *352.755,48*    |
 |[SAGUAPAC](SAGUAPAC)             | 54.302,80       |
 |CRE                              | 18.313,60       |
-|Internet                         |  1.430,00       |
+|Internet                         |  1.716,00       |
 |Portería                         | 74.325,60       |
 |Interlogi                        | 23.708,54       |
 |Limpieza                         | 30.047,40       |
