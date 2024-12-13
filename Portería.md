@@ -5,7 +5,7 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
-|               |            | Noviembre    |          |                 |                     |
+|  02/12/2024   |  9029561   | Noviembre    | 6.600,00 |   79.200,00     |  CyP Multiservicios |
 |  01/11/2024   |  9029560   | Octubre      | 6.600,00 |   72.600,00     |  CyP Multiservicios |
 |  01/10/2024   |  9029559   | Septiembre   | 6.600,00 |   66.000,00     |  CyP Multiservicios |
 |  02/09/2024   |  9029558   | Agosto       | 6.600,00 |   59.400,00     |  CyP Multiservicios |
@@ -22,10 +22,10 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |   544,00   |   1.725,60    |
-|Compra de tarjetas de Entel                      |    43,00   |   1.023,60    |
-|Compra de ventilador para la portería            |   680,00   |     970,60    |
-|Varios                                           |   458,60   |     290,60    |
+|Compra de bidones de agua                        |   576,00   |   1.825,50    |
+|Compra de tarjetas de Entel                      |    54,00   |   1.249,50    |
+|Compra de ventilador para la portería            |   680,00   |   1.195,50    |
+|Varios                                           |   515,50   |     515,50    |
 
 ## Gestión 2023
 
