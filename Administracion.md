@@ -3,7 +3,7 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
-|               |            | Noviembre    | 3.182,70 |      0,00       |
+| 02/12/2024    |    401     | Noviembre    | 3.182,70 | 37.728,90       |
 | 01/11/2024    |    393     | Octubre      | 3.182,70 | 34.546,20       |
 | 01/10/2024    |    378     | Septiembre   | 3.182,70 | 31.363,50       |
 | 02/09/2024    |    368     | Agosto       | 3.182,70 | 28.180,80       |
@@ -48,11 +48,13 @@ Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condomin
 
 |    Detalle de gastos administrativos G-2024   |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
-| Compra de estante para la documentación       |     390,00 |   1.492,50   |
-| Depositos saldo de Caja Chica                 |     400,00 |   1.102,50   |
-| Gastos de material de escritorio              |     194,00 |     702,50   |
-| Compras oficina mouse, teclado y parlantes    |     318,50 |     508,50   |
-| Gastos de transporte                          |     190,00 |     190,00   |
+| Compra de tinta para la impresora             |     210,00 |   1.732,50   |
+| Compra de estante para la documentación       |     390,00 |   1.522,50   |
+| Depositos saldo de Caja Chica                 |     400,00 |   1.132,50   |
+| Gastos de material de escritorio              |     194,00 |     732,50   |
+| Compras oficina mouse, teclado y parlantes    |     318,50 |     538,50   |
+| Gastos de transporte                          |     220,00 |     190,00   |
+
 
 
 ## Gestión 2023
