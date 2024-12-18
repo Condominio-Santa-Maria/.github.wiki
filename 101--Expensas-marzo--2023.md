@@ -42,7 +42,7 @@
 |             | Diciembre |    Bs.   0,00|             |
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
-|             | Septiembre|    Bs.   0,00|             |
+| 04/11/24    | Septiembre|    Bs. 700,00|   855       |
 | 10/09/24    | Agosto    |    Bs. 700,00|   789 -792  |
 | 07/08/24    | Julio     |    Bs. 650,00|   737       |
 | 03/07/24    | Junio     |    Bs. 650,00|   677       |
@@ -65,9 +65,9 @@
 | 11/07/23    | Julio     |    Bs. 650.00| 194         |
 |             | Junio     |    Bs.   0.00|             |
 |             | Mayo      |    Bs.   0.00|             |
-|             | Abril     |    Bs.   0.00|             |
-|             | Marzo     |    Bs.   0.00|             |
-|10/06/24     | Febrero   |    Bs. 450.00| 649 - 743   |
+|17/12/24     | Abril     |    Bs. 250.00| 916         |
+|17/12/24     | Marzo     |    Bs. 800.00| 916         |
+|10/06/24     | Febrero   |    Bs. 800.00| 649 - 743 - 916|
 |04/06/24     | Enero     |    Bs. 800,00| 632 - 633 - 649|
 #### Gestión 2022
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
@@ -88,6 +88,5 @@
 ### Cuotas pintado
 | Gestión     |   Fecha   |   Cuota   | Monto Pagado |N° de Recibo |
 |-------------|-----------|-----------|--------------|-------------|
-|    2024     | 04/11/24  | Bs. 350.00| Bs.  700,00  |   855       |
-|    2024     | 04/11/24  | Bs. 350.00| Bs.  350,00  |   855       |
+
 ### Multas sin multas
