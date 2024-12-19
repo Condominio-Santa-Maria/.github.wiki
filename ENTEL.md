@@ -2,6 +2,24 @@
 ![ico_entel](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/3a5fc316-713c-4dd1-b3fd-a25c96fdcca3)
 
 
+## Gestión 2025
+
+| Fecha de pago | N° factura | Mes         | Monto  | Total cancelado |
+|---------------|------------|-------------|--------|-----------------|
+|               |            | Diciembre   |        |                 |
+|               |            | Noviembre   |        |                 |
+|               |            | Octubre     |        |                 |
+|               |            | Septiembre  |        |                 |
+|               |            | Agosto      |        |                 |
+|               |            | Julio       |        |                 |
+|               |            | Junio       |        |                 |
+|               |            | Mayo        |        |                 |
+|               |            | Abril       |        |                 |
+|               |            | Marzo       |        |                 |
+|               |            | Febrero     |        |                 |
+|               |            | Enero       |        |                 |
+|               |            | Diciembre/24|        |                 |
+
 ## Gestión 2024
 
 | Fecha de pago | N° factura | Mes         | Monto  | Total cancelado |
