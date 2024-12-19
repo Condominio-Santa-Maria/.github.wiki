@@ -6,11 +6,29 @@ SAGUAPAC es un Cooperativa de servicio de agua potable y saneamiento básico, si
 ## Teléfono de emergencia 78000333 ó 3522323
    Código asociado 050408330
 
-## Gestión 2024
+## Gestión 2025
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
-|               |            | Diciembre   |  4.443,30 |   54.302,80     |
+|               |            | Diciembre   |           |                 |
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Mayo        |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|               |            | Enero       |           |                 |
+
+
+## Gestión 2024 Completa
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|  16/12/24     |  9013588   | Diciembre   |  4.443,30 |   54.302,80     |
 |  27/11/24     |  8725673   | Noviembre   |  4.169,70 |   49.859,50     |
 |  29/10/24     |  8438259   | Octubre     |  4.157,30 |   45.689,80     |
 |  26/09/24     |  8151367   | Septiembre  |  4.402,90 |   41.532,50     |
