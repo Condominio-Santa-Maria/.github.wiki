@@ -2,11 +2,30 @@
 ## Teléfono de emergencias 176 ó 3366666
    Código fijo 279607
 
-## Gestión 2024
+## Gestión 2025
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
-|               |            | Diciembre   |  1.517,60 |   18.313,60     |
+|               |            | Diciembre   |           |                 |
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Mayo        |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|               |            | Enero       |           |                 |
+
+
+
+## Gestión 2024  Completa
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|  16/12/24     |  9229455   | Diciembre   |  1.517,60 |   18.313,60     |
 |  27/11/24     |  8463233   | Noviembre   |  1.339,90 |   16.769,00     |
 |  28/10/24     |  7643274   | Octubre     |  1.529,60 |   15.456,10     |
 |  26/09/24     |  6587947   | Septiembre  |  1.249,80 |   13.926,50     |
@@ -20,7 +39,7 @@
 |  15/01/24     |  155396    | Enero       |  1.686,90 |    1.686,90     |
 
 
-## Gestión 2023
+## Gestión 2023  Completa
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
