@@ -15,7 +15,13 @@
 ## Incidencias
 - Constantes quejas sobre su perro
 - Filtración de agua en su dormitorio envío de la carta sábado 24 de diciembre, 2024
+![image](https://github.com/user-attachments/assets/bde6f3f6-6f9d-44b2-bf40-61c6c3f7816b)
+
 ![image](https://github.com/user-attachments/assets/9d905d08-5346-4f5b-8f45-ccc4c59f959a)
+![image](https://github.com/user-attachments/assets/06593319-6dac-4589-bf96-8c2b8213fe30)
+Informe de la ingeniera a cargo de la refacción y pintado
+![image](https://github.com/user-attachments/assets/f2b4ebb7-c5ce-4b0d-86bf-9fd0d4765f26)
+
 
 
 ## Estado económico
