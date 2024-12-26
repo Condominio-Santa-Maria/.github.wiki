@@ -29,7 +29,7 @@ Informe de la ingeniera a cargo de la refacción y pintado
 
 Pago por el arreglo de la pared de su dormitonio
 ![image](https://github.com/user-attachments/assets/9b9d9bdc-ebd1-4ef6-841c-d18165769a1f)
-![image](https://github.com/user-attachments/assets/6ab8fb29-bcfd-4978-9c53-eb40a7d71af5)
+
 
 
 ## Estado económico
