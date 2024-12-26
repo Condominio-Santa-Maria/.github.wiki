@@ -1,5 +1,6 @@
 
-![image](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/0c81d5fe-3cb9-49f0-b9ca-b24eb62e664e)
+![image](https://github.com/user-attachments/assets/f79e946f-934d-4965-bebe-636e5deba66b)
+
 
 ![WhatsApp Image 2024-04-25 at 09 06 39](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/68158531-aad1-4a4a-b84f-44a42acc877c)
 ![image](https://github.com/user-attachments/assets/594b3d50-f196-43b5-a37e-57eab24a298b)
