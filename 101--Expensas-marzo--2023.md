@@ -24,6 +24,8 @@
 ![image](https://github.com/user-attachments/assets/06593319-6dac-4589-bf96-8c2b8213fe30)
 Informe de la ingeniera a cargo de la refacción y pintado
 ![image](https://github.com/user-attachments/assets/f2b4ebb7-c5ce-4b0d-86bf-9fd0d4765f26)
+![image](https://github.com/user-attachments/assets/f35beb16-027e-4e47-bbd6-8d1a2d27bcd9)
+![image](https://github.com/user-attachments/assets/a4b17834-001a-478e-9d86-7359a9baa41e)
 
 
 
