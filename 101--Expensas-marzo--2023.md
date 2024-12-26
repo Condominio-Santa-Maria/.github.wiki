@@ -29,7 +29,7 @@ Informe de la ingeniera a cargo de la refacción y pintado
 ![image](https://github.com/user-attachments/assets/a4b17834-001a-478e-9d86-7359a9baa41e)
 
 Pago por el arreglo de la pared de su dormitorio
-![image](https://github.com/user-attachments/assets/2ebd586b-207f-4b3d-b9c4-f4502b60311b)
+![image](https://github.com/user-attachments/assets/9167113a-577a-4da0-8a94-3ebd7e6cc36d)
 ![image](https://github.com/user-attachments/assets/9b9d9bdc-ebd1-4ef6-841c-d18165769a1f)
 ![image](https://github.com/user-attachments/assets/048c5cac-0e6a-4b7a-9a94-95813023b925)
 
