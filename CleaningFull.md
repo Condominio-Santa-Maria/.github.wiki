@@ -79,7 +79,7 @@ Compras de material de limpieza
 
 *Contrato
 ![image](https://github.com/user-attachments/assets/bc61b295-0c6c-47dd-b23f-1679087becd7)
-![image](https://github.com/user-attachments/assets/587aa715-b66a-4165-845b-7560b8ee2220)
+![image](https://github.com/user-attachments/assets/7686a69e-570f-468f-964a-61e02ea8f98b)
 
 
 
