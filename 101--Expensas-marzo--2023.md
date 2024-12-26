@@ -13,7 +13,10 @@
 - ***Baulera: 2
 - ***Mascotas: 2 perros
 ## Incidencias
-- Quejas sobre su perro
+- Constantes quejas sobre su perro
+- Filtración de agua en su dormitorio envío de la carta sábado 24 de diciembre, 2024
+![image](https://github.com/user-attachments/assets/9d905d08-5346-4f5b-8f45-ccc4c59f959a)
+
 
 ## Estado económico
 ### Pago de expensas
