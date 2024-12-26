@@ -4,6 +4,7 @@
 ![WhatsApp Image 2024-04-25 at 09 06 39](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/68158531-aad1-4a4a-b84f-44a42acc877c)
 ![image](https://github.com/user-attachments/assets/594b3d50-f196-43b5-a37e-57eab24a298b)
 ![image](https://github.com/user-attachments/assets/822d711c-c747-4522-a918-caba086f1882)
+![image](https://github.com/user-attachments/assets/d38f2b08-28fd-427b-bdb2-4a38808efa45)
 
 # Perfil Apto 101 
   (Con compromiso de pago)
