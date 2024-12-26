@@ -112,10 +112,12 @@ Santos Cárdenas solicito un préstamo de 2000 bs para sacar la licencia de func
 | Tijera podadora mango de madera Truper|    1    |   0,00   |
 
 * Contrato
-![contrato de porteria 1](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/9f4cb93f-d95b-47ee-be47-dfeff3609e99)
-![contrato de porteria 2](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/619e8fbd-4bf8-46a4-a0bc-5492417307c9)
-![contrato de porteria 3](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/2f94385f-bd9e-4a9c-9535-4e6f1cf2b001)
-![contrato de porteria 4](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/9e812c62-80d4-4468-9bb3-32f9ca0c2c20)
+![image](https://github.com/user-attachments/assets/9fe509b7-c547-41c0-9822-91f1659ee24b)
+![image](https://github.com/user-attachments/assets/4f2e1ec6-1891-48e2-93d0-d2705247716d)
+![image](https://github.com/user-attachments/assets/b2d086e0-949e-4783-af5c-05186ed205c4)
+![image](https://github.com/user-attachments/assets/2be58e95-6494-4bb0-82bb-424a687bfc9b)
+![image](https://github.com/user-attachments/assets/bc8738f9-6705-41df-8fd7-a0428e50ed2c)
+
 
 
 
