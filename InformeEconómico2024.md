@@ -25,10 +25,11 @@
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |   21.187,60   |
+|Saldo a la fecha                   |   12.077,60   |
 |Segunda Fase compra de pintura     |(-)41.531,90   |
+|Ultimo pago primera Fase(reservado)|(-) 9.110,00   |
 |Primera Fase Refacción fachada     |(-)54.622,50   |
-|Total recaudado a la fecha         |   99.142,00   |
+|Total recaudado a la fecha         |  117.342,00   |
 
 
 
