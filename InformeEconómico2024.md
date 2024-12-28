@@ -36,7 +36,7 @@
 ## Gastos
 > Es el total gastado en la gestión actual
 
-|Gestión 2023                     |Monto            |
+|Gestión 2024                     |Monto            |
 |---------------------------------|-----------------|
 |    **TOTAL**                    | *352.755,48*    |
 |[SAGUAPAC](SAGUAPAC)             | 54.302,80       |
