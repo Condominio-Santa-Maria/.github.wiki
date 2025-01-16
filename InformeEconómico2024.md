@@ -26,7 +26,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2024     |  300.600,08   |
+|Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
 
@@ -34,11 +34,11 @@ xychart-beta
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |   12.077,60   |
+|Saldo a la fecha                   |   22.237,60   |
 |Segunda Fase compra de pintura     |(-)41.531,90   |
-|Ultimo pago primera Fase(reservado)|(-) 9.110,00   |
+|*Ultimo pago primera Fase(reservado)|    9.110,00  |
 |Primera Fase Refacción fachada     |(-)54.622,50   |
-|Total recaudado a la fecha         |  117.342,00   |
+|Total recaudado a la fecha         |  118.392,00   |
 
 
 
@@ -47,17 +47,17 @@ xychart-beta
 
 |Gestión 2024                     |Monto            |
 |---------------------------------|-----------------|
-|    **TOTAL**                    | *352.755,48*    |
+|    **TOTAL**                    | *387.516,18*    |
 |[SAGUAPAC](SAGUAPAC)             | 54.302,80       |
 |CRE                              | 18.313,60       |
 |Internet                         |  1.716,00       |
-|Portería                         | 81.025,50       |
+|Portería                         | 81.664,40       |
 |Interlogi                        | 25.663,14       |
-|Limpieza                         | 32.467,30       |
-|Administración                   | 43.014,90       |
-|Mantenimiento de la piscina      |  7.200,00       |
+|Limpieza                         | 35.174,40       |
+|Administración                   | 46.167,60       |
+|Mantenimiento de la piscina      |  7.450,00       |
 |Mantenimiento de jardinería      |    983,50       |
-|Mantenimiento edificio           | 19.556,34       |
+|Mantenimiento edificio           | 19.926,34       |
 |Arreglo de la fachada y pintado  | 96.154,40       |
 
 
