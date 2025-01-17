@@ -3,12 +3,11 @@
 
 ```mermaid
 xychart-beta
-    title "Ingresos en Bs."
-    x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
+     title "Ingresos en Bs."
+    x-axis [26700, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 4000 --> 11000
-    bar [20000, 22000, 24000, 26000, 28000, 30000, 32000, 34000, 36000, 38000, 40000, 42000]
-    line [26.700, 48.348, 27.455, 30.050, 27.700, 35.800, 42.150, 48.250, 31.050, 29.850, 28.700,08, 29.550]
-
+    bar [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+    line [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
 ```
 
 ##  Moras
