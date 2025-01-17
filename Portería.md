@@ -5,6 +5,33 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
+|               |            | Noviembre    |          |                 |                     |
+|               |            | Octubre      |          |                 |                     |
+|               |            | Septiembre   |          |                 |  CyP Multiservicios |
+|               |            | Agosto       |          |                 |  CyP Multiservicios |
+|               |            | Julio        |          |                 |  CyP Multiservicios |
+|               |            | Junio        |          |                 |  CyP Multiservicios |
+|               |            | Mayo         |          |                 |  CyP Multiservicios |
+|               |            | Abril        |          |                 |  CyP Multiservicios |
+|               |            | Marzo        |          |                 |  CyP Multiservicios |
+|               |            | Febrero      |          |                 |  CyP Multiservicios |
+|               |            | Enero        |          |                 |  CyP Multiservicios |
+|  02/01/2024   |   9029562  | Diciembre/24 | 6.600,00 |    6.600,00     |  CyP Multiservicios |
+
+* Gastos portería
+
+|                    Detalle                      |  Monto     | Total gastado |
+|-------------------------------------------------|------------|---------------| 
+|Compra de bidones de agua                        |     32,00  |       43,00   |
+|Compra de tarjetas de Entel                      |     11,00  |       11,00   |
+|Compra de ventilador para la portería            |            |               |
+|Varios                                           |            |               |
+
+
+## Gestión 2024
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
+|---------------|------------|--------------|----------|-----------------|---------------------|
 |  02/12/2024   |  9029561   | Noviembre    | 6.600,00 |   79.200,00     |  CyP Multiservicios |
 |  01/11/2024   |  9029560   | Octubre      | 6.600,00 |   72.600,00     |  CyP Multiservicios |
 |  01/10/2024   |  9029559   | Septiembre   | 6.600,00 |   66.000,00     |  CyP Multiservicios |
