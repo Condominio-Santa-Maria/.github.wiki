@@ -18,7 +18,7 @@
 |               |            | Marzo       |        |                 |
 |               |            | Febrero     |        |                 |
 |               |            | Enero       |        |                 |
-|               |            | Diciembre/24|        |                 |
+|               |            | Diciembre/24| 143,00 |    143,00       |
 
 ## Gestión 2024
 
