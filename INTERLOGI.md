@@ -4,6 +4,29 @@
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Mayo        |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|               |            | Enero       |           |                 |
+| 06/01/2025    |   6083     | Diciembre/24| 1.254,60  |    1.254,60     |
+
+Reparaciones, mantenimiento de elevadores
+| Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
+|----------------|------------|-----------|-----------|-----------------|----------------------------|
+| 23/10/2024     |    3049160 | Octubre   |   750,00  |  9.916,94       | Cambio de placa externa elevador piso 2 elevador A|
+
+
+## Gestión 2024
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
 | 02/12/2024    |   5163     | Noviembre   | 1.254,60  |   15.046,20     |
 | 04/11/2024    |   4322     | Octubre     | 1.254,60  |   13.791,60     |
 | 01/10/2024    |   3426     | Septiembre  | 1.254,60  |   12.537,10     |
