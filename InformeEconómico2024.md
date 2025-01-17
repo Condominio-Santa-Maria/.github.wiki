@@ -6,12 +6,6 @@ xychart-beta
      title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 26000 --> 50000
-    bar [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
-    line [26700, 48348, 27455, 30050, 27700, 35800, 42150, 48250, 31050, 29850, 28700, 29550]
-```
-
-##  Moras
-> Son las moras de lo pagos de las expensas
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
