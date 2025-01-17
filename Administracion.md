@@ -1,3 +1,46 @@
+## Gestión 2025
+## Salario administrativo 
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
+|---------------|------------|--------------|----------|-----------------|
+|               |            | Noviembre    |          |                 |
+|               |            | Octubre      |          |                 |
+|               |            | Septiembre   |          |                 |
+|               |            | Agosto       |          |                 |
+|               |            | Julio        |          |                 |
+|               |            | Junio        |          |                 |
+|               |            | Mayo         |          |                 |
+|               |            | Abril        |          |                 |
+|               |            | Marzo        |          |                 |
+|               |            | Febrero      |          |                 |
+|               |            | Enero        |          |                 |
+| 02/01/2025    |    417     | Diciembre/24 | 3.182,70 |     3.182,70    |
+
+Solicitudes
+Se solicito trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la refacción esta cerca de la administración y hay que trabajar a puerta cerrada y no se puede trabajar sin ventilación en esa oficia de administración.
+
+|    Detalle de gastos administrativos G-2024   |   Monto    | Total gastos |
+|-----------------------------------------------|------------|--------------|
+|                                               |            |              |
+
+## Beneficios sociales
+
+|  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    |   Total   |
+|----------|---------------|------------|-------------------------------------------|----------|-----------|
+|  2024    |  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50|  3.553,50 |
+|  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|  3.090,00 |
+|          |               |            |                                           |          |           |   
+|  2023    |  11/11/23     |  240       | Beneficios sociales G-2022                |  3.090,00|  3.090,00 |
+
+
+## Vacaciones
+| Gestión | días solicitados  | Fecha            |  Días restantes  |     
+|---------|-------------------|------------------|------------------|
+|  2024   |                   |                  |      15          |
+|  2023   |    Completa       |                  |       0          |
+|  2022   |    Completa       |                  |       0          |
+
+
 ## Gestión 2024
 ## Salario administrativo 
 
@@ -16,33 +59,10 @@
 | 02/02/2024    |    278     | Enero        | 3.090,00 |  6.180,00       |
 | 03/01/2024    |    264     | Diciembre/23 | 3.090,00 |  3.090,00       |
 
-## Beneficios sociales
-
-|  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    |   Total   |
-|----------|---------------|------------|-------------------------------------------|----------|-----------|
-|  2024    |  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50|  3.553,50 |
-|  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|  3.090,00 |
-|          |               |            |                                           |          |           |   
-|  2023    |  11/11/23     |  240       | Beneficios sociales G-2022                |  3.090,00|  3.090,00 |
-
-
-## Vacaciones
-| Gestión | días solicitados  | Fecha            |  Días restantes  |     
-|---------|-------------------|------------------|------------------|
-|  2023   |    Completa       |                  |       0          |
-|  2023   |         1         |       12/09/2024 |       5          |
-|  2023   |         1         |       22/06/2024 |       6          |
-|  2023   |         1         |       06/06/2024 |       7          |
-|  2023   |         2         | 29 al 30/04/2024 |       8          |
-|  2023   |         1         |       30/03/2024 |      10          |
-|  2023   |         4         | 14 al 17/02/2024 |      11          |
-|  2022   |    Completa       |                  |       0          |
-
-
 Solicitudes
 
-Se solicitó doblar el horario de trabajo el dia martes 21 de mayo por motivos personales y trabajar doble turno el dia miercoles 22 de mayo (aprobada)
-Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condominio el dia 1ro de junio, de esta forma se reponen las horas
+Se solicitó doblar el horario de trabajo el día martes 21 de mayo por motivos personales y trabajar doble turno el día miércoles 22 de mayo (aprobada)
+Solicite doblar el horario el día lunes 3 de junio y así no asistir al condominio el día 1ro de junio, de esta forma se reponen las horas
 
 ## Gastos administrativos
 
@@ -50,7 +70,7 @@ Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condomin
 |-----------------------------------------------|------------|--------------|
 | Compra de tinta para la impresora             |     210,00 |   1.732,50   |
 | Compra de estante para la documentación       |     390,00 |   1.522,50   |
-| Depositos saldo de Caja Chica                 |     400,00 |   1.132,50   |
+| Depósitos saldo de Caja Chica                 |     400,00 |   1.132,50   |
 | Gastos de material de escritorio              |     194,00 |     732,50   |
 | Compras oficina mouse, teclado y parlantes    |     318,50 |     538,50   |
 | Gastos de transporte                          |     220,00 |     190,00   |
@@ -75,34 +95,11 @@ Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condomin
 | 01/02/2023    | 121        | Enero        | 3.000,00 |  6.000,00       |
 | 03/01/2023    | 105        | Diciembre/22 | 3.000,00 |  3.000,00       |
 
-## Beneficios sociales
-
-| Fecha de pago | N° Recibo  |         Detalle            | Monto    |   Total   |
-|---------------|------------|----------------------------|----------|-----------|
-|  20/12/23     |  256       | Canastón navideño          |    200,00|  6.380,00 |
-|  20/12/23     |  255       | Aguinaldo G-2023           |  3.090,00|  6.180,00 |
-|  11/11/23     |  240       | Beneficios sociales G-2022 |  3.090,00|  3.090,00 |
-
-## Vacaciones
-| Gestión | días solicitados  | Fecha            |  Días restantes  |     
-|---------|-------------------|------------------|------------------|
-|  2022   |         3         | 02-03-04/01/2024 |      00          |
-|  2022   |         2         |    03-04/11/2023 |      03          |
-|  2022   |         1         |       18/10/2023 |      05          |
-|  2022   |         1         |       05/08/2023 |      06          |
-|  2022   |         2         |    09-10/06/2023 |      07          | 
-|  2022   |         2         |    28-29/04/2023 |      09          | 
-|  2022   |         1         |       08/04/2023 |      11          |
-|  2022   |         1         |       18/02/2023 |      12          |
-|  2022   |         1         |       13/02/2023 |      13          |
-|  2022   |         1         |       21/01/2023 |      14          |
-
-
 ## Gastos administrativos
 
 |      Detalle de gastos administrativos        |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
-| Compra de tres exintores                      |    1.197,00|     3.445,40 |
+| Compra de tres extintores                      |    1.197,00|     3.445,40 |
 | Gastos de material de escritorio              |     231,90 |     2.248,40 |
 | Gastos de transporte                          |     535,00 |     2.016,50 |
 | Gastos Abogados                               |     200,00 |     1.481,50 |
@@ -127,9 +124,9 @@ Solicite doblar el horario el dia lunes 3 de junio y así no asistir al condomin
 | Lavadora K´ARCHER                           |        1 | 0,00 |
 | Documentación del condominio                |        1 | 0,00 |
 | Escritorio de madera                        |        1 | 0,00 |
-| Mesita Melaminica para la impresora y CPU   |        1 | 0,00 |
-| Material de escritorio Engrapadora, desengrapadora, perforadora, porta Clips, binder clips, porta lapices, tijera, caja de grapas, mouse nuevo, auriculares, regla|        1 | 0,00 |
-| Mueble plastico de 4 niveles para la documentación|        1 | 0,00 |
+| Mesita Melamina para la impresora y CPU   |        1 | 0,00 |
+| Material de escritorio Engrapadora, des engrapadora, perforadora, porta Clips, binder clips, porta lápices, tijera, caja de grapas, mouse nuevo, auriculares, regla|        1 | 0,00 |
+| Mueble plástico de 4 niveles para la documentación|        1 | 0,00 |
 | Luces medianas                              |        4 | 0,00 |
 | Sensores de movimiento                      |        3 | 0,00 |
 | Balde de pintura arena                      |        1 | 0,00 |
