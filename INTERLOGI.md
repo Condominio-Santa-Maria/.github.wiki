@@ -1,5 +1,36 @@
 ## Número de emergencia 800 121213
+## Cambio de placas y pulsadores
 
+|      Elevador A     |  Placas cambiadas  |
+|---------------------|--------------------|
+| Pulsadores y placas |                    |  
+| Piso PB             |                    |
+| Piso 1              | Nuevo              |
+| Piso 2              | Nuevo              |
+| Piso 3              | mal pero funciona  |
+| Piso 4              | Nuevo              |
+| Piso 5              | sirve pero oxidada |
+| Piso 6              | Nuevo              |
+| Piso 7              | Nuevo              |
+| Piso 8              | sirve pero oxidada |
+| Piso 9              | Nuevo              |
+| Piso 10             | Nuevo              |
+
+
+|      Elevador B     |  Placas cambiadas  |
+|---------------------|--------------------|
+| Pulsadores y placas |                    |  
+| Piso PB             |                    |
+| Piso 1              | en buen estado     |
+| Piso 2              | en buen estado     |
+| Piso 3              | en buen estado     |
+| Piso 4              | en buen estado     |
+| Piso 5              | en buen estado     |
+| Piso 6              | sirve pero oxidada |
+| Piso 7              | en buen estado     |
+| Piso 8              | en buen estado     |
+| Piso 9              | en buen estado     |
+| Piso 10             | en buen estado     |
 ## Gestión 2024
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
@@ -20,7 +51,7 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
-| 23/10/2024     |    3049160 | Octubre   |   750,00  |  9.916,94       | Cambio de placa externa elevador piso 2 elevador A|
+|  14/01/2025    |    246     |  Enero    |  6.670,29 |    6.670,29     | Instalación de barra telescópica elevador A, conjunto Stop+torn barrera telescópica, conjunto barrera fotoeléctrica, instalación de un resorte de seguridad y cambio de ruedas superiores eje concéntrico y eje excéntrico |
 
 
 ## Gestión 2024
@@ -54,41 +85,6 @@ Reparaciones, mantenimiento de elevadores
 | 12/03/2024     |    416     |  Marzo    |   640,00  |  1.624,00       |Reparación y mantenimiento de 2 módulos de control | 
 | 22/02/2024     |    375     |  Febrero  |   700,00  |    984,00       |Reparación y mantenimiento de 2 módulos de control | 
 | 09/01/2024     |    284     |   Enero   |   284,00  |    284,00       |Fabricado de 2 pulsadores Led 24v| 
-
-
-## Cambio de placas y pulsadores
-
-|      Elevador A     |  Placas cambiadas  |
-|---------------------|--------------------|
-| Pulsadores y placas |                    |  
-| Piso PB             |                    |
-| Piso 1              | Nuevo              |
-| Piso 2              | Nuevo              |
-| Piso 3              | mal pero funciona  |
-| Piso 4              | Nuevo              |
-| Piso 5              | sirve pero occidada|
-| Piso 6              | Nuevo              |
-| Piso 7              | Nuevo              |
-| Piso 8              | sirve pero occidada|
-| Piso 9              | Nuevo              |
-| Piso 10             | Nuevo              |
-
-
-|      Elevador B     |  Placas cambiadas  |
-|---------------------|--------------------|
-| Pulsadores y placas |                    |  
-| Piso PB             |                    |
-| Piso 1              | en buen estado     |
-| Piso 2              | en buen estado     |
-| Piso 3              | en buen estado     |
-| Piso 4              | en buen estado     |
-| Piso 5              | en buen estado     |
-| Piso 6              | sirve pero occidada|
-| Piso 7              | en buen estado     |
-| Piso 8              | en buen estado     |
-| Piso 9              | en buen estado     |
-| Piso 10             | en buen estado     |
-
 
 ## Gestión 2023
 
