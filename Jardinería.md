@@ -1,5 +1,13 @@
 Gastos de mantenimiento 
 
+## Gestión 2025
+
+| Fecha de compra| N° recibo| Mes       | Monto     |Total cancelado|   Detalle       |
+|----------------|----------|-----------|-----------|---------------|-----------------|
+|   14/01/2025   |   426    | Enero     |    15,00  |    15,00      |Solicitud del Sr. Inchausty, quien esta armando masetas y donando plantas para el edificio|
+
+
+
 ## Gestión 2024
 
 | Fecha de compra| N° recibo| Mes       | Monto     |Total cancelado|   Detalle       |
