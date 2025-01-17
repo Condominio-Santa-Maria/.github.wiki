@@ -1,13 +1,24 @@
 
 # Informes económicos de la gestión 2024
 
+### Gráfico
+
 ```mermaid
 xychart-beta
-     title "Ingresos en Bs."
+    title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
-    y-axis "Ingresos (en Bs.)" 25000 --> 50000
-    bar [26700, 48348, 27455, 30050, 27700, 35800, 42150, 48250, 31050, 29850, 28700,08, 29550]
+    y-axis "Ingresos (en Bs.)" 4000 --> 11000
+    bar [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
     line [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+
+```
+![Screenshot from 2024-01-22 13-16-33](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/a844cd7e-1556-4c0c-b5de-f2ef62512494)
+
+### Detalle del gráfico
+
+[Santa Maria 2023.xls](https://github.com/Condominio-Santa-Maria/.github/files/14013374/Santa.Maria.2023.xls)
+
+
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
