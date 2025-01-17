@@ -6,6 +6,31 @@
 
 ** El 5 de diciembre del 2022 se cambió la bomba de la piscina, y en el transcurso del 2023 se compró todos los implementos nuevos para su mantenimiento y se le hizo los arreglos de filtración, elevación de la bomba y conección eléctrica 
 
+## Gestión 2025
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|               |            | Enero       |           |                 |
+|  02/01/2025   |   6802     | Diciembre/23|   600,00  |     600,00      |
+
+## Mantenimiento y repuestos
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle   |
+|---------------|------------|-------------|-----------|-----------------|----------|
+|               |            |             |           |                 |          |
+
+
+## Gestión 2024
+
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
 | 01/12/2024    |   6264     | Noviembre   |   600,00  |  7.200,00       |
