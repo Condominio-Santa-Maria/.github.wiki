@@ -24,7 +24,6 @@
 |-------------------------------------------------|------------|---------------| 
 |Compra de bidones de agua                        |     32,00  |       43,00   |
 |Compra de tarjetas de Entel                      |     11,00  |       11,00   |
-|Compra de ventilador para la portería            |            |               |
 |Varios                                           |            |               |
 
 
