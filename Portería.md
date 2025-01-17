@@ -22,9 +22,9 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |     32,00  |       43,00   |
+|Compra de bidones de agua                        |     32,00  |      161,00   |
 |Compra de tarjetas de Entel                      |     11,00  |       11,00   |
-|Varios                                           |            |               |
+|Compra de papel higiénico, detergente, escoba y basurero |    118,00  |   118,00 |
 
 
 ## Gestión 2024
