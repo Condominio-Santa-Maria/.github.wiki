@@ -1,6 +1,24 @@
 ## Propietaria Alejandra Rodriguez
    Celular 68842175
 
+## Gestión 2025
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
+|---------------|------------|--------------|----------|-----------------|----------------------|
+|               |            | Noviembre    |          |                 |                      |
+|               |            | Octubre      |          |                 |                      |
+|               |            | Septiembre   |          |                 | Cleaning Full        |
+|               |            | Agosto       |          |                 | Cleaning Full        |
+|               |            | Julio        |          |                 | Cleaning Full        |
+|               |            | Junio        |          |                 | Cleaning Full        |
+|               |            | Mayo         |          |                 | Cleaning Full        |
+|               |            | Abril        |          |                 | Cleaning Full        |
+|               |            | Marzo        |          |                 | Cleaning Full        |
+|               |            | Febrero      |          |                 | Cleaning Full        |
+|               |            | Enero        |          |                 | Cleaning Full        |
+| 02/01/2024    |    02      | Diciembre/24 | 2.600,00 |  2.600,00       | Cleaning Full        |
+
+
 ## Gestión 2024
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
