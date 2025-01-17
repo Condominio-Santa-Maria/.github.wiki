@@ -19,9 +19,9 @@
 Solicitudes
 Se solicito trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la refacción esta cerca de la administración y hay que trabajar a puerta cerrada y no se puede trabajar sin ventilación en esa oficia de administración.
 
-|    Detalle de gastos administrativos G-2024   |   Monto    | Total gastos |
-|-----------------------------------------------|------------|--------------|
-|                                               |            |              |
+|         Detalle de gastos administrativos G-2024        |   Monto    | Total gastos |
+|---------------------------------------------------------|------------|--------------|
+|  Compra de talonarios de ingreso y egreso 20 de cada uno|   490,00   |      490,00  |
 
 ## Beneficios sociales
 
