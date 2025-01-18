@@ -18,11 +18,11 @@ xychart-beta
 
 [Santa Maria 2023.xls](https://github.com/Condominio-Santa-Maria/.github/files/14013374/Santa.Maria.2023.xls)
 
-
+## Moras del Condominio
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2024     |29.000,00 |  72.450,00  |
+|Gestión 2024     |26.900,00 |  70.350,00  |
 |Gestión 2023     |13.450,00 |
 |Gestión 2022     |30.000,00 |
 
