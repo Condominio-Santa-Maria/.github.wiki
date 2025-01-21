@@ -6,7 +6,7 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 24000 --> 50000
-    bar [24012, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    bar [33432,29, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 
 ```
@@ -18,9 +18,9 @@ xychart-beta
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
 |Gestión 2025     |          |  72.450,00  |
-|Gestión 2024     |29.000,00 | 
-|Gestión 2023     |13.450,00 |
-|Gestión 2022     |30.000,00 |
+|Gestión 2024     |30.900,00 | 
+|Gestión 2023     |12.250,00 |
+|Gestión 2022     |31.500,00 |
 
 
 ## Recaudado
@@ -28,7 +28,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |   24.012,00   |
+|Gestión 2025     |   18.362,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
@@ -37,11 +37,11 @@ xychart-beta
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |   19.427,60   |
+|Saldo a la fecha                   |   21.527,60   |
 |Segunda Fase compra de pintura     |(-)41.531,90   |
 |Ultimo pago primera Fase(reservado)|  (9.110,00)   |
 |Primera Fase Refacción fachada     |(-)54.622,50   |
-|Total recaudado a la fecha         |  124.692,00   |
+|Total recaudado a la fecha         |  126.792,00   |
 
 
 
@@ -50,18 +50,18 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    | *0,00*     |
+|    **TOTAL**                    |*22.818,59* |
 |[SAGUAPAC](SAGUAPAC)             | 0,00       |
 |CRE                              | 0,00       |
 |Internet                         | 0,00       |
 |Portería                         |   6.771,00 |
 |Interlogi                        |   7.924,89 |
 |Limpieza                         |   2.600,00 |
-|Administración                   |   3.672,70 |
+|Administración                   |   3.777,70 |
 |Mantenimiento de la piscina      |     600,00 |
 |Mantenimiento de jardinería      |      15,00 |
-|Mantenimiento edificio           | 0,00       |
-|Arreglo de la fachada y pintado  |   96.154,40|
+|Mantenimiento edificio           |   1.130,00 |
+|Arreglo de la fachada y pintado  |        0,00|
 
 
 ## Estado actual
