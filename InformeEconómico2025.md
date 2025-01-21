@@ -69,22 +69,22 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 55.312,97 |
+|Saldo mes anterior       | 54.312,97 |
 |Saldo en efectivo        |    -25,64 |
-|Expensas mes actual      |  0,00   |
-|Cuota extraordinaria     |  0,00   | 
-|Total recaudado          |  0,00   |
-|Egresos                  |  0,00   | 
-|Cuota Extraordinaria     |  0,00   | 
-|Saldo disponible         |  0,00   |
+|Expensas mes actual      | 18.362,00 |
+|Cuota extraordinaria     |  8.400,00 | 
+|Total recaudado          | 87.719,62 |
+|Egresos                  | 31.150,88 | 
+|Cuota Extraordinaria     | 30.637,60 | 
+|Saldo disponible         | 25,931,14 |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Enero/25  | 54.312,97 |
-|Saldo en efectivo        |           |
-|    **TOTAL**            | **0,00**  |
+|Saldo en banco Enero/25  | 56.055,38 |
+|Saldo en efectivo        |    513,36 |
+|    **TOTAL**            | **56.568,74**  |
 _________________________________________________________________________
 
 
