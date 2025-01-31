@@ -1,7 +1,7 @@
 
 # Perfil Apto 902
-- Propietario: Oscar Betancourt
-- Celular: +591 77398089
+- Propietario: Jorge Betancourt
+- Celular: +591 76000656
 - ***Parqueo: 20
 - ***Baulera: 5
 - ***Mascotas: 
