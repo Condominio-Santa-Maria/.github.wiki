@@ -22,7 +22,7 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |     32,00  |      171,00   |
+|Compra de bidones de agua                        |     48,00  |      187,00   |
 |Compra de tarjetas de Entel                      |     11,00  |      139,00   |
 |Compra de papel higiénico, detergente, escoba y basurero y transporte |    128,00  |   128,00 |
 
