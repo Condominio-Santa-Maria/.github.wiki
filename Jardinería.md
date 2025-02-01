@@ -4,6 +4,7 @@ Gastos de mantenimiento
 
 | Fecha de compra| N° recibo| Mes       | Monto     |Total cancelado|   Detalle       |
 |----------------|----------|-----------|-----------|---------------|-----------------|
+|   30/01/2025   |   428    | Enero     |   205,00  |   220,00      |compra de dos helechos, un anturio, 3 once horas, una bolsa de tierra y una bolsa de humus|
 |   14/01/2025   |   426    | Enero     |    15,00  |    15,00      |Solicitud del Sr. Inchausty, quien esta armando masetas y donando plantas para el edificio|
 
 
