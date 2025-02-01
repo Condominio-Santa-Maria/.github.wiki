@@ -6,7 +6,7 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 24000 --> 50000
-    bar [33432,29, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    bar [24062,29, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 
 ```
@@ -17,7 +17,7 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2025     |          |  72.450,00  |
+|Gestión 2025     |          |  74.650,00  |
 |Gestión 2024     |30.900,00 | 
 |Gestión 2023     |12.250,00 |
 |Gestión 2022     |31.500,00 |
@@ -28,7 +28,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |   18.362,00   |
+|Gestión 2025     |   24.062,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
@@ -37,11 +37,11 @@ xychart-beta
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |   21.527,60   |
+|Saldo a la fecha                   |   30.227,60   |
 |Segunda Fase compra de pintura     |(-)41.531,90   |
-|Ultimo pago primera Fase(reservado)|  (9.110,00)   |
+|Ultimo pago primera Fase(reservado)|  (3.110,00)   |
 |Primera Fase Refacción fachada     |(-)54.622,50   |
-|Total recaudado a la fecha         |  126.792,00   |
+|Total recaudado a la fecha         |  129.492,00   |
 
 
 
@@ -50,19 +50,19 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*22.818,59* |
-|[SAGUAPAC](SAGUAPAC)             | 0,00       |
-|CRE                              | 0,00       |
-|Internet                         | 0,00       |
-|Portería                         |   6.771,00 |
+|    **TOTAL**                    |*44.144,00* |
+|[SAGUAPAC](SAGUAPAC)             |   1.496,10 |
+|CRE                              |   4.430,10 |
+|Internet                         |     143,10 |
+|Portería                         |   6.787,00 |
 |Interlogi                        |   7.924,89 |
 |Limpieza                         |   2.600,00 |
 |Administración                   |   3.777,70 |
 |Mantenimiento de la piscina      |     600,00 |
-|Mantenimiento de jardinería      |      15,00 |
-|Mantenimiento edificio           |   1.130,00 |
-|Arreglo de la fachada y pintado  |        0,00|
-
+|Mantenimiento de jardinería      |     220,00 |
+|Mantenimiento edificio           |   1.832,92 |
+|Arreglo de la fachada y pintado  |   6.000,00 |
+|Depósitos por error              |   8.332,29 |
 
 ## Estado actual
 > Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
@@ -71,20 +71,21 @@ xychart-beta
 |-------------------------|-----------|
 |Saldo mes anterior       | 54.312,97 |
 |Saldo en efectivo        |    -25,64 |
-|Expensas mes actual      | 18.362,00 |
-|Cuota extraordinaria     |  8.400,00 | 
-|Total recaudado          | 87.719,62 |
-|Egresos                  | 31.150,88 | 
-|Cuota Extraordinaria     | 30.637,60 | 
-|Saldo disponible         | 25,931,14 |
+|Expensas mes actual      | 24.062,00 |
+|Cuota extraordinaria     | 11.400,00 |
+|Otros                    |  6.670,29 | 
+|Total recaudado          | 96.419,62 |
+|Egresos                  | 44.144,00 | 
+|Cuota Extraordinaria     | 27.637,60 | 
+|Saldo disponible         | 24.638,02 |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Enero/25  | 56.055,38 |
-|Saldo en efectivo        |    513,36 |
-|    **TOTAL**            | **56.568,74**  |
+|Saldo en banco Enero/25  | 52.186,18 |
+|Saldo en efectivo        |     89,44 |
+|    **TOTAL**            | **52.275,62**  |
 _________________________________________________________________________
 
 
@@ -93,10 +94,10 @@ _________________________________________________________________________
 
 |   DEPTO  |    PROPIETARIO          | G-Anteriores | ENE | FEB | MAR | ABR | MAY | JUN | JUL | AGO | SEP | OCT | NOV | DIC | TOTAL DEUDA |
 |----------|-----------------------  |--------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-------------|
-|[101](101)| Elda Añez               |   3.550,00   |     |     |     |     |     |     |     |     |     |     |     |     |             |
-|[102](102)| Ruddy Paz               |              |     |     |     |     |     |     |     |     |     |     |     |     |             |
+|[101](101)| Elda Añez               |   4.250,00   |     |     |     |     |     |     |     |     |     |     |     |     |   4.250,00  |
+|[102](102)| Ruddy Paz               |     750,00   |     |     |     |     |     |     |     |     |     |     |     |     |     750,00  |
 |[103](103)| Jose Vilaguth           |              |     |     |     |     |     |     |     |     |     |     |     |     |             |
-|[104](104)| Denhiz Soliz            |              | ☑️  |     |     |     |     |     |     |     |     |     |     |     |             |
+|[104](104)| Denhiz Soliz            |              | ☑️ | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[201](201)| Vania LLanos            |              |     |     |     |     |     |     |     |     |     |     |     |     |             |
 |[202](202)| Carolina Inturias       |              | ☑️  |     |     |     |     |     |     |     |     |     |     |     |             |
 |[203](203)| Rosa Carreño            |              |     |     |     |     |     |     |     |     |     |     |     |     |             |
