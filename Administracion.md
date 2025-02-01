@@ -21,8 +21,8 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 
 |    Fecha   |Recibo |         Detalle de gastos administrativos G-2024        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
-| 14/01/2025 |       | Compra de 2 candados para los garajes que nos prestaron para ubicar las movilidades de los vecinos por la refacción del edificio y compra de un archivador para la administración| 105,00|    595,00  |
-| 04/01/2025 | 425   |  Compra de talonarios de ingreso y egreso 20 de cada uno|   490,00   |      490,00  |
+| 14/01/2025 |  425  | Compra de 2 candados para los garajes que nos prestaron para ubicar las movilidades de los vecinos por la refacción del edificio y compra de un archivador para la administración| 105,00|    595,00  |
+| 04/01/2025 |       |  Compra de talonarios de ingreso y egreso 20 de cada uno|   490,00   |      490,00  |
 
 ## Beneficios sociales
 
