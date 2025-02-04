@@ -84,8 +84,8 @@ Pago por el arreglo de la pared de su dormitorio
 | 04/08/23    | Agosto    |    Bs. 650.00| 226         |
 | 11/07/23    | Julio     |    Bs. 650.00| 194         |
 |             | Junio     |    Bs.   0.00|             |
-|             | Mayo      |    Bs.   0.00|             |
-|17/12/24     | Abril     |    Bs. 250.00| 916         |
+|01/02/25     | Mayo      |    Bs. 150.00| 969         |
+|17/12/24     | Abril     |    Bs. 800.00| 916 - 969   |
 |17/12/24     | Marzo     |    Bs. 800.00| 916         |
 |10/06/24     | Febrero   |    Bs. 800.00| 649 - 743 - 916|
 |04/06/24     | Enero     |    Bs. 800,00| 632 - 633 - 649|
