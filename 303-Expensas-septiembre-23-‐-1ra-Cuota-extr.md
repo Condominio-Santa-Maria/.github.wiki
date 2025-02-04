@@ -28,8 +28,7 @@
 |             | Mayo      |    Bs.       |             |
 |             | Abril     |    Bs.       |             |
 |             | Marzo     |    Bs.       |             |
-|             | Febrero   |    Bs.       |             |
-|             | Enero     |    Bs.       |             |
+|  01/02/25   | Enero     |    Bs. 650,00|   964       |
 
 #### Gestión 2024
 
@@ -55,7 +54,7 @@
 |             | Diciembre |    Bs.   0.00|             |
 |             | Noviembre |    Bs.   0.00|             |
 |             | Octubre   |    Bs.    .00|             |
-| 02/01/25    | Septiembre|    Bs. 600.00|  682 - 928  |
+| 02/01/25    | Septiembre|    Bs. 800.00|  682-928-964|
 | 04/07/24    | Agosto    |    Bs. 800.00|  682        |
 | 04/07/24    | Julio     |    Bs. 800.00|  682        |
 | 04/07/24    | Junio     |    Bs. 800.00|  682        |
