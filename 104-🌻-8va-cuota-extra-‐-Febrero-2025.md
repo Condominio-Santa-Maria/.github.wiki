@@ -32,8 +32,8 @@
 |             | Mayo      |    Bs.       |             |
 |             | Abril     |    Bs.       |             |
 |             | Marzo     |    Bs.       |             |
-|             | Febrero   |    Bs.       |             |
-| 15/01/2024  | Enero     |    Bs. 650,00|    954      |
+| 17/02/2025  | Febrero   |    Bs. 650,00|    993      |
+| 15/01/2025  | Enero     |    Bs. 650,00|    954      |
 
 #### Gestión 2024
 
