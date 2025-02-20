@@ -15,6 +15,9 @@
 - ***Mascotas: s/m
 ## Incidencias
 - 
+![image](https://github.com/user-attachments/assets/567332eb-e21b-4627-8372-a370c5e11846)
+![image](https://github.com/user-attachments/assets/bd0d0681-8f68-4764-8851-63d5f05111c1)
+![image](https://github.com/user-attachments/assets/1287c2f3-1c64-4824-84cb-471e42021402)
 
 ## Estado económico
 ### Pago de expensas
