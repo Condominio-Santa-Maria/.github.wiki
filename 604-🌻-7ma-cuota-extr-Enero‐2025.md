@@ -14,7 +14,8 @@
 - ***Baulera: 9
 - ***Mascotas: s/m
 ## Incidencias
-- 
+- En mayo del 2023 el Sr.Romero tuvo una fuerte filtración en su departamento, la cual daño su calefón y las paredes de la lavandería, para apoyar en algo debido al fuerte daño se acordaron con la directiva en curso que el momento de recaudar la cuota extraordinaria se le concedería un descuento en las cuotas para ayudarlo
+
 ![image](https://github.com/user-attachments/assets/56403db3-7735-4afd-af29-31bc688334ba)
 ![image](https://github.com/user-attachments/assets/bd0d0681-8f68-4764-8851-63d5f05111c1)
 ![image](https://github.com/user-attachments/assets/1287c2f3-1c64-4824-84cb-471e42021402)
