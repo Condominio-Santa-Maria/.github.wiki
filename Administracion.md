@@ -37,6 +37,7 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 ## Vacaciones
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
 |---------|-------------------|------------------|------------------|
+|  2024   |  1 día solicitado |   13/02/2025     |      13          |
 |  2024   |  1 día solicitado |   24/01/2025     |      14          |
 |  2023   |    Completa       |                  |       0          |
 |  2022   |    Completa       |                  |       0          |
