@@ -15,8 +15,8 @@
 |               |            | Abril        |          |                 | Cleaning Full        |
 |               |            | Marzo        |          |                 | Cleaning Full        |
 |               |            | Febrero      |          |                 | Cleaning Full        |
-|               |            | Enero        |          |                 | Cleaning Full        |
-| 02/01/2024    |    02      | Diciembre/24 | 2.600,00 |  2.600,00       | Cleaning Full        |
+| 03/02/2025    |    45      | Enero        | 2.600,00 |  5.200,00       | Cleaning Full        |
+| 02/01/2025    |    02      | Diciembre/24 | 2.600,00 |  2.600,00       | Cleaning Full        |
 
 
 ## Gestión 2024
