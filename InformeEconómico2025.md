@@ -75,17 +75,17 @@ xychart-beta
 |Cuota extraordinaria     |  1.750,00 |
 |Otros                    |    300,00 | 
 |Total recaudado          | 73.725,62 |
-|Egresos                  | 44.144,00 | 
+|Egresos                  | 20.653,80 | 
 |Cuota Extraordinaria     | 27.637,60 | 
-|Saldo disponible         | 24.638,02 |
+|Saldo disponible         | 53.071,82 |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Enero/25  | 52.186,18 |
-|Saldo en efectivo        |     89,44 |
-|    **TOTAL**            | **52.275,62**  |
+|Saldo en banco Enero/25  | 52.825,38 |
+|Saldo en efectivo        |    246,44 |
+|    **TOTAL**            | **53.071,82**  |
 _________________________________________________________________________
 
 
