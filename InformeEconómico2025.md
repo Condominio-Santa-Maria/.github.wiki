@@ -37,11 +37,11 @@ xychart-beta
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |   29.437,60   |
+|Saldo a la fecha                   |   31.437,60   |
 |Segunda Fase compra de pintura     |(-)41.531,90   |
 |Ultimo pago primera Fase(reservado)|  (3.110,00)   |
 |Primera Fase Refacción fachada     |(-)54.622,50   |
-|Total recaudado a la fecha         |  131.592,00   |
+|Total recaudado a la fecha         |  133.592,00   |
 
 
 
@@ -50,11 +50,11 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*64.797.86* |
+|    **TOTAL**                    |*64.956,80* |
 |[SAGUAPAC](SAGUAPAC)             |   4.430,10 |
 |CRE                              |   1.496,10 |
-|Internet                         |     143,10 |
-|Portería                         |  13.495,00 |
+|Internet                         |     286,10 |
+|Portería                         |  13.511,00 |
 |Interlogi                        |  14.452,99 |
 |Limpieza                         |   5.200,00 |
 |Administración                   |   6.960,40 |
@@ -72,20 +72,21 @@ xychart-beta
 |Saldo mes anterior       | 52.186,18 |
 |Saldo en efectivo        |     89,44 |
 |Expensas mes actual      | 19.400,00 |
-|Cuota extraordinaria     |  1.750,00 |
+|Cuota extraordinaria     |  3.750,00 |
 |Otros                    |    300,00 | 
-|Total recaudado          | 73.725,62 |
-|Egresos                  | 20.653,80 | 
-|Cuota Extraordinaria     | 27.637,60 | 
-|Saldo disponible         | 53.071,82 |
+|Total recaudado          | 75.725,62 |
+|Egresos                  | 20.812,80 | 
+|Saldo disponible         | 54.912,82 | 
+|Cuota Extraordinaria     |-31.437,60 | 
+|Saldo disponible         | 23.475,22 |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Enero/25  | 52.825,38 |
-|Saldo en efectivo        |    246,44 |
-|    **TOTAL**            | **53.071,82**  |
+|Saldo en banco Febrero/25| 54.825,38 |
+|Saldo en efectivo        |     87,44 |
+|    **TOTAL**            | **54.912,38**  |
 _________________________________________________________________________
 
 
