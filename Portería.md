@@ -15,16 +15,16 @@
 |               |            | Abril        |          |                 |  CyP Multiservicios |
 |               |            | Marzo        |          |                 |  CyP Multiservicios |
 |               |            | Febrero      |          |                 |  CyP Multiservicios |
-|               |            | Enero        |          |                 |  CyP Multiservicios |
-|  02/01/2024   |   9029562  | Diciembre/24 | 6.600,00 |    6.600,00     |  CyP Multiservicios |
+|  03/02/2025   |   9029563  | Enero        | 6.600,00 |   13.200,00     |  CyP Multiservicios |
+|  02/01/2025   |   9029562  | Diciembre/24 | 6.600,00 |    6.600,00     |  CyP Multiservicios |
 
 * Gastos portería
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |     48,00  |      187,00   |
-|Compra de tarjetas de Entel                      |     11,00  |      139,00   |
-|Compra de papel higiénico, detergente, escoba y basurero y transporte |    128,00  |   128,00 |
+|Compra de bidones de agua                        |     96,00  |      311,00   |
+|Compra de tarjetas de Entel                      |     11,00  |      215,00   |
+|Compra de papel higiénico, detergente, escoba y basurero y transporte |    204,00  |   204,00 |
 
 
 ## Gestión 2024
