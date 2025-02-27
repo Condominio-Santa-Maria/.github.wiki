@@ -45,12 +45,13 @@
 |               |            | Abril       |           |                 |
 |               |            | Marzo       |           |                 |
 |               |            | Febrero     |           |                 |
-|               |            | Enero       |           |                 |
+| 04/02/2025    |   6932     | Enero       | 1.254,60  |    2.509,20     |
 | 06/01/2025    |   6083     | Diciembre/24| 1.254,60  |    1.254,60     |
 
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
+|  20/02/2025    |    343     |  Febrero  |  5.273,50 |   11.943,79     | Compra de placa base maniobra arca 1 Elevador B, primer pago. Esta compra se la hizo con un plan de pagos de tres cuotas|
 |  14/01/2025    |    246     |  Enero    |  6.670,29 |    6.670,29     | Instalación de barra telescópica elevador A, conjunto Stop+torn barrera telescópica, conjunto barrera fotoeléctrica, instalación de un resorte de seguridad y cambio de ruedas superiores eje concéntrico y eje excéntrico |
 
 
