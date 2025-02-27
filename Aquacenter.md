@@ -19,14 +19,14 @@
 |               |            | Abril       |           |                 |
 |               |            | Marzo       |           |                 |
 |               |            | Febrero     |           |                 |
-|               |            | Enero       |           |                 |
+|  03/02/2025   |   6654     | Enero       |   600,00  |   1.200,00      |
 |  02/01/2025   |   6802     | Diciembre/23|   600,00  |     600,00      |
 
 ## Mantenimiento y repuestos
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle   |
 |---------------|------------|-------------|-----------|-----------------|----------|
-|               |            |             |           |                 |          |
+|  03/02/2025   |   6655     |  Febrero    |   100,00  |     100,00      |  Repuesto de aspirador, manguillo|
 
 
 ## Gestión 2024
