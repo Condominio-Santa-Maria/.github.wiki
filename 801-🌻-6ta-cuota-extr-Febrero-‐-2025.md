@@ -31,7 +31,7 @@ Se arregló toda la humedad
 |             | Mayo      |    Bs.       |             |
 |             | Abril     |    Bs.       |             |
 |             | Marzo     |    Bs.       |             |
-|             | Febrero   |    Bs.       |             |
+| 05/03/2025  | Febrero   |    Bs. 650,00|   1011      |
 | 03/02/2025  | Enero     |    Bs. 650,00|    971      |
 
 #### Gestión 2024
