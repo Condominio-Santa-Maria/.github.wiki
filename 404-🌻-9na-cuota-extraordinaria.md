@@ -31,19 +31,19 @@
 |             | Abril     |    Bs.       |             |
 |             | Marzo     |    Bs.       |             |
 |             | Febrero   |    Bs.       |             |
-|             | Enero     |    Bs.       |             |
+| 25/03/2025  | Enero     |    Bs. 150,00|   1040      |
 
 #### Gestión 2024
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|             | Diciembre |    Bs.   0,00|             |
-|             | Noviembre |    Bs.   0,00|             |
-|             | Octubre   |    Bs.   0,00|             |
-|             | Septiembre|    Bs.   0,00|             |
-|             | Agosto    |    Bs.   0,00|             |
-|             | Julio     |    Bs.   0,00|             |
-| 08/08/24    | Junio     |    Bs. 750,00|   739       |
+| 25/03/25    | Diciembre |    Bs. 800,00|   1040      |
+| 25/03/25    | Noviembre |    Bs. 800,00|   1040      |
+| 25/03/25    | Octubre   |    Bs. 800,00|   1040      |
+| 25/03/25    | Septiembre|    Bs. 800,00|   1040      |
+| 25/03/25    | Agosto    |    Bs. 800,00|   1040      |
+| 25/03/25    | Julio     |    Bs. 800,00|   1040      |
+| 08/08/24    | Junio     |    Bs. 800,00|   739 - 1040|
 | 08/08/24    | Mayo      |    Bs. 800,00|   739       |
 | 08/08/24    | Abril     |    Bs. 800,00|   739       |
 | 08/08/24    | Marzo     |    Bs. 800,00|   739       |
