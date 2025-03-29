@@ -17,9 +17,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2025     | 6.700,00 |  77.650,00  |
-|Gestión 2024     |28.500,00 | 
-|Gestión 2023     |10.950,00 |
+|Gestión 2025     |10.850,00 |  72.400,00  |
+|Gestión 2024     |20.400,00 | 
+|Gestión 2023     | 9.650,00 |
 |Gestión 2022     |31.500,00 |
 
 
@@ -28,7 +28,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |   43.462,00   |
+|Gestión 2025     |   79.712,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
@@ -37,11 +37,11 @@ xychart-beta
 
 |Detalle                            |Monto          |
 |-----------------------------------|---------------|
-|Saldo a la fecha                   |   31.437,60   |
+|Saldo a la fecha                   |   35.637,60   |
 |Segunda Fase compra de pintura     |(-)41.531,90   |
 |Ultimo pago primera Fase(reservado)|  (3.110,00)   |
 |Primera Fase Refacción fachada     |(-)54.622,50   |
-|Total recaudado a la fecha         |  133.592,00   |
+|Total recaudado a la fecha         |  137.792,00   |
 
 
 
@@ -51,17 +51,17 @@ xychart-beta
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
 |    **TOTAL**                    |*64.956,80* |
-|[SAGUAPAC](SAGUAPAC)             |   4.430,10 |
-|CRE                              |   1.496,10 |
-|Internet                         |     286,10 |
-|Portería                         |  13.511,00 |
-|Interlogi                        |  14.452,99 |
-|Limpieza                         |   5.200,00 |
-|Administración                   |   6.960,40 |
-|Mantenimiento de la piscina      |   1.300,00 |
+|[SAGUAPAC](SAGUAPAC)             |   9.148,20 |
+|CRE                              |   4.559,70 |
+|Internet                         |     429,00 |
+|Portería                         |  20.201,20 |
+|Interlogi                        |  17.465,42 |
+|Limpieza                         |   7.800,00 |
+|Administración                   |  10.143,10 |
+|Mantenimiento de la piscina      |   1.900,00 |
 |Mantenimiento de jardinería      |     220,00 |
-|Mantenimiento edificio           |   2.767,92 |
-|Arreglo de la fachada y pintado  |   6.000,00 |
+|Mantenimiento edificio           |   4.236,98 |
+|Arreglo de la fachada y pintado  |   8.900,00 |
 |Depósitos por error              |   8.332,29 |
 
 ## Estado actual
