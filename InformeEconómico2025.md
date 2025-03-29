@@ -6,7 +6,7 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 30000
-    bar [24062,19400, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    bar [24062,19400, 36250, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 
 ```
@@ -50,9 +50,9 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*64.956,80* |
+|    **TOTAL**                    |*93.362,89* |
 |[SAGUAPAC](SAGUAPAC)             |   9.148,20 |
-|CRE                              |   4.559,70 |
+|CRE                              |   4.586,70 |
 |Internet                         |     429,00 |
 |Portería                         |  20.201,20 |
 |Interlogi                        |  17.465,42 |
@@ -69,24 +69,24 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 52.186,18 |
-|Saldo en efectivo        |     89,44 |
-|Expensas mes actual      | 19.400,00 |
-|Cuota extraordinaria     |  3.750,00 |
-|Otros                    |    300,00 | 
-|Total recaudado          | 75.725,62 |
-|Egresos                  | 20.812,80 | 
-|Saldo disponible         | 54.912,82 | 
-|Cuota Extraordinaria     |-31.437,60 | 
-|Saldo disponible         | 23.475,22 |
+|Saldo mes anterior       | 54.825,38 |
+|Saldo en efectivo        |     87,44 |
+|Expensas mes actual      | 36.250,00 |
+|Cuota extraordinaria     |  4.200,00 |
+|Otros                    |    150,00 | 
+|Total recaudado          | 95.512,82 |
+|Egresos                  | 28.406,09 | 
+|Saldo disponible         | 67.106,73 | 
+|Cuota Extraordinaria     |-35.637,60 | 
+|Saldo disponible         | 31.496,13 |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Febrero/25| 54.825,38 |
-|Saldo en efectivo        |     87,44 |
-|    **TOTAL**            | **54.912,38**  |
+|Saldo en banco Marzo/25  | 66.722,15 |
+|Saldo en efectivo        |    384,58 |
+|    **TOTAL**            | **67.106,73**  |
 _________________________________________________________________________
 
 
@@ -106,29 +106,29 @@ _________________________________________________________________________
 |[301](301)| Gloria Vera             |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[302](302)| Urzula Echazú           |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[303](303)| Ana Gloria Ponce de León|   6.800,00   | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
-|[304](304)| Jorge Siles             |     500,00   |500,00|500,00|     |     |     |     |     |     |     |     |     |     |    1.000,00 |
+|[304](304)| Jorge Siles             |              | ☑️  |500,00|     |     |     |     |     |     |     |     |     |     |      500,00 |
 |[401](401)| Milka Barrientos        |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
 |[402](402)| Oscar Diego Leaños      |              | ☑️  | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |             |
 |[403](403)| Maria Norah Zubieta     |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
-|[404](404)| Miguel Rivas            |   4.850,00   |800,00|800,00|     |     |     |     |     |     |     |     |     |     |    6.450,00 |
+|[404](404)| Miguel Rivas            |              |650,00|800,00|     |     |     |     |     |     |     |     |     |     |    1.450,00 |
 |[501](501)| Romana Barbery          |              | ☑️  |     |     |     |     |     |     |     |     |     |     |     |             |
 |[502](502)| Andrés Aguilera         |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
 |[503](503)| Edith Loma              |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[504](504)| Viviana Miranda         |              | ☑️  | ☑️  | ☑️  | ☑️ | ☑️ | ☑️  | ☑️ | ☑️  | ☑️ | ☑️  | ☑️ | ☑️  |             |
-|[601](601)| Romy Moreno             |              | ☑️  |     |     |     |     |     |     |     |     |     |     |     |             |
+|[601](601)| Romy Moreno             |              | ☑️  |700,00|     |     |     |     |     |     |     |     |     |     |             |
 |[602](602)| Victor Hugo Inchausty   |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[603](603)| Yenny Perrogon          |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[604](604)| Edgar Romero            |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
 |[701](701)| Ingrid Rojas            |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[702](702)| Roxana Añez de Payo     |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[703](703)| Wendy Davila            |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
-|[704](704)| Arturo Payo             |              | ☑️  |     |     |     |     |     |     |     |     |     |     |     |             |
+|[704](704)| Arturo Payo             |              | ☑️  |700,00|     |     |     |     |     |     |     |     |     |     |      700,00 |
 |[801](801)| Magaly Encinas          |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
 |[802](802)| Jimena Villarraga       |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
 |[803](803)| Eliany Añez de Suarez   |    1.600,00  |500,00|500,00|     |     |     |     |     |     |     |     |     |     |    2.600,00 |
 |[804](804)| Carol Gainsborg         |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
 |[901](901)| Gabriela Lazzo          |   5.200,00   |800,00|800,00|     |     |     |     |     |     |     |     |     |     |    6.800,00 |
-|[902](902)| Oscar Betancourt        |   2.400,00   |600,00|600,00|     |     |     |     |     |     |     |     |     |     |    3.600,00 |
+|[902](902)| Oscar Betancourt        |              | ☑️  | ☑️  | ☑️  | ☑️ | ☑️ | ☑️ | ☑️ | ☑️  | ☑️  | ☑️  | ☑️  | ☑️ |    3.600,00 |
 |[903](903)| Carmen Sonia Añez       |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
 |[904](904)| Oriana Hoyos            |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
 |[1001](1001)| Daniela Hurtado       |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
