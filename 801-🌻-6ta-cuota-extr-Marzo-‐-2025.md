@@ -30,7 +30,7 @@ Se arregló toda la humedad
 |             | Junio     |    Bs.       |             |
 |             | Mayo      |    Bs.       |             |
 |             | Abril     |    Bs.       |             |
-|             | Marzo     |    Bs.       |             |
+| 05/04/2025  | Marzo     |    Bs. 650,00|   1062      |
 | 05/03/2025  | Febrero   |    Bs. 650,00|   1011      |
 | 03/02/2025  | Enero     |    Bs. 650,00|    971      |
 
