@@ -5,14 +5,14 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
-|               |            | Noviembre    |          |                 |                     |
-|               |            | Octubre      |          |                 |                     |
-|               |            | Septiembre   |          |                 |  CyP Multiservicios |
-|               |            | Agosto       |          |                 |  CyP Multiservicios |
-|               |            | Julio        |          |                 |  CyP Multiservicios |
-|               |            | Junio        |          |                 |  CyP Multiservicios |
-|               |            | Mayo         |          |                 |  CyP Multiservicios |
-|               |            | Abril        |          |                 |  CyP Multiservicios |
+|               |            | Noviembre    | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Octubre      | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Septiembre   | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Agosto       | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Julio        | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Junio        | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Mayo         | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Abril        | 6.600,00 |                 |  CyP Multiservicios |
 |  02/04/2025   |   9029565  | Marzo        | 6.600,00 |   26.400,00     |  CyP Multiservicios |
 |  01/03/2025   |   9029564  | Febrero      | 6.600,00 |   19.800,00     |  CyP Multiservicios |
 |  03/02/2025   |   9029563  | Enero        | 6.600,00 |   13.200,00     |  CyP Multiservicios |
@@ -22,7 +22,7 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |    144,00  |      401,20   |
+|Compra de bidones de agua                        |    192,00  |      449,20   |
 |Compra de tarjetas de Entel                      |     22,00  |      257,20   |
 |Compra de papel higiénico, detergente, escoba y basurero y transporte |    235,20  |   235,20 |
 
