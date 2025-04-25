@@ -17,9 +17,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2025     |10.850,00 |  72.400,00  |
-|Gestión 2024     |20.400,00 | 
-|Gestión 2023     | 9.650,00 |
+|Gestión 2025     |17.550,00 |  78.600,00  |
+|Gestión 2024     |21.200,00 | 
+|Gestión 2023     | 8.350,00 |
 |Gestión 2022     |31.500,00 |
 
 
@@ -28,20 +28,22 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |   79.712,00   |
+|Gestión 2025     |   97.912,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
 
 > Total recaudado de la cuota extraordinaria
 
-|Detalle                            |Monto          |
-|-----------------------------------|---------------|
-|Saldo a la fecha                   |   35.637,60   |
-|Segunda Fase compra de pintura     |(-)41.531,90   |
-|Ultimo pago primera Fase(reservado)|  (3.110,00)   |
-|Primera Fase Refacción fachada     |(-)54.622,50   |
-|Total recaudado a la fecha         |  137.792,00   |
+|Detalle                                     |Monto          |
+|--------------------------------------------|---------------|
+|Saldo a la fecha de los pagos recaudados    |   15.714,89   |
+|Falta cancelar                              |   33.549,38   |
+|Total recaudado a la fecha                  |  140.892,00   |
+|Pagos realizados                            |               |
+|Primera Fase Refacción fachada              |(-)60.622,50   |
+|Segunda Fase compra de pintura              |(-)41.531,90   |
+|Segunda Fase pintado de la fachada          |(-)25.972,51   |
 
 
 
