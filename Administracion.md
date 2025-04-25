@@ -11,7 +11,7 @@
 |               |            | Junio        |          |                 |
 |               |            | Mayo         |          |                 |
 |               |            | Abril        |          |                 |
-|               |            | Marzo        |          |                 |
+| 01/04/2025    |    501     | Marzo        | 3.182,70 |    12.730,80    |
 | 01/03/2025    |    443     | Febrero      | 3.182,70 |     9.548,10    |
 | 03/02/2025    |    432     | Enero        | 3.182,70 |     6.365,40    |
 | 02/01/2025    |    417     | Diciembre/24 | 3.182,70 |     3.182,70    |
@@ -21,6 +21,7 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 
 |    Fecha   |Recibo |         Detalle de gastos administrativos G-2024        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
+| 09/04/2025 |343225-503| Compra hojas bond y un bolígrafo negro  y transporte |     68,00  |      663,00  |
 | 14/01/2025 |  425  | Compra de 2 candados para los garajes que nos prestaron para ubicar las movilidades de los vecinos por la refacción del edificio y compra de un archivador para la administración| 105,00|    595,00  |
 | 04/01/2025 |       |  Compra de talonarios de ingreso y egreso 20 de cada uno|   490,00   |      490,00  |
 
