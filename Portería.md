@@ -13,7 +13,7 @@
 |               |            | Junio        |          |                 |  CyP Multiservicios |
 |               |            | Mayo         |          |                 |  CyP Multiservicios |
 |               |            | Abril        |          |                 |  CyP Multiservicios |
-|               |            | Marzo        |          |                 |  CyP Multiservicios |
+|  02/04/2025   |   9029565  | Marzo        | 6.600,00 |   26.400,00     |  CyP Multiservicios |
 |  01/03/2025   |   9029564  | Febrero      | 6.600,00 |   19.800,00     |  CyP Multiservicios |
 |  03/02/2025   |   9029563  | Enero        | 6.600,00 |   13.200,00     |  CyP Multiservicios |
 |  02/01/2025   |   9029562  | Diciembre/24 | 6.600,00 |    6.600,00     |  CyP Multiservicios |
