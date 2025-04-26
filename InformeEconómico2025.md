@@ -37,8 +37,8 @@ xychart-beta
 
 |Detalle                                     |Monto          |
 |--------------------------------------------|---------------|
-|Saldo a la fecha de los pagos recaudados    |   15.714,89   |
-|Falta cancelar                              |   33.549,38   |
+|Saldo a la fecha de las cuotas recaudadas   |   15.714,89   |
+|Falta cancelar por el pintado del edificio  |   33.549,38   |
 |Total recaudado a la fecha                  |  140.892,00   |
 |Pagos realizados                            |               |
 |Primera Fase Refacción fachada              |(-)60.622,50   |
@@ -52,18 +52,18 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*93.362,89* |
-|[SAGUAPAC](SAGUAPAC)             |  12.575,20 |
+|    **TOTAL**                    |*137.324,43*|
+|[SAGUAPAC](SAGUAPAC)             |  12.575,90 |
 |CRE                              |   4.586,70 |
-|Internet                         |     572,00 |
+|Internet                         |     429,00 |
 |Portería                         |  26.849.20 |
 |Interlogi                        |  20.477,85 |
 |Limpieza                         |  10.400,00 |
-|Administración                   |  13.383,70 |
+|Administración                   |  13.393,80 |
 |Mantenimiento de la piscina      |   2.500,00 |
 |Mantenimiento de jardinería      |     220,00 |
-|Mantenimiento edificio           |   4.236,98 |
-|Arreglo de la fachada y pintado  |   8.900,00 |
+|Mantenimiento edificio           |   5.636,98 |
+|Arreglo de la fachada y pintado  |  31.922,71 |
 |Depósitos por error              |   8.332,29 |
 
 ## Estado actual
@@ -71,24 +71,24 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 54.825,38 |
-|Saldo en efectivo        |     87,44 |
-|Expensas mes actual      | 36.250,00 |
-|Cuota extraordinaria     |  4.200,00 |
-|Otros                    |    150,00 | 
-|Total recaudado          | 95.512,82 |
-|Egresos                  | 28.406,09 | 
-|Saldo disponible         | 67.106,73 | 
-|Cuota Extraordinaria     |-35.637,60 | 
-|Saldo disponible         | 31.496,13 |
+|Saldo mes anterior       | 68.122,15 |
+|Saldo en efectivo        |    384,58 |
+|Expensas mes actual      | 17.500,00 |
+|Cuota extraordinaria     |  1.400,00 |
+|Otros                    |      0,00 | 
+|Total recaudado          | 87.406,73 |
+|Egresos                  | 43.961,54 | 
+|Saldo disponible         | 43.445,19 | 
+|Cuota Extraordinaria     |-15.714,89 | 
+|Saldo disponible         | 27.730,30 |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Marzo/25  | 66.722,15 |
-|Saldo en efectivo        |    384,58 |
-|    **TOTAL**            | **67.106,73**  |
+|Saldo en banco Marzo/25  | 43.306,40 |
+|Saldo en efectivo        |    138,79 |
+|    **TOTAL**            | **43.445,19**  |
 _________________________________________________________________________
 
 
