@@ -61,7 +61,7 @@ Pago por el arreglo de la pared de su dormitorio
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0,00|             |
 |             | Noviembre |    Bs.   0,00|             |
-|             | Octubre   |    Bs.   0,00|             |
+| 08/05/2025  | Octubre   |    Bs. 650,00|   1101      |
 | 04/11/24    | Septiembre|    Bs. 700,00|   855       |
 | 10/09/24    | Agosto    |    Bs. 700,00|   789 -792  |
 | 07/08/24    | Julio     |    Bs. 650,00|   737       |
@@ -83,7 +83,7 @@ Pago por el arreglo de la pared de su dormitorio
 | 16/09/23    | Septiembre|    Bs. 650.00| 271         |
 | 04/08/23    | Agosto    |    Bs. 650.00| 226         |
 | 11/07/23    | Julio     |    Bs. 650.00| 194         |
-|03/04/25     | Junio     |    Bs. 750.00| 1051-       |
+|03/04/25     | Junio     |    Bs. 800.00| 1051- 1101  |
 |01/02/25     | Mayo      |    Bs. 800.00| 969 - 1003  |
 |17/12/24     | Abril     |    Bs. 800.00| 916 - 969   |
 |17/12/24     | Marzo     |    Bs. 800.00| 916         |
