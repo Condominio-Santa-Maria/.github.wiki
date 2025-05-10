@@ -28,7 +28,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |   97.912,00   |
+|Gestión 2025     |  102.062,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
@@ -52,17 +52,17 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*137.324,43*|
+|    **TOTAL**                    |*159.720,96*|
 |[SAGUAPAC](SAGUAPAC)             |  12.575,90 |
 |CRE                              |   4.586,70 |
 |Internet                         |     429,00 |
-|Portería                         |  26.849.20 |
-|Interlogi                        |  20.477,85 |
-|Limpieza                         |  10.400,00 |
-|Administración                   |  13.393,80 |
-|Mantenimiento de la piscina      |   2.500,00 |
+|Portería                         |  33.465.20 |
+|Interlogi                        |  21.732,45 |
+|Limpieza                         |  13.000,00 |
+|Administración                   |  16.567,50 |
+|Mantenimiento de la piscina      |   3.100,00 |
 |Mantenimiento de jardinería      |     220,00 |
-|Mantenimiento edificio           |   5.636,98 |
+|Mantenimiento edificio           |   5.596,98 |
 |Arreglo de la fachada y pintado  |  31.922,71 |
 |Depósitos por error              |   8.332,29 |
 
@@ -73,22 +73,22 @@ xychart-beta
 |-------------------------|-----------|
 |Saldo mes anterior       | 68.122,15 |
 |Saldo en efectivo        |    384,58 |
-|Expensas mes actual      | 17.500,00 |
+|Expensas mes actual      | 21.650,00 |
 |Cuota extraordinaria     |  1.400,00 |
 |Otros                    |      0,00 | 
-|Total recaudado          | 87.406,73 |
-|Egresos                  | 43.961,54 | 
-|Saldo disponible         | 43.445,19 | 
+|Total recaudado          | 91.556,73 |
+|Egresos                  | 66.358,07 | 
+|Saldo disponible         | 25.198,66 | 
 |Cuota Extraordinaria     |-15.714,89 | 
-|Saldo disponible         | 27.730,30 |
+|Saldo disponible         |  9.483,77 |
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Marzo/25  | 43.306,40 |
-|Saldo en efectivo        |    138,79 |
-|    **TOTAL**            | **43.445,19**  |
+|Saldo en banco Marzo/25  | 24.035,87 |
+|Saldo en efectivo        |   1.162,79|
+|    **TOTAL**            | **25.198,66**  |
 _________________________________________________________________________
 
 
