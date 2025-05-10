@@ -37,7 +37,7 @@ xychart-beta
 
 |Detalle                                     |Monto          |
 |--------------------------------------------|---------------|
-|Saldo a la fecha de las cuotas recaudadas   |   15.714,89   |
+|Saldo a la fecha de las cuotas recaudadas   |   16.414,89   |
 |Falta cancelar por el pintado del edificio  |   33.549,38   |
 |Total recaudado a la fecha                  |  140.892,00   |
 |Pagos realizados                            |               |
