@@ -37,13 +37,13 @@ xychart-beta
 
 |Detalle                                     |Monto          |
 |--------------------------------------------|---------------|
-|Saldo a la fecha de las cuotas recaudadas   |   16.414,89   |
-|Falta cancelar por el pintado del edificio  |   33.549,38   |
-|Total recaudado a la fecha                  |  140.892,00   |
+|Saldo a la fecha de las cuotas recaudadas   |    5.681,66   |
+|Falta cancelar por el pintado del edificio  |   25.366,16   |
+|Total recaudado a la fecha                  |  141.942,00   |
 |Pagos realizados                            |               |
-|Primera Fase Refacción fachada              |(-)60.622,50   |
+|Primera Fase Refacción fachada              |(-)63.732,50   |
 |Segunda Fase compra de pintura              |(-)41.531,90   |
-|Segunda Fase pintado de la fachada          |(-)25.972,51   |
+|Segunda Fase pintado de la fachada          |(-)30.995,40   |
 
 
 
@@ -79,8 +79,8 @@ xychart-beta
 * |Total recaudado          | 91.556,73 |
 * |Egresos                  | 66.358,07 | 
 * |Saldo disponible         | 25.198,66 | 
-* |Cuota Extraordinaria     |-15.714,89 | 
-* |Saldo disponible         |  9.483,77 |
+* |Cuota Extraordinaria     | -5.331,66 | 
+* |Saldo disponible         | 19.867,00 |
 
 
 * *Saldo en cuenta bancaria
