@@ -5,8 +5,8 @@
 xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
-    y-axis "Ingresos (en Bs.)" 19000 --> 30000
-    bar [24062,19400, 36250, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    y-axis "Ingresos (en Bs.)" 19000 --> 30000-37000
+    bar [24062,19400, 36250, 21650, 0, 0, 0, 0, 0, 0, 0, 0, 0]
     line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 
 ```
@@ -63,44 +63,44 @@ xychart-beta
 |Mantenimiento de la piscina      |   3.100,00 |
 |Mantenimiento de jardinería      |     220,00 |
 |Mantenimiento edificio           |   5.596,98 |
-|Arreglo de la fachada y pintado  |  31.922,71 |
+|Arreglo de la fachada y pintado  |  40.105,94 |
 |Depósitos por error              |   8.332,29 |
 
-## Estado actual
-> Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
+* ## Estado actual
+* > Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
 
-|Detalle                  |  Monto    |
-|-------------------------|-----------|
-|Saldo mes anterior       | 68.122,15 |
-|Saldo en efectivo        |    384,58 |
-|Expensas mes actual      | 21.650,00 |
-|Cuota extraordinaria     |  1.400,00 |
-|Otros                    |      0,00 | 
-|Total recaudado          | 91.556,73 |
-|Egresos                  | 66.358,07 | 
-|Saldo disponible         | 25.198,66 | 
-|Cuota Extraordinaria     |-15.714,89 | 
-|Saldo disponible         |  9.483,77 |
-
-
-*Saldo en cuenta bancaria
-|Detalle                  |  Monto    |
-|-------------------------|-----------|
-|Saldo en banco Marzo/25  | 24.035,87 |
-|Saldo en efectivo        |   1.162,79|
-|    **TOTAL**            | **25.198,66**  |
-_________________________________________________________________________
+* |Detalle                  |  Monto    |
+* |-------------------------|-----------|
+* |Saldo mes anterior       | 68.122,15 |
+* |Saldo en efectivo        |    384,58 |
+* |Expensas mes actual      | 21.650,00 |
+* |Cuota extraordinaria     |  1.400,00 |
+* |Otros                    |      0,00 | 
+* |Total recaudado          | 91.556,73 |
+* |Egresos                  | 66.358,07 | 
+* |Saldo disponible         | 25.198,66 | 
+* |Cuota Extraordinaria     |-15.714,89 | 
+* |Saldo disponible         |  9.483,77 |
 
 
-## Estado de expensas
+* *Saldo en cuenta bancaria
+* |Detalle                  |  Monto    |
+* |-------------------------|-----------|
+* |Saldo en banco Marzo/25  | 24.035,87 |
+* |Saldo en efectivo        |   1.162,79|
+* |    **TOTAL**            | **25.198,66**  |
+* _________________________________________________________________________
 
 
-|   DEPTO  |    PROPIETARIO          | G-Anteriores | ENE | FEB | MAR | ABR | MAY | JUN | JUL | AGO | SEP | OCT | NOV | DIC | TOTAL DEUDA |
-|----------|-----------------------  |--------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-------------|
-|[101](101)| Elda Añez               |    3.150,00  |800,00|800,00|     |     |     |     |     |     |     |     |     |     |   4.750,00  |
-|[102](102)| Ruddy Paz               |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
-|[103](103)| Jose Vilaguth           |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
-|[104](104)| Denhiz Soliz            |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
+* ## Estado de expensas
+
+
+* |   DEPTO  |    PROPIETARIO          | G-Anteriores | ENE | FEB | MAR | ABR | MAY | JUN | JUL | AGO | SEP | OCT | NOV | DIC | TOTAL DEUDA |
+* |----------|-----------------------  |--------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-------------|
+* |[101](101)| Elda Añez               |    3.150,00  |800,00|800,00|     |     |     |     |     |     |     |     |     |     |   4.750,00  |
+* |[102](102)| Ruddy Paz               |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
+* |[103](103)| Jose Vilaguth           |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
+* |[104](104)| Denhiz Soliz            |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[201](201)| Vania LLanos            |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[202](202)| Carolina Inturias       |              | ☑️  | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |             |
 |[203](203)| Rosa Carreño            |              | ☑️  | ☑️  |     |     |     |     |     |     |     |     |     |     |             |
