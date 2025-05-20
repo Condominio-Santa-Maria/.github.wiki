@@ -14,12 +14,29 @@
 
 ## Estado económico
 ### Pago de expensas
-#### Gestión 2024
+#### Gestión 2025
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0,00|             |
 |             | Noviembre |    Bs.   0,00|             |
+|             | Octubre   |    Bs.   0,00|             |
+|             | Septiembre|    Bs.   0,00|             |
+|             | Agosto    |    Bs.   0,00|             |
+|             | Julio     |    Bs.   0,00|             |
+|             | Junio     |    Bs.   0,00|             |
+|  16/05/2025 | Mayo      |    Bs. 600,00|   1110      |
+|  16/05/2025 | Abril     |    Bs. 600,00|   1110      |
+|  16/05/2025 | Marzo     |    Bs. 600,00|   1110      |
+|  16/05/2025 | Febrero   |    Bs. 600,00|   1110      |
+|  16/05/2025 | Enero     |    Bs. 600,00|   1110      |
+
+#### Gestión 2024
+
+| Fecha       | Mes       | Monto Pagado |N° de Recibo |
+|-------------|-----------|--------------|-------------|
+|  16/05/25   | Diciembre |    Bs. 800,00|  1110       |
+|  16/05/25   | Noviembre |    Bs. 800,00|  1110       |
 |  23/01/25   | Octubre   |    Bs. 700,00|  956        |
 |  05/12/24   | Septiembre|    Bs. 700,00|  897        |
 |  02/10/24   | Agosto    |    Bs. 700,00|  812        |
