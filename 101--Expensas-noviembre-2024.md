@@ -60,8 +60,8 @@ Pago por el arreglo de la pared de su dormitorio
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0,00|             |
-|             | Noviembre |    Bs.   0,00|             |
-| 08/05/2025  | Octubre   |    Bs. 650,00|   1101      |
+| 14/06/2025  | Noviembre |    Bs. 550,00|   1147      |
+| 08/05/2025  | Octubre   |    Bs. 800,00|   1101-1147 |
 | 04/11/24    | Septiembre|    Bs. 700,00|   855       |
 | 10/09/24    | Agosto    |    Bs. 700,00|   789 -792  |
 | 07/08/24    | Julio     |    Bs. 650,00|   737       |
