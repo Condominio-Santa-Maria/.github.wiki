@@ -11,7 +11,7 @@
 |               |            | Agosto       |          |                 | Cleaning Full        |
 |               |            | Julio        |          |                 | Cleaning Full        |
 |               |            | Junio        |          |                 | Cleaning Full        |
-|               |            | Mayo         |          |                 | Cleaning Full        |
+| 31/05/2025    |    55      | Mayo         | 2.600,00 | 15.600,00       | Cleaning Full        |
 | 30/04/2025    |    54      | Abril        | 2.600,00 | 13.000,00       | Cleaning Full        |
 | 02/04/2025    |    52      | Marzo        | 2.600,00 | 10.400,00       | Cleaning Full        |
 | 01/03/2025    |    51      | Febrero      | 2.600,00 |  7.800,00       | Cleaning Full        |
