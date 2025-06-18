@@ -16,6 +16,7 @@
 |               |            | Agosto      |           |                 |
 |               |            | Julio       |           |                 |
 |               |            | Junio       |           |                 |
+|  31/05/2025   |   6471     | Mayo        |   600,00  |   3.600,00      |
 |  30/04/2025   |   6269     | Abril       |   600,00  |   3.000,00      |
 |  02/04/2025   |   6265     | Marzo       |   600,00  |   2.400,00      |
 |  01/03/2025   |   6657     | Febrero     |   600,00  |   1.800,00      |
@@ -26,6 +27,7 @@
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle   |
 |---------------|------------|-------------|-----------|-----------------|----------|
+|  03/02/2025   |   486      |  Mayo       |   989,36  |   1.089,36      |  Compra de canasto para bomba; limpiafondo 8 ruedas fijas; cepillo curvo metálico; sacahojas de bolsa grande y canasto skinner|
 |  03/02/2025   |   6655     |  Febrero    |   100,00  |     100,00      |  Repuesto de aspirador, manguillo|
 
 
