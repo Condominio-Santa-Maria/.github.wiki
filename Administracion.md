@@ -9,7 +9,7 @@
 |               |            | Agosto       |          |                 |
 |               |            | Julio        |          |                 |
 |               |            | Junio        |          |                 |
-|               |            | Mayo         |          |                 |
+| 31/05/2025    |    516     | Mayo         | 3.341,80 |    20.713,80    |
 | 30/04/2025    |    507     | Abril        | 3.182,70 |    15.913,50    |
 | 01/04/2025    |    501     | Marzo        | 3.182,70 |    12.730,80    |
 | 01/03/2025    |    443     | Febrero      | 3.182,70 |     9.548,10    |
@@ -29,6 +29,8 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 
 |  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    |   Total   |
 |----------|---------------|------------|-------------------------------------------|----------|-----------|
+|  2025    |  17/05/24     |  512       | Incremento salarial 5% retroactivo G-2025 |    795,50|    795,50 |
+|          |               |            |                                           |          |           |   
 |  2024    |  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50|  3.553,50 |
 |  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|  3.090,00 |
 |          |               |            |                                           |          |           |   
