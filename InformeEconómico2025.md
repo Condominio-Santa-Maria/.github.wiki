@@ -6,7 +6,7 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [24062,19400, 36250, 21650, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    bar [24062,19400, 36250, 21650, 31870, 0, 0, 0, 0, 0, 0, 0, 0]
     line [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 
 ```
