@@ -53,15 +53,15 @@ xychart-beta
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
 |    **TOTAL**                    |*215.885,91*|
-|[SAGUAPAC](SAGUAPAC)             |  22.887,30 |
+|[SAGUAPAC](SAGUAPAC)             |  28.379,80 |
 |CRE                              |   9.615,00 |
-|Internet                         |     858,00 |
-|Portería                         |  40.267,00 |
-|Interlogi                        |  22.987,05 |
-|Limpieza                         |  15.600,00 |
-|Administración                   |  20.713,80 |
-|Mantenimiento de la piscina      |   4.686,36 |
-|Mantenimiento de jardinería      |     220,00 |
+|Internet                         |   1.001,00 |
+|Portería                         |  47.111,00 |
+|Interlogi                        |  25.191,65 |
+|Limpieza                         |  18.200,00 |
+|Administración                   |  24.105,60 |
+|Mantenimiento de la piscina      |   5.289,36 |
+|Mantenimiento de jardinería      |     240,00 |
 |Mantenimiento edificio           |   9.610,17 |
 |Arreglo de la fachada y pintado  |  40.105,94 |
 |Depósitos por error              |   8.332,29 |
