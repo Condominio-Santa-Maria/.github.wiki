@@ -5,12 +5,12 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
-|               |            | Noviembre    | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Noviembre    |          |                 |                     |
 |               |            | Octubre      | 6.600,00 |                 |  CyP Multiservicios |
 |               |            | Septiembre   | 6.600,00 |                 |  CyP Multiservicios |
 |               |            | Agosto       | 6.600,00 |                 |  CyP Multiservicios |
 |               |            | Julio        | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Junio        | 6.600,00 |                 |  CyP Multiservicios |
+|  01/07/2025   |   9029569  | Junio        | 6.600,00 |   46.200,00     |  CyP Multiservicios |
 |  31/05/2025   |   9029567  | Mayo         | 6.600,00 |   39.600,00     |  CyP Multiservicios |
 |  30/04/2025   |   9029566  | Abril        | 6.600,00 |   33.000,00     |  CyP Multiservicios |
 |  02/04/2025   |   9029565  | Marzo        | 6.600,00 |   26.400,00     |  CyP Multiservicios |
@@ -22,9 +22,10 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |    288,00  |      667,00   |
-|Compra de tarjetas de Entel                      |     44,00  |      378,80   |
-|Compra de papel higiénico, detergente, escoba y basurero y transporte |    334,20  |   334,20 |
+|Compra de bidones de agua                        |    342,00  |      911,00   |
+|Compra de tarjetas de Entel                      |     44,00  |      568,00   |
+|Compra de caldera eléctrica y transporte         |    190,00  |      524,00   |
+|Compra de papel higiénico, detergente, escoba y basurero y transporte |    335,00  |   335,00 |
 
 
 ## Gestión 2024
