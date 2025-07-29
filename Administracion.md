@@ -3,12 +3,12 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
-|               |            | Noviembre    |          |                 |
-|               |            | Octubre      |          |                 |
-|               |            | Septiembre   |          |                 |
-|               |            | Agosto       |          |                 |
-|               |            | Julio        |          |                 |
-|               |            | Junio        |          |                 |
+|               |            | Noviembre    | 3.341,80 |                 |
+|               |            | Octubre      | 3.341,80 |                 |
+|               |            | Septiembre   | 3.341,80 |                 |
+|               |            | Agosto       | 3.341,80 |                 |
+|               |            | Julio        | 3.341,80 |                 |
+| 01/07/2025    |    532     | Junio        | 3.341,80 |    24.055,60    |
 | 31/05/2025    |    516     | Mayo         | 3.341,80 |    20.713,80    |
 | 30/04/2025    |    507     | Abril        | 3.182,70 |    15.913,50    |
 | 01/04/2025    |    501     | Marzo        | 3.182,70 |    12.730,80    |
@@ -21,6 +21,7 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 
 |    Fecha   |Recibo |         Detalle de gastos administrativos G-2024        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
+| 28/07/2025 |       | Compra de un cable VGA para la camara de administración y transporte |       |      663,00  |
 | 09/04/2025 |343225-503| Compra hojas bond y un bolígrafo negro  y transporte |     68,00  |      663,00  |
 | 14/01/2025 |  425  | Compra de 2 candados para los garajes que nos prestaron para ubicar las movilidades de los vecinos por la refacción del edificio y compra de un archivador para la administración| 105,00|    595,00  |
 | 04/01/2025 |       |  Compra de talonarios de ingreso y egreso 20 de cada uno|   490,00   |      490,00  |
