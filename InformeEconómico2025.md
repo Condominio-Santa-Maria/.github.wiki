@@ -17,9 +17,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2025     |19.250,00 |  76.900,00  |
+|Gestión 2025     |22.750,00 |  80.200,00  |
 |Gestión 2024     |18.250,00 | 
-|Gestión 2023     | 7.900,00 |
+|Gestión 2023     | 7.700,00 |
 |Gestión 2022     |31.500,00 |
 
 
@@ -28,7 +28,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |  156.232,00   |
+|Gestión 2025     |  175.582,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
@@ -38,8 +38,8 @@ xychart-beta
 |Detalle                                     |Monto          |
 |--------------------------------------------|---------------|
 |Saldo a la fecha de las cuotas recaudadas   |        0,00   |
-|Falta cancelar por el pintado del edificio  |    6.286,15   |
-|Total recaudado a la fecha                  |  145.150,00   |
+|Falta cancelar por el pintado del edificio  |        0,00   |
+|Total recaudado a la fecha                  |  145.850,00   |
 |Pagos realizados                            |               |
 |Primera Fase Refacción fachada              |(-)63.732,50   |
 |Segunda Fase compra de pintura              |(-)41.531,90   |
