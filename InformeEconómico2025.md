@@ -62,7 +62,7 @@ xychart-beta
 |Administración                   |  24.105,60 |
 |Mantenimiento de la piscina      |   5.289,36 |
 |Mantenimiento de jardinería      |     240,00 |
-|Mantenimiento edificio           |   9.610,17 |
+|Mantenimiento edificio           |   9.975,42 |
 |Arreglo de la fachada y pintado  |  40.105,94 |
 |Depósitos por error              |   8.332,29 |
 
