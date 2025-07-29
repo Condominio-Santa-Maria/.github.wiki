@@ -38,12 +38,12 @@ xychart-beta
 |Detalle                                     |Monto          |
 |--------------------------------------------|---------------|
 |Saldo a la fecha de las cuotas recaudadas   |        0,00   |
-|Falta cancelar por el pintado del edificio  |        0,00   |
+|Faltan cancelar 5 cuotas extraordinarias    |   22.500,00   |
 |Total recaudado a la fecha                  |  145.850,00   |
 |Pagos realizados                            |               |
 |Primera Fase Refacción fachada              |(-)63.732,50   |
 |Segunda Fase compra de pintura              |(-)41.531,90   |
-|Segunda Fase pintado de la fachada          |(-)50.995,94   |
+|Segunda Fase pintado de la fachada          |(-)53.632,30   |
 
 
 
