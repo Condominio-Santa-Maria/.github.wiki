@@ -7,7 +7,7 @@
 | Piso PB             |                    |
 | Piso 1              | Nuevo              |
 | Piso 2              | Nuevo              |
-| Piso 3              | mal pero funciona  |
+| Piso 3              | Nuevo              |
 | Piso 4              | Nuevo              |
 | Piso 5              | sirve pero oxidada |
 | Piso 6              | Nuevo              |
@@ -31,16 +31,17 @@
 | Piso 8              | en buen estado     |
 | Piso 9              | en buen estado     |
 | Piso 10             | en buen estado     |
-## Gestión 2024
+
+## Gestión 2025
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
-|               |            | Noviembre   |           |                 |
-|               |            | Octubre     |           |                 |
-|               |            | Septiembre  |           |                 |
-|               |            | Agosto      |           |                 |
-|               |            | Julio       |           |                 |
-|               |            | Junio       |           |                 |
+|               |            | Noviembre   | 1.254,60  |                 |
+|               |            | Octubre     | 1.254,60  |                 |
+|               |            | Septiembre  | 1.254,60  |                 |
+|               |            | Agosto      | 1.254,60  |                 |
+|               |            | Julio       | 1.254,60  |                 |
+| 02/07/2025    |    780     | Junio       | 1.254,60  |    8.782,20     |
 | 06/06/2025    |     10     | Mayo        | 1.254,60  |    7.527,60     |
 | 30/04/2025    |   9513     | Abril       | 1.254,60  |    6.273,00     |
 | 02/04/2025    |   8656     | Marzo       | 1.254,60  |    5.018,40     |
@@ -51,6 +52,8 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
+|  02/07/2025    |    529     |  Julio    |    250,00 |   16.409,45     | Compra de contacto de serie y enclavamiento para puerta de cabina|
+|  02/07/2025    |    528     |  Julio    |    700,00 |   16.159,45     | Compra de placa extensión piso 3 elevador A|
 |  01/03/2025    |     16     |  Abril    |  1.757,83 |   15.459,45     | Compra de placa base maniobra arca 1 Elevador B, segundo pago|
 |  01/03/2025    |   2474     |  Marzo    |  1.757,83 |   13.701,62     | Compra de placa base maniobra arca 1 Elevador B, segundo pago|
 |  20/02/2025    |    343     |  Febrero  |  5.273,50 |   11.943,79     | Compra de placa base maniobra arca 1 Elevador B, primer pago. Esta compra se la hizo con un plan de pagos de tres cuotas|
