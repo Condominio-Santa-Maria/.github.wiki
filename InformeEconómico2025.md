@@ -52,7 +52,7 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*215.885,91*|
+|    **TOTAL**                    |*245.113,01*|
 |[SAGUAPAC](SAGUAPAC)             |  28.379,80 |
 |CRE                              |   9.615,00 |
 |Internet                         |   1.001,00 |
@@ -63,7 +63,7 @@ xychart-beta
 |Mantenimiento de la piscina      |   5.289,36 |
 |Mantenimiento de jardinería      |     240,00 |
 |Mantenimiento edificio           |   9.975,42 |
-|Arreglo de la fachada y pintado  |  40.105,94 |
+|Arreglo de la fachada y pintado  |  67.672,09 |
 |Depósitos por error              |   8.332,29 |
 
 * ## Estado actual
@@ -71,24 +71,22 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 21.036,61 |
-|Saldo en efectivo        |    884,05 |
-|Expensas mes actual      | 22.300,00 |
-|Cuota extraordinaria     |    350,00 |
-|Otros                    |      0,00 | 
-|Total recaudado          | 44.587,45 |
-|Egresos                  | 17.811,79 | 
-|Saldo disponible         | 26.775,66 | 
-|Cuota Extraordinaria     | -6.286,15 | 
-|Saldo disponible         | 20.489,51 |
+|Saldo mes anterior       | 21.285,61 |
+|Saldo en efectivo        |    176,64 |
+|Expensas mes actual      | 19.350,00 |
+|Cuota extraordinaria     |      0,00 |
+|Otros                    |    812,00 | 
+|Total recaudado          | 41.624,25 |
+|Egresos                  | 29.227,30 | 
+|Saldo disponible         | 12.396,25 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Marzo/25  | 25.891,61 |
-|Saldo en efectivo        |    884,05 |
-|    **TOTAL**            | **26.775,66**  |
+|Saldo en banco Julio/25  | 11.880,56 |
+|Saldo en efectivo        |    516,59 |
+|    **TOTAL**            | **12.396.25**  |
 _________________________________________________________________________
 
 
@@ -99,7 +97,7 @@ _________________________________________________________________________
 |----------|-----------------------  |--------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-------------|
 |[101](101)| Elda Añez               |    1.050,00  | 800 | 800  | 800| 800 | 800 | 800 |     |     |     |     |     |     |   5.850,00  |
 |[102](102)| Ruddy Paz               |              | ☑️  | ☑️  | ☑️ | ☑️ | 700 | 700 |     |     |     |     |     |     |   1.400,00  |
-|[103](103)| Jose Vilaguth           |              | ☑️  | ☑️  | ☑️ | ☑️ | ☑️  | ☑️ | ☑️  | ☑️ | ☑️  | ☑️  | ☑️ |     |             |
+|[103](103)| José Vilaguth           |              | ☑️  | ☑️  | ☑️ | ☑️ | ☑️  | ☑️ | ☑️  | ☑️ | ☑️  | ☑️  | ☑️ | ☑️ |             |
 |[104](104)| Denhiz Soliz            |              | ☑️  | ☑️  | ☑️ | ☑️ | ☑️  | ☑️ | ☑️  |     |     |     |     |     |             |
 |[201](201)| Vania LLanos            |              | ☑️  | ☑️  | ☑️ | ☑️ | ☑️  | ☑️ |     |     |     |     |     |     |             |
 |[202](202)| Carolina Inturias       |              | ☑️  | ☑️  | ☑️ | ☑️ | ☑️  | ☑️ | ☑️  | ☑️  |     |     |     |     |             |
@@ -134,7 +132,7 @@ _________________________________________________________________________
 |[903](903)| Carmen Sonia Añez       |              | ☑️  | ☑️  | ☑️ | ☑️ |  ☑️  | ☑️ |     |     |     |     |     |     |             |
 |[904](904)| Oriana Hoyos            |              | ☑️  | ☑️  | ☑️ | ☑️ |  ☑️  | ☑️ |     |     |     |     |     |     |             |
 |[1001](1001)| Daniela Hurtado       |              | ☑️  | ☑️  | ☑️ | ☑️ |  ☑️  | ☑️ |     |     |     |     |     |     |             |
-|[1002](1002)| Zunner Valverde       |  43.800,00   | 600  | 600 | 600 | 600|  600 | 600 |     |     |     |     |     |     |    48.000,00|
-|[1003](1003)| Katitza Kubber        |   1.200,00   | 600  | 600 | 600 | 600|  600 | 600 |     |     |     |     |     |     |    4.200,00 |
+|[1002](1002)| Zunner Valverde       |  43.800,00   | 600  | 600 | 600 | 600|  600 | 600 |     |     |     |     |     |     |    48.600,00|
+|[1003](1003)| Katitza Kubber        |   1.200,00   | 600  | 600 | 600 | 600|  600 | 600 |     |     |     |     |     |     |    4.800,00 |
 |[1004](1004)| Lorena Landivar       |              | ☑️  | ☑️  | ☑️ | ☑️ |  ☑️  | ☑️ |     |     |     |     |     |     |             |
     
