@@ -7,7 +7,7 @@
 |               |            | Octubre      | 3.341,80 |                 |
 |               |            | Septiembre   | 3.341,80 |                 |
 |               |            | Agosto       | 3.341,80 |                 |
-|               |            | Julio        | 3.341,80 |                 |
+| 04/08/2025    |    543     | Julio        | 3.341,80 |    27.397,40    |
 | 01/07/2025    |    532     | Junio        | 3.341,80 |    24.055,60    |
 | 31/05/2025    |    516     | Mayo         | 3.341,80 |    20.713,80    |
 | 30/04/2025    |    507     | Abril        | 3.182,70 |    15.913,50    |
@@ -41,6 +41,7 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 ## Vacaciones
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
 |---------|-------------------|------------------|------------------|
+|  2024   | 2 días solicitados|  8 al 9/08/2025  |       6          |
 |  2024   | 1 día solicitado  |      02/05/2025  |       8          |
 |  2024   | 4 días solicitados|  5 al 8/03/2025  |       9          |
 |  2024   | 1 día solicitado  |      13/02/2025  |      13          |
