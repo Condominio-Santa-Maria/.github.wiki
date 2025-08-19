@@ -1,9 +1,9 @@
 # REGLAMENTO DE COPROPIEDAD Y ADMINISTRACIÓN
 # EDIFICIO CONDOMINIO SANTA MARIA I
 
-##CAPITULO I
-###DISPOSICIONES GENERALES 
-####ARTICULO 1°
+## CAPITULO I
+### DISPOSICIONES GENERALES 
+#### ARTICULO 1°
 El Edificio Santa María I es un inmueble en propiedad horizontal, ubicado en la Zona Norte, formando parte de la unidad vecinal 65, MZ 9, Km 4 carretera al Norte, lotes 10 y 11 de esta ciudad de Santa Cruz de la Sierra, con una superficie de terreno 1.198,11 m2  (un mil ciento noventa y ocho 11/100 metros cuadrados) encontrándose de acuerdo con las normas del código de Urbanismo  y Obras en vigencia, con las aprobaciones correspondientes de la Dirección General de Desarrollo Territorial dependiente de la Honorable Alcaldía Municipal, integrado por los siguientes tipos de propiedad, ambientes, áreas y dependencias.
 1.- Planta Baja. 
 Conformada de la siguiente forma: 
