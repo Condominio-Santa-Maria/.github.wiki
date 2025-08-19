@@ -1,3 +1,5 @@
+
+***
 # REGLAMENTO DE COPROPIEDAD Y ADMINISTRACIÓN
 # EDIFICIO CONDOMINIO SANTA MARIA I
 
@@ -251,66 +253,114 @@ Su periodo será de un año, pudiendo ser reelegido por un periodo adicional, lu
 #### ARTICULO 38°
 En consideración del quórum de las Asambleas Generales Ordinarias, a la presencia del 50% más uno de la totalidad de los propietarios debidamente registrados.
 Será quórum de las Asambleas Generales Extraordinarias de Propietarios, el 25% más uno de los propietarios debidamente registrados. En caso de no existir el quórum necesario para la realización de las Asambleas, estas serán pospuestas por 7 días, luego de lo cual esta se llevará a cabo con el numero de asistentes. Todos los asuntos tratados se considerarán perfectamente válidos y aprobados por la mitad más uno de los asistentes, siempre que estos votos signifiquen más de la mitad de los propietarios presentes, número que deberá ser verificado al inicio de cada sesión. En casos extraordinarios y a propuesta del Directorio se puede hacer votar una moción, recorriendo departamento por departamento y reuniendo la firma de la mayoría de los copropietarios.
+
 #### ARTICULO 39°
 Citaciones y lugar de las reuniones: la citación se remitirá al domicilio legal de cada copropietario mediante notificaciones fehacientes, la que indicará el carácter y el motivo de la reunión con una anticipación mínima de quince días corridos a la fecha de la reunión. Las reuniones se celebrarán en el local que designe el Administrador a iniciarse oportunamente en la citación, efectuándose a la hora señalada, con una tolerancia de 15 minutos.
+
 #### ARTICULO 40°
 Atribuciones de las Asambleas Generales:
+
 40.1) Cumplir y hacer cumplir el Reglamento Interno del Consorcio de Propietarios y demás disposiciones dictadas para lograr el buen funcionamiento del edificio.
+
 40.2) Elegir mediante votación secreta de los propietarios, al Presidente y Directores que conforman el Directorio.
+
 40.3) Analizar, estudiar y resolver cualquier asunto que sea puesto en su conocimiento por alguno de los propietarios, relativos al régimen de propiedad.
+
 40.4) Establecer las normas al uso de los bienes comunes, a los derechos y obligaciones de los propietarios y a las reglas para la buena administración del edificio.
+
 40.5) Disponer la modificación parcial o total del Reglamento Interno.
+
 40.6) Tomar bajo su cargo, la conservación y el cuidado del edificio e impartir las instrucciones necesarias para su mantenimiento periódico.
+
 40.7) Aprobar la partida anual de gastos necesario y determinar la cuota que corresponda pagar proporcionalmente a cada propietario.
+
 40.8) Aprobar el informe del Tesorero y su respectiva rendición de cuentas, para su informe en ocasión de la Asamblea Anual.
+
 40.9) Fijar o modificar las cuotas ordinarias y extraordinarias, establecer o señalar otras que eventualmente sean necesarias con motivo de trabajos; reparaciones que sean necesarios para el mantenimiento conservación del edificio.
+
 40.10) En general, estudiar, considerar y dar oportuna solución a todo asunto que no se encuentre expresamente descrito y previsto en este reglamento, siempre y cuando se adecuen al marco de sus facultades y atribuciones. –
+
 40.11) Quórum y cómputo de votos. - En caso de no lograrse la mayoría necesaria para la reunión, cualquiera de los copropietarios o el administrador, podrá concurrir al juez Instructor Ordinario para que adopte las medidas conducentes.
+
 Quórum numérico: Entiéndase que cada propietario tiene un voto por cada unidad de propiedad exclusiva de la que sea titular del dominio. Para desempate, el presidente tiene un voto numérico, además de su voto ya computado.
+
 Quórum por proporción: Entiéndase que cada propietario tiene tantos votos y fracción, tomándose al efecto el índice porcentual de este instrumento. En caso de empate el presidente tiene un voto numérico además de los que resulten de su proporción ya computada en su carácter de copropietario.
 Mayorías necesarias:
+
 40.12) Por forma numérica se resolverá los siguientes asuntos con la mayoría que en cada caso se establece:
+
 Mayoría Absoluta. - Reglamento Interno del Edificio, Reglas para deliberar en las reuniones de copropietarios.
+
 Mayoría Simple. – Los asuntos de mera administración que no impliquen erogaciones y gastos.
 Por proporción, se resolverán los siguientes asuntos, con la mayoría que en cada especificación ese establece: 
-Mayoría absoluta. - Aprobar los balances y plan anual de gastos y resolver asuntos de interés común que comporte erogaciones y gastos, no comprometidos en otros enunciados específicos. Resolver la venta del terreno y materiales, que en caso de destrucción total o parcial de más de las dos terceras partes del inmueble común. Resolver la demolición del edificio, venta del terreno y materiales en caso de destrucción del edificio o su reconstrucción. Disponer la realización de toda obra nueva que afecte al inmueble común. Con mayoría considerable de dos tercios (2/3) - Resolver la realización de innovaciones y mejoras y con mayoría simple: Nombrar al personal del edificio y fijar sus sueldos. 
+
+Mayoría absoluta. - Aprobar los balances y plan anual de gastos y resolver asuntos de interés común que comporte erogaciones y gastos, no comprometidos en otros enunciados específicos. Resolver la venta del terreno y materiales, que en caso de destrucción total o parcial de más de las dos terceras partes del inmueble común. Resolver la demolición del edificio, venta del terreno y materiales en caso de destrucción del edificio o su reconstrucción. Disponer la realización de toda obra nueva que afecte al inmueble común. Con mayoría considerable de dos tercios (2/3) 
+
+- Resolver la realización de innovaciones y mejoras y con mayoría simple: Nombrar al personal del edificio y fijar sus sueldos. 
+
 40.13) Representaciones: Los copropietarios podrán ser representados en las reuniones por mandatarios con poderes suficientes para deliberar y resolver, o mediante carta poder conferida a otro copropietario con iguales facultades. Un copropietario no podrá tener más de dos representaciones.
+
 40.14) Registro de asistencia a las reuniones: Se probará la asistencia a las reuniones mediante la firma de todos los representantes en el libro de Actas.
+
 40.15) La Asamblea del Consorcio de Propietarios, en defensa de los intereses de sus asociados, en caso necesario y con las amplias facultades que le otorga el presente Reglamento, a través de sus representantes legales dispondrán las acciones judiciales o extrajudiciales contra los propietarios o contra terceros para obligarlos al cumplimiento de las expensas comunes y los gastos de mantenimiento del edificio, pudiendo realizar juicios ejecutivos contra los propietarios deudores o proceder a la anotación preventiva de aquellas propiedades que se encuentren dentro del marco del presente, Reglamento, sirviendo para ello el presente Reglamento como título ejecutivo suficiente para su registro. 
+
 #### ARTICULO 41°
 EL PRESIDENTE
 El Presidente de los Copropietarios, es el representante legal de la Asociación, pudiendo en nombre de ésta, ejercitar las acciones que la ley y el presente Reglamento le asigna. El Presidente designará a los encargados de vigilar la cancelación oportuna de sus cuotas, así como el pago de impuestos de las áreas comunes, seguros contra incendios, etc. Podrá intervenir en todo acto administrativo, judicial y otros en los que se encuentren involucrado el edificio, adjuntando para demostrar su personería, la copia legalizada del Acta de la Asamblea General Ordinaria donde se realizó su elección.
 Son atribuciones del Presidente las siguientes:
+
+
 41.1) Presidir las reuniones del Directorio y de las Asambleas Generales Ordinarias y Extraordinarias.
+
 41.2) Cumplir y hacer cumplir las normas prescritas en el presente Reglamento y las determinaciones que se adopten por el Directorio y las Asambleas Generales.
+
 41.3) En conjunto con el Secretario, disponer en forma oportuna y conveniente la convocatoria a Reuniones de Asamblea General.
+
 41.4) Formular ante las autoridades competentes todo reclamo relativo a cuestiones de intereses de los copropietarios.
+
 41.5) Supervigilar y exigir que el personal dependiente cumpla fielmente con sus obligaciones.
-40.6) Atender todo reclamo que formulen los señores propietarios sobre cuestiones o asuntos que tengan relación con el uso, mantenimiento y destino del edificio y sus servicios generales.
+
+41.6) Atender todo reclamo que formulen los señores propietarios sobre cuestiones o asuntos que tengan relación con el uso, mantenimiento y destino del edificio y sus servicios generales.
+
 41.7) Disponer el arreglo o reparación de los daños o deterioros producidos en los bienes comunes con cargo a los responsables de los mismos y si tales deterioros o desgastes fueren producidos por efecto del uso normal y corriente, con cargo a las expensas comunes.
+
 41.8) Velar porque los derechos y obligaciones de los propietarios se cumplan conforme a las normas prescritas en este Reglamento, interviniendo en forma conciliatoria y dando una justa, ecuánime e imparcial solución a los conflictos, disputas, desordenes, discordias o desacuerdos, etc., de orden doméstico, que puedan surgir entre ellos con motivo del ejercicio de sus derechos.
+
 41.9) Determinar junto con el Tesorero, que el pago de las primas sobre seguros voluntarios contra incendios y otras catástrofes, sean oportunas, teniendo presente que cualquier recargo por demora en el pago, será de su exclusiva responsabilidad o del administrador a cargo, cuando se demuestre negligencia.
+
 41.10) Prestar el correspondiente Informe Anual, en ocasión de la Asamblea General Ordinaria.
+
 41.11) Requerir al Tesorero proceda al descargo ya sea mensual, trimestral, según el procedimiento que se adopte, de los recursos económicos entregados a su responsabilidad, para fines previstos reglamentariamente.
+
 #### ARTICULO 42°
 EL DIRECTORIO
 El Directorio coadyuvará en las tareas asignadas a su Presidente. En caso de ausencia, enfermedad, renuncia o muerte el Vicepresidente del Directorio suplirá al Presidente, hasta la realización de la próxima Asamblea General Ordinaria, con las siguientes atribuciones:
+
 42.1) Además de las atribuciones designadas al Presidente, tendrá a su cargo funciones de fiscalización el cuidado, manejo y conservación de los bienes comunes de los copropietarios del edificio, debiendo elevar informe inmediato al Presidente acerca de cualquier irregularidad que observe para que adopten las medidas más aconsejables. 
+
 42.2) El Tesorero, será el Director encargado del manejo y recolección de las sumas de dinero recaudadas por el Directorio, como consecuencia de las cargas comunes o de aportes voluntarios o extraordinarios. Será responsable junto con el Presidente, civil y penalmente por las sumas de dinero en su poder, debiendo elevar informe al Directorio sobre el monto de éstos y además sugerir proyectos a realizar con el excedente, luego del pago de los diferentes servicios. Anualmente si transcurrido el término de noventa días desde la presentación de las cuentas de inversiones, éstas no hubiesen sido consideradas en reunión, enviará copia a cada uno de los copropietarios, quedando definitivamente aprobadas si no fuesen observadas por la mayoría absoluta de los copropietarios en los 30 días corridos siguientes a la entrega, computada esa mayoría según las proporciones sobre sus propiedades exclusivas en relación con el total del edificio, salvo que en ese un instrumento se establezca otra mayoría para su aprobación.
+
 42.3)  Se encontrará a su cargo directo, un Administrador del edificio, quien colaborará en todas las tareas pertinentes a su función. El Administrador, juntamente con el Tesorero elaborarán el informe anual y rendición de cuentas a la Asamblea General de los Propietarios.
+
 #### ARTICULO 43°
- De la Administración. – Queda a cargo el nombramiento del personal administrativo a sugerencia del Vicepresidente o Tesorero del Directorio quién colaborará administrativamente con los miembros del Directorio y hará cumplir estrictamente los acuerdos convenidos en las Asambleas de Propietarios. Es tarea fundamental del Administrador delegado, cobrar las contribuciones de carácter obligatorio que  corresponde efectuar a cada uno de los propietarios del edificio y desembolsarlos en la persona del Tesorero, para que el destino de dichos fondos se sujete a los fines del presente Reglamento. Queda a su cargo, la vigilancia del edificio, su conservación adecuada y la ejecución de actos de urgencia y conservación del mismo, además de atender con toda prontitud cualquier reclamo de los propietarios referente al uso, destino mantenimiento y/o servicios generales del edificio. Su contrato será elaborado por el Directorio, el cual fijará sus honorarios y el tiempo de sus funciones. Sin embargo, el Administrador podrá ser removido de su cargo en cualquier instante siempre y cuando hubiere lugar a ello por negligencia en el ejercicio de sus labores o cualquier acto doloso que afecte a los intereses de los propietarios, sin perjuicio del inicio de las acciones judiciales correspondientes. Se considerará también personal administrativo a los porteros, vigilantes y empleados de limpieza cuyas funciones se encontrarán delimitadas en los contratos a suscribirse con cada uno de ellos, a elaborar por el Directorio, dependerá en primera instancia del Administrador y en segunda instancia del Directorio, quienes podrán definir su número y atribuciones, de acuerdo a los requerimientos que el Directorio solicite al Administrador.
+De la Administración. – Queda a cargo el nombramiento del personal administrativo a sugerencia del Vicepresidente o Tesorero del Directorio quién colaborará administrativamente con los miembros del Directorio y hará cumplir estrictamente los acuerdos convenidos en las Asambleas de Propietarios. Es tarea fundamental del Administrador delegado, cobrar las contribuciones de carácter obligatorio que  corresponde efectuar a cada uno de los propietarios del edificio y desembolsarlos en la persona del Tesorero, para que el destino de dichos fondos se sujete a los fines del presente Reglamento. Queda a su cargo, la vigilancia del edificio, su conservación adecuada y la ejecución de actos de urgencia y conservación del mismo, además de atender con toda prontitud cualquier reclamo de los propietarios referente al uso, destino mantenimiento y/o servicios generales del edificio. Su contrato será elaborado por el Directorio, el cual fijará sus honorarios y el tiempo de sus funciones. Sin embargo, el Administrador podrá ser removido de su cargo en cualquier instante siempre y cuando hubiere lugar a ello por negligencia en el ejercicio de sus labores o cualquier acto doloso que afecte a los intereses de los propietarios, sin perjuicio del inicio de las acciones judiciales correspondientes. Se considerará también personal administrativo a los porteros, vigilantes y empleados de limpieza cuyas funciones se encontrarán delimitadas en los contratos a suscribirse con cada uno de ellos, a elaborar por el Directorio, dependerá en primera instancia del Administrador y en segunda instancia del Directorio, quienes podrán definir su número y atribuciones, de acuerdo a los requerimientos que el Directorio solicite al Administrador.
 Ningún propietario podrá impartirle órdenes de naturaleza alguna, pudiendo dicho personal representarlas ante el Administrador para su informe al Directorio.
+
 #### ARTICULO 44°
 Personal Auxiliar:  Además de las atribuciones contempladas en sus respectivos contratos, los porteros, guardias de seguridad, personal de limpieza, etc. Son responsables de vigilar las entradas de acceso al edificio, cuidando por la conservación del mismo, impidiendo sin excepción la entrada a vendedores ambulantes, personas de dudosa condición moral, mendigos, etc., al igual que prohibiendo toda salida de materiales y mercadería fuera de las horas permitidas o sin autorización de su respectivo propietario. 
+
 #### ARTICULO 45°
  Constitución de domicilio especial y jurisdicción en caso de litis. Cada uno de los copropietarios constituye domicilio, a todos los efectos a que hubiere lugar, en la unidad de su respectiva propiedad exclusiva. El hecho de ser titular del dominio exclusivo de cada uno de los Departamentos, Oficinas, garajes y bauleras, la ASOCIACIÓN DE COPROPIETARIOS DEL EDIFICIO "SANTA MARIA", como copropietarios forzosos del terreno y las cosas comunes del edificio, importa el conocimiento y aceptación de ese Reglamento, como así también la obligación de someterse para toda cuestión judicial o extrajudicial propia de este instrumento, a la jurisdicción ordinaria del país.
 DISPOSICIONES FINALES
-ARTICULO 46: Los propietarios podrán arrendar o conceder el uso y goce de su propiedad exclusiva a cualquier persona que crea conveniente únicamente para el uso y destino para el que ha sido ejecutada. 
+
+#### ARTICULO 46: Los propietarios podrán arrendar o conceder el uso y goce de su propiedad exclusiva a cualquier persona que crea conveniente únicamente para el uso y destino para el que ha sido ejecutada. 
+
 #### ARTICULO 47° 
 Los propietarios que deleguen su representación en su apoderado, anticresista, arrendatario, casero, u otro, le confieren facultad única y exclusivamente para tener voz y voto en las decisiones que se refieren al buen funcionamiento de EDIFICIO "SANTA MARIA I", pero de ninguna manera para tomar decisiones y determinaciones que son de derecho exclusivo de los propietarios.
+
 #### ARTÍCULO 48°
 Cualquier accidente que se produzca en el edificio por negligencia o mal uso de materiales combustibles u otros que puedan producir daños parciales o totales del edificio, será de exclusiva responsabilidad del propietario donde se produzca el accidente y en consecuencia las reparaciones de los daños producidos correrán por cuenta de dicho propietario.
+
 #### ARTICULO 49° 
 Las disposiciones contenidas en este Reglamento prevalecerán sobre cualquier acto o convenio que puedan celebrar los propietarios entre sí o con terceros. 
 
