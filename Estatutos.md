@@ -12,18 +12,31 @@ Ingreso vehicular al aire libre en ambos lados (derecha e izquierda) hasta la pa
 En el ingreso vehicular del lado derecho, se encuentra un tanque subterráneo de agua y formando parte del edificio con salida al exterior derecho la administración y un baño.
 En el ingreso vehicular del lado izquierdo se encuentra formando parte del edificio con salida al exterior izquierdo un cuarto de transformador de energía y sala de 40 (cuarenta) medidores de energía eléctrica.
 Ambientes internos
+
 1.Planta Baja. - Un pasillo de distribución a los ambientes internos del mismo, con desplazamiento horizontal en ambos lados, los mismos que llegan hasta los dos ascensores gradas y un depósito.  Al fondo un generador de energía eléctrica, un salón de usos múltiples, con dos baños, uno a cada lado, el mismo que colinda con la circulación vehicular, parqueos exteriores y sistema contra incendios hidratante (caja con 30 metros de manguera).
+
 2.Primer piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 101, Departamento 102, Departamento 103, Departamento 104.
+
 3.Segundo piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 201, Departamento 202, Departamento 203, Departamento 204.
+
 4.Tercer piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 301, Departamento 302, Departamento 303, Departamento 304.
+
 5.Cuarto piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 401, Departamento 402, Departamento 403, Departamento 404.
+
 6.Quinto piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 501, Departamento 502, Departamento 503, Departamento 504.
+
 7.Sexto piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 601, Departamento 602, Departamento 603, Departamento 604.
+
 8.Séptimo piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 701, Departamento 702, Departamento 703, Departamento 704.
+
 9.Octavo piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 801, Departamento 802, Departamento 803, Departamento 804.
+
 10.Noveno piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 901, Departamento 902, Departamento 903, Departamento 904.
+
 11.Décimo piso. - Conformado por gradas, dos ascensores, hall de distribución, cuatro departamentos asignados como Departamento 1001, Departamento 1002, Departamento 1003, Departamento 1004.
+
 12.Terraza. – Ubicada sobre la cubierta del 10° piso, con dependencias distribuidas de la siguiente manera cuatro (4) lavanderías con sus respectivas gavetas, tres (3) churrasqueras, treinta y seis (36) bauleras, dos baños y gradas.
+
 #### ARTICULO 2°
 Se reconoce dos tipos de propiedades: Una denominada de uso particular y otra denominada de uso Común, cuyos derechos y obligaciones se ejercitarán en el campo de las disposiciones que regulan la propiedad horizontal de las contenidas en este reglamento.
 #### ARTICULO 3°
