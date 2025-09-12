@@ -6,11 +6,10 @@
 
 | Fecha de pago | N° factura | Mes         | Monto  | Total cancelado |
 |---------------|------------|-------------|--------|-----------------|
-|               |            | Diciembre   |        |                 |
-|               |            | Noviembre   |        |                 |
-|               |            | Octubre     |        |                 |
-|               |            | Septiembre  |        |                 |
-|               |            | Agosto      |        |                 |
+|               |            | Noviembre   | 143,00 |                 |
+|               |            | Octubre     | 143,00 |                 |
+|               |            | Septiembre  | 143,00 |                 |
+|               |            | Agosto      | 143,00 |  1.287,00       |
 |  Impaga       |  3902562   | Julio       | 143,00 |  1.144,00       |
 |  26/07/2025   |  3122466   | Junio       | 143,00 |  1.001,00       |
 |  15/06/2025   |  2416832   | Mayo        | 143,00 |    858,00       |
