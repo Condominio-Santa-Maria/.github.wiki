@@ -30,7 +30,7 @@
 |             | Diciembre |    Bs.       |             |
 |             | Noviembre |    Bs.       |             |
 |             | Octubre   |    Bs.       |             |
-|             | Septiembre|    Bs.       |             |
+| 06/10/2025  | Septiembre|    Bs. 650,00|   1291      |
 | 05/09/2025  | Agosto    |    Bs. 650,00|   1246      |
 | 05/08/2025  | Julio     |    Bs. 650,00|   1209      |
 | 08/07/2025  | Junio     |    Bs. 650,00|   1174      |
