@@ -7,9 +7,9 @@
 |---------------|------------|--------------|----------|-----------------|----------------------|
 |               |            | Noviembre    |          |                 |                      |
 |               |            | Octubre      | 2.600,00 |                 |                      |
-|               |            | Septiembre   | 2.600,00 |                 | Cleaning Full        |
-|               |            | Agosto       | 2.600,00 |                 | Cleaning Full        |
-|               |            | Julio        | 2.600,00 |                 | Cleaning Full        |
+| 01/10/2025    |    60      | Septiembre   | 2.600,00 | 26.000,00       | Cleaning Full        |
+| 01/09/2025    |    57      | Agosto       | 2.600,00 | 23.400,00       | Cleaning Full        |
+| 01/08/2025    |    58      | Julio        | 2.600,00 | 20.800,00       | Cleaning Full        |
 | 04/07/2025    |    56      | Junio        | 2.600,00 | 18.200,00       | Cleaning Full        |
 | 31/05/2025    |    55      | Mayo         | 2.600,00 | 15.600,00       | Cleaning Full        |
 | 30/04/2025    |    54      | Abril        | 2.600,00 | 13.000,00       | Cleaning Full        |
