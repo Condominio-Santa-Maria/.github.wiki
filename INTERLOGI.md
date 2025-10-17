@@ -52,9 +52,13 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
-|  03/09/2025    |    549     | Septiembre|  1.400,00 |   17.809,45     | Compra de dos botoneras, para el piso 8|
-|  02/07/2025    |    529     |  Julio    |    250,00 |   16.409,45     | Compra de contacto de serie y enclavamiento para puerta de cabina|
-|  02/07/2025    |    528     |  Julio    |    700,00 |   16.159,45     | Compra de placa extensión piso 3 elevador A|
+|  16/10/2025    |    560     | Octubre   |    300,00 |   18.292,21     | Compra de 2 contactos y puentes de enclavamiento PB y piso 8|
+|  03/09/2025    |    549     | Septiembre|  1.400,00 |   17.992,21     | Compra de dos botoneras, para el piso 8|
+|  31/07/2025    |    533     |  Julio    |     10,00 |   16.592,21     | Transporte por compra de luces para los elevadores|
+|  31/07/2025    |   528485   |  Julio    |     47,30 |   16.582,21     | Compra de luces para los elevadores|
+|  02/07/2025    |    529     |  Julio    |    250,00 |   16.534,91     | Compra de contacto de serie y enclavamiento para puerta de cabina|
+|  02/07/2025    |    528     |  Julio    |    700,00 |   16.284,91     | Compra de placa extensión piso 3 elevador A|
+|  28/05/2025    | 100320250  |  Junio    |    125,46 |   15.584,91     | Cambio de cable de sincronización telescópica 2 hojas L1280|
 |  01/03/2025    |     16     |  Abril    |  1.757,83 |   15.459,45     | Compra de placa base maniobra arca 1 Elevador B, segundo pago|
 |  01/03/2025    |   2474     |  Marzo    |  1.757,83 |   13.701,62     | Compra de placa base maniobra arca 1 Elevador B, segundo pago|
 |  20/02/2025    |    343     |  Febrero  |  5.273,50 |   11.943,79     | Compra de placa base maniobra arca 1 Elevador B, primer pago. Esta compra se la hizo con un plan de pagos de tres cuotas|
