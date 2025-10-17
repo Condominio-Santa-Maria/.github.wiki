@@ -21,7 +21,9 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 
 |    Fecha   |Recibo |         Detalle de gastos administrativos G-2024        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
-| 28/07/2025 |       | Compra de un cable VGA para la camara de administración y transporte |       |      663,00  |
+| 18/10/2025 |  562  | Compra de un cable VGA para la camara de administración y transporte |    50,00     | 1.196,00|                    
+| 19/09/2025 |       | Arreglo de la fuente de poder de la CPU                 |   375,00   |    1.146,00  | 
+| 27/08/2025 | 26157-545| Compra de material de escritorio                     |   108,00   |      771,00  |               
 | 09/04/2025 |343225-503| Compra hojas bond y un bolígrafo negro  y transporte |     68,00  |      663,00  |
 | 14/01/2025 |  425  | Compra de 2 candados para los garajes que nos prestaron para ubicar las movilidades de los vecinos por la refacción del edificio y compra de un archivador para la administración| 105,00|    595,00  |
 | 04/01/2025 |       |  Compra de talonarios de ingreso y egreso 20 de cada uno|   490,00   |      490,00  |
