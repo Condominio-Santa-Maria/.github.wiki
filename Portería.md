@@ -1,15 +1,15 @@
 ## Propietario Santos Cárdenas
    Celular 75609914
 
-## Gestión 2024
+## Gestión 2025
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
 |               |            | Noviembre    |          |                 |                     |
-|               |            | Octubre      | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Septiembre   | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Agosto       | 6.600,00 |                 |  CyP Multiservicios |
-|               |            | Julio        | 6.600,00 |                 |  CyP Multiservicios |
+|               |            | Octubre      | 6.600,00 |   72.600,00     |  CyP Multiservicios |
+|               |            | Septiembre   | 6.600,00 |   66.000,00     |  CyP Multiservicios |
+|  01/09/2025   |   9029571  | Agosto       | 6.600,00 |   59.400,00     |  CyP Multiservicios |
+|  01/08/2025   |   9029570  | Julio        | 6.600,00 |   52.800,00     |  CyP Multiservicios |
 |  01/07/2025   |   9029569  | Junio        | 6.600,00 |   46.200,00     |  CyP Multiservicios |
 |  31/05/2025   |   9029567  | Mayo         | 6.600,00 |   39.600,00     |  CyP Multiservicios |
 |  30/04/2025   |   9029566  | Abril        | 6.600,00 |   33.000,00     |  CyP Multiservicios |
@@ -22,9 +22,9 @@
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |    342,00  |      911,00   |
-|Compra de tarjetas de Entel                      |     44,00  |      568,00   |
-|Compra de caldera eléctrica y transporte         |    190,00  |      524,00   |
+|Compra de bidones de agua                        |    436,00  |      911,00   |
+|Compra de tarjetas de Entel                      |     66,00  |      591,00   |
+|Compra de caldera eléctrica y transporte         |    190,00  |      525,00   |
 |Compra de papel higiénico, detergente, escoba y basurero y transporte |    335,00  |   335,00 |
 
 
