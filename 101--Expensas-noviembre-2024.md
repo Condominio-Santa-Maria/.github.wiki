@@ -33,10 +33,26 @@ Pago por el arreglo de la pared de su dormitorio
 ![image](https://github.com/user-attachments/assets/9b9d9bdc-ebd1-4ef6-841c-d18165769a1f)
 ![image](https://github.com/user-attachments/assets/048c5cac-0e6a-4b7a-9a94-95813023b925)
 
-
-
 ## Estado económico
 ### Pago de expensas
+
+#### Gestión 2026
+
+| Fecha       | Mes       | Monto Pagado |N° de Recibo |
+|-------------|-----------|--------------|-------------|
+|             | Diciembre |    Bs.   0,00|             |
+|             | Noviembre |    Bs.   0,00|             |
+|             | Octubre   |    Bs.   0,00|             |
+|             | Septiembre|    Bs.   0,00|             |
+|             | Agosto    |    Bs.   0,00|             |
+|             | Julio     |    Bs.   0,00|             |
+|             | Junio     |    Bs.   0,00|             |
+|             | Mayo      |    Bs.   0,00|             |
+|             | Abril     |    Bs.   0,00|             |
+|             | Marzo     |    Bs.   0,00|             |
+|             | Febrero   |    Bs.   0,00|             |
+|             | Enero     |    Bs.   0,00|             |
+
 
 #### Gestión 2025
 
