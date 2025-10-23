@@ -1,10 +1,28 @@
+## Gestión 2026
+## Salario administrativo 
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
+|---------------|------------|--------------|----------|-----------------|
+|               |            | Noviembre    |          |                 |
+|               |            | Octubre      |          |                 |
+|               |            | Septiembre   |          |                 |
+|               |            | Agosto       |          |                 |
+|               |            | Julio        |          |                 |
+|               |            | Junio        |          |                 |
+|               |            | Mayo         |          |                 |
+|               |            | Abril        |          |                 |
+|               |            | Marzo        |          |                 |
+|               |            | Febrero      |          |                 |
+|               |            | Enero        |          |                 |
+|               |            | Diciembre/25 |          |                 |
+
 ## Gestión 2025
 ## Salario administrativo 
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
 |---------------|------------|--------------|----------|-----------------|
-|               |            | Noviembre    | 3.341,80 |    39.306,10    |
-|               |            | Octubre      | 3.341,80 |    35.964,30    |
+|               |            | Noviembre    | 3.341,80 |                 |
+|               |            | Octubre      | 3.341,80 |                 |
 | 01/10/2025    |    557     | Septiembre   | 3.341,80 |    32.622,50    |
 | 01/09/2025    |    548     | Agosto       | 3.341,80 |    29.280,70    |
 | 04/08/2025    |    543     | Julio        | 3.341,80 |    25.938,90    |
