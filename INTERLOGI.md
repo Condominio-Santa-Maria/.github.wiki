@@ -52,7 +52,7 @@
 Reparaciones, mantenimiento de elevadores
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
-|  16/10/2025    |    560     | Octubre   |    300,00 |   18.292,21     | Compra de 2 contactos y puentes de enclavamiento PB y piso 8|
+|  16/10/2025    |    560     | Octubre   |    300,00 |   18.292,21     | Compra de 2 contactos y puentes de enclavamiento PB A y PB B|
 |  03/09/2025    |    549     | Septiembre|  1.400,00 |   17.992,21     | Compra de dos botoneras, para el piso 8|
 |  31/07/2025    |    533     |  Julio    |     10,00 |   16.592,21     | Transporte por compra de luces para los elevadores|
 |  31/07/2025    |   528485   |  Julio    |     47,30 |   16.582,21     | Compra de luces para los elevadores|
