@@ -19,6 +19,7 @@ Duración del contrato hasta el 31 de octubre del 2027
 |               |            | Diciembre/25 | 7.250,00 |                 |  CyP Multiservicios |
 
 * Gastos portería
+
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
 |Compra de bidones de agua                        |            |               |
