@@ -1,5 +1,30 @@
 ## Propietario Santos Cárdenas
    Celular 75609914
+Duración del contrato hasta el 31 de octubre del 2027
+## Gestión 2026
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
+|---------------|------------|--------------|----------|-----------------|---------------------|
+|               |            | Noviembre    | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Octubre      | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Septiembre   | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Agosto       | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Julio        | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Junio        | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Mayo         | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Abril        | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Marzo        | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Febrero      | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Enero        | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Diciembre/25 | 7.250,00 |                 |  CyP Multiservicios |
+
+* Gastos portería
+|                    Detalle                      |  Monto     | Total gastado |
+|-------------------------------------------------|------------|---------------| 
+|Compra de bidones de agua                        |            |               |
+|Compra de tarjetas de Entel                      |            |               |
+|Compra de papel higiénico y otros                |            |               |
+
 
 ## Gestión 2025
 
@@ -139,11 +164,11 @@ Santos Cárdenas solicito un préstamo de 2000 bs para sacar la licencia de func
 | Tijera podadora mango de madera Truper|    1    |   0,00   |
 
 * Contrato
-![image](https://github.com/user-attachments/assets/9fe509b7-c547-41c0-9822-91f1659ee24b)
-![image](https://github.com/user-attachments/assets/4f2e1ec6-1891-48e2-93d0-d2705247716d)
-![image](https://github.com/user-attachments/assets/b2d086e0-949e-4783-af5c-05186ed205c4)
-![image](https://github.com/user-attachments/assets/2be58e95-6494-4bb0-82bb-424a687bfc9b)
-![image](https://github.com/user-attachments/assets/bc8738f9-6705-41df-8fd7-a0428e50ed2c)
+<img width="512" height="683" alt="image" src="https://github.com/user-attachments/assets/a8c06abb-2271-4d03-9aa2-fcb3e108091f" />
+<img width="517" height="669" alt="image" src="https://github.com/user-attachments/assets/1001da8b-cf1b-45e1-a4a0-41a76c8328cf" />
+<img width="512" height="745" alt="image" src="https://github.com/user-attachments/assets/a5c345af-89c0-45df-b524-6895faac0cd0" />
+<img width="512" height="748" alt="image" src="https://github.com/user-attachments/assets/f9eb5127-893b-4394-8049-77d65f83f340" />
+
 
 
 
