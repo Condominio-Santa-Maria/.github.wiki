@@ -14,8 +14,8 @@ Se presentó un comprador para el departamento 1002, de Zunner Valverde con la s
 <img width="512" height="728" alt="image" src="https://github.com/user-attachments/assets/bfff991b-9def-442c-b8da-e29bdcde7607" />
 
 <img width="502" height="698" alt="image" src="https://github.com/user-attachments/assets/2d40ee0f-6911-43e6-9472-6706790263e1" />
+<img width="502" height="679" alt="image" src="https://github.com/user-attachments/assets/9f18f5e4-92b9-4c7a-b31f-efc8ea38de72" />
 
-![BMS solicitud de pago2](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/a73d4b5e-511c-4d52-bac7-11eeea2f8dba)
 
 - Departamento en remate por el banco mercantil 
 
