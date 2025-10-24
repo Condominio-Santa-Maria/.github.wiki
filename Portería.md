@@ -30,9 +30,9 @@ Duración del contrato hasta el 31 de octubre del 2027
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
-|               |            | Noviembre    |          |                 |                     |
+|               |            | Noviembre    | 7.250,00 |   79.850,00     |  CyP Multiservicios |
 |               |            | Octubre      | 6.600,00 |   72.600,00     |  CyP Multiservicios |
-|               |            | Septiembre   | 6.600,00 |   66.000,00     |  CyP Multiservicios |
+|  01/10/2025   |   9029572  | Septiembre   | 6.600,00 |   66.000,00     |  CyP Multiservicios |
 |  01/09/2025   |   9029571  | Agosto       | 6.600,00 |   59.400,00     |  CyP Multiservicios |
 |  01/08/2025   |   9029570  | Julio        | 6.600,00 |   52.800,00     |  CyP Multiservicios |
 |  01/07/2025   |   9029569  | Junio        | 6.600,00 |   46.200,00     |  CyP Multiservicios |
