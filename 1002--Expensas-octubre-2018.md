@@ -8,6 +8,11 @@
 - ***Baulera: 
 - ***Mascotas: s/m
 ## Incidencias
+Se presentó un comprador para el departamento 1002, de Zunner Valverde con la siguiente propuesta, por ley no se puede cobrar más de dos años de deuda, no quedo otra solución que aceptar
+
+<img width="512" height="681" alt="image" src="https://github.com/user-attachments/assets/e66291ba-a1a1-4eb8-a237-4cbe1a4a5680" />
+<img width="512" height="728" alt="image" src="https://github.com/user-attachments/assets/bfff991b-9def-442c-b8da-e29bdcde7607" />
+
 ![BMS solicitud de pago](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/114638d9-fa7b-46f4-bc85-5a78f6b7a456)
 ![BMS solicitud de pago2](https://github.com/Condominio-Santa-Maria/.github/assets/141468794/a73d4b5e-511c-4d52-bac7-11eeea2f8dba)
 
