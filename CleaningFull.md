@@ -1,12 +1,30 @@
 ## Propietaria Alejandra Rodriguez
    Celular 68842175
+   Duración del contrato hasta el 1° de noviembre del 2027
+
+## Gestión 2026
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
+|---------------|------------|--------------|----------|-----------------|----------------------|
+|               |            | Noviembre    | 2.600,00 |                 | Cleaning Full        |
+|               |            | Octubre      | 2.600,00 |                 | Cleaning Full        |
+|               |            | Septiembre   | 2.600,00 |                 | Cleaning Full        |
+|               |            | Agosto       | 2.600,00 |                 | Cleaning Full        |
+|               |            | Julio        | 2.600,00 |                 | Cleaning Full        |
+|               |            | Junio        | 2.600,00 |                 | Cleaning Full        |
+|               |            | Mayo         | 2.600,00 |                 | Cleaning Full        |
+|               |            | Abril        | 2.600,00 |                 | Cleaning Full        |
+|               |            | Marzo        | 2.600,00 |                 | Cleaning Full        |
+|               |            | Febrero      | 2.600,00 |                 | Cleaning Full        |
+|               |            | Enero        | 2.600,00 |                 | Cleaning Full        |
+|               |            | Diciembre/25 | 2.600,00 |                 | Cleaning Full        |
 
 ## Gestión 2025
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
-|               |            | Noviembre    |          |                 |                      |
-|               |            | Octubre      | 2.600,00 |                 |                      |
+|               |            | Noviembre    | 2.600,00 |                 | Cleaning Full        |
+|               |            | Octubre      | 2.600,00 |                 | Cleaning Full        |
 | 01/10/2025    |    60      | Septiembre   | 2.600,00 | 26.000,00       | Cleaning Full        |
 | 01/09/2025    |    57      | Agosto       | 2.600,00 | 23.400,00       | Cleaning Full        |
 | 01/08/2025    |    58      | Julio        | 2.600,00 | 20.800,00       | Cleaning Full        |
