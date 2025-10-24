@@ -96,7 +96,11 @@ Compras de material de limpieza
 | 04/01/2023    | 4311       | Enero        |   310,75 |      310,75     |
 
 *Contrato
+
 <img width="512" height="721" alt="image" src="https://github.com/user-attachments/assets/fee90351-b53d-48ac-992e-ec34b465f2dc" />
+<img width="512" height="673" alt="image" src="https://github.com/user-attachments/assets/8c2eacef-5db1-41df-a274-4deeeb64d92d" />
+<img width="516" height="669" alt="image" src="https://github.com/user-attachments/assets/69423eb2-87ef-423a-ab23-b15754885321" />
+
 
 
 
