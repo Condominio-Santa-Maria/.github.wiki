@@ -1,5 +1,6 @@
 ## Propietario Santos Cárdenas
    Celular 75609914
+
 Duración del contrato hasta el 31 de octubre del 2027
 ## Gestión 2026
 
