@@ -17,10 +17,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2025     |28.950,00 |  82.750,00  |
+|Gestión 2025     |28.550,00 |  52.750,00  |
 |Gestión 2024     |15.600,00 | 
-|Gestión 2023     | 7.100,00 |
-|Gestión 2022     |31.500,00 |
+|Gestión 2023     | 8.600,00 |
 
 
 ## Recaudado
@@ -28,22 +27,22 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |  175.582,00   |
+|Gestión 2025     |  247.397,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
 
 > Total recaudado de la cuota extraordinaria
 
-|Detalle                                     |Monto          |
-|--------------------------------------------|---------------|
-|Saldo a la fecha de las cuotas recaudadas   |        0,00   |
-|Faltan cancelar 5 cuotas extraordinarias    |   22.500,00   |
-|Total recaudado a la fecha                  |  145.850,00   |
-|Pagos realizados                            |               |
-|Primera Fase Refacción fachada              |(-)63.732,50   |
-|Segunda Fase compra de pintura              |(-)41.531,90   |
-|Segunda Fase pintado de la fachada          |(-)53.632,30   |
+|Detalle                                                     |  Monto        |
+|------------------------------------------------------------|---------------|
+|Saldo a la fecha de las cuotas recaudadas                   |        0,00   |
+|Faltan cancelar 6 (departamentos) cuotas extraordinarias    |   17.950,00   |
+|Total recaudado a la fecha                                  |  150.050,00   |
+|Pagos realizados                                            |               |
+|Primera Fase Refacción fachada                              |(-)63.732,50   |
+|Segunda Fase compra de pintura                              |(-)41.531,90   |
+|Segunda Fase pintado de la fachada                          |(-)53.632,30   |
 
 
 
@@ -52,17 +51,17 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*245.113,01*|
-|[SAGUAPAC](SAGUAPAC)             |  28.379,80 |
-|CRE                              |   9.615,00 |
-|Internet                         |   1.001,00 |
-|Portería                         |  47.111,00 |
-|Interlogi                        |  25.191,65 |
-|Limpieza                         |  18.200,00 |
-|Administración                   |  24.105,60 |
-|Mantenimiento de la piscina      |   5.289,36 |
-|Mantenimiento de jardinería      |     240,00 |
-|Mantenimiento edificio           |   9.975,42 |
+|    **TOTAL**                    |*320.017,82*|
+|[SAGUAPAC](SAGUAPAC)             |  37.708,40 |
+|CRE                              |  13.239,00 |
+|Internet                         |   1.287,00 |
+|Portería                         |  67.068,00 |
+|Interlogi                        |  30.838.21 |
+|Limpieza                         |  26.000,00 |
+|Administración                   |  34.614,00 |
+|Mantenimiento de la piscina      |   7.089,36 |
+|Mantenimiento de jardinería      |     270,00 |
+|Mantenimiento edificio           |  25.899,47 |
 |Arreglo de la fachada y pintado  |  67.672,09 |
 |Depósitos por error              |   8.332,29 |
 
@@ -71,22 +70,22 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 21.285,61 |
-|Saldo en efectivo        |    176,64 |
-|Expensas mes actual      | 19.350,00 |
-|Cuota extraordinaria     |      0,00 |
-|Otros                    |    812,00 | 
-|Total recaudado          | 41.624,25 |
-|Egresos                  | 29.227,30 | 
-|Saldo disponible         | 12.396,25 | 
+|Saldo mes anterior       | 15.033,16 |
+|Saldo en efectivo        |    139,30 |
+|Expensas mes actual      | 23.450,00 |
+|Cuota extraordinaria     |  4.200,00 |
+|Otros                    |    441,00 | 
+|Total recaudado          | 43.263,46 |
+|Egresos                  | 22.742,21 | 
+|Saldo disponible         | 20.521,25 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Julio/25  | 11.880,56 |
-|Saldo en efectivo        |    516,59 |
-|    **TOTAL**            | **12.396.25**  |
+|Saldo en banco Septiembre/25| 20.465,45 |
+|Saldo en efectivo        |    55,80 |
+|    **TOTAL**            | **20.521,25**  |
 _________________________________________________________________________
 
 
