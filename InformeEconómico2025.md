@@ -6,8 +6,8 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [24062,19400, 36950, 21650, 31870, 22800, 22520, 23230, 21645, 23450, 0, 0, 0]
-    line [24062,19400, 36950, 21650, 31870, 22800, 22520, 23230, 21645, 23450, 0, 0]
+    bar [24062,19400, 36950, 21650, 31870, 22800, 22520, 23230, 21645, 25100, 0, 0]
+    line [24062,19400, 36950, 21650, 31870, 22800, 22520, 23230, 21645,25100, 0, 0]
 
 ```
 
@@ -17,7 +17,7 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2025     |28.550,00 |  52.750,00  |
+|Gestión 2025     |28.050,00 |  52.550,00  |
 |Gestión 2024     |15.600,00 | 
 |Gestión 2023     | 8.600,00 |
 
@@ -27,7 +27,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |  247.397,00   |
+|Gestión 2025     |  249.047,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
@@ -51,17 +51,17 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*320.017,82*|
-|[SAGUAPAC](SAGUAPAC)             |  37.708,40 |
+|    **TOTAL**                    |*326.503,12*|
+|[SAGUAPAC](SAGUAPAC)             |  43.077,70 |
 |CRE                              |  13.239,00 |
 |Internet                         |   1.287,00 |
-|Portería                         |  67.068,00 |
+|Portería                         |  67.074,00 |
 |Interlogi                        |  30.838.21 |
 |Limpieza                         |  26.000,00 |
 |Administración                   |  34.614,00 |
 |Mantenimiento de la piscina      |   7.089,36 |
 |Mantenimiento de jardinería      |     270,00 |
-|Mantenimiento edificio           |  25.899,47 |
+|Mantenimiento edificio           |  27.009,47 |
 |Arreglo de la fachada y pintado  |  67.672,09 |
 |Depósitos por error              |   8.332,29 |
 
@@ -71,21 +71,20 @@ xychart-beta
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
 |Saldo mes anterior       | 15.033,16 |
-|Saldo en efectivo        |    139,30 |
-|Expensas mes actual      | 23.450,00 |
-|Cuota extraordinaria     |  4.200,00 |
-|Otros                    |    441,00 | 
-|Total recaudado          | 43.263,46 |
-|Egresos                  | 22.742,21 | 
-|Saldo disponible         | 20.521,25 | 
+|Saldo en efectivo        |     79,15 |
+|Expensas mes actual      | 25.100,00 |
+|Otros                    |  4.641,00 | 
+|Total recaudado          | 44.853,31 |
+|Egresos                  | 29.211,51 | 
+|Saldo disponible         | 15.646,15 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco Septiembre/25| 20.465,45 |
-|Saldo en efectivo        |    55,80 |
-|    **TOTAL**            | **20.521,25**  |
+|Saldo en banco octubre/25| 15.646,15 |
+|Saldo en efectivo        |     -4.35 |
+|    **TOTAL**            | **15.641,80**  |
 _________________________________________________________________________
 
 
