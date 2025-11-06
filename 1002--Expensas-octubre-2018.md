@@ -9,6 +9,7 @@
 - ***Mascotas: s/m
 ## Incidencias
 <img width="524" height="279" alt="image" src="https://github.com/user-attachments/assets/c86f1ba1-a793-40f4-9908-bd94ec0e4f12" />
+<img width="293" height="465" alt="image" src="https://github.com/user-attachments/assets/e5315611-e310-4a1f-bd9f-08513384a798" />
 
 Se presentó un comprador para el departamento 1002, de Zunner Valverde con la siguiente propuesta, por ley no se puede cobrar más de dos años de deuda, no quedo otra solución que aceptar
 
