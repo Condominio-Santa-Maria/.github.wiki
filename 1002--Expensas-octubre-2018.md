@@ -8,6 +8,7 @@
 - ***Baulera: 
 - ***Mascotas: s/m
 ## Incidencias
+<img width="441" height="266" alt="image" src="https://github.com/user-attachments/assets/bdcd94e7-ae89-48e8-950b-d42cbadb52d6" />
 <img width="524" height="279" alt="image" src="https://github.com/user-attachments/assets/c86f1ba1-a793-40f4-9908-bd94ec0e4f12" />
 <img width="293" height="465" alt="image" src="https://github.com/user-attachments/assets/e5315611-e310-4a1f-bd9f-08513384a798" />
 
