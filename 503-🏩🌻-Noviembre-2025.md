@@ -36,7 +36,7 @@
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.       |             |
-|             | Noviembre |    Bs.       |             |
+| 05/11/2025  | Noviembre |    Bs. 500,00|  1324       |
 | 05/10/2025  | Octubre   |    Bs. 500,00|  1285       |
 | 05/09/2025  | Septiembre|    Bs. 500,00|  1248       |
 | 05/08/2025  | Agosto    |    Bs. 500,00|  1208       |
