@@ -106,20 +106,20 @@ Solicite doblar el horario el día lunes 3 de junio y así no asistir al condomi
 ## Gestión 2023
 ## Salario administrativo 
 
-| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
-|---------------|------------|--------------|----------|-----------------|
-| 01/12/2023    | 249        | Noviembre    | 3.090,00 | 36.990,00       |
-| 01/11/2023    | 234        | Octubre      | 3.090,00 | 33.900,00       |
-| 02/10/2023    | 212        | Septiembre   | 3.090,00 | 30.810,00       |
-| 01/09/2023    | 194        | Agosto       | 3.090,00 | 27.720,00       |
-| 03/08/2023    | 188        | Julio        | 3.090,00 | 24.630,00       |
-| 01/07/2023    | 173        | Junio        | 3.090,00 | 21.540,00       |
-| 01/06/2023    | 164        | Mayo         | 3.090,00 | 18.450,00       |
-| 17/05/2023    | 153        | Abril        | 3.360,00 | 15.360,00       |
-| 03/04/2023    | 138        | Marzo        | 3.000,00 | 12.000,00       |
-| 02/03/2023    | 127        | Febrero      | 3.000,00 |  9.000,00       |
-| 01/02/2023    | 121        | Enero        | 3.000,00 |  6.000,00       |
-| 03/01/2023    | 105        | Diciembre/22 | 3.000,00 |  3.000,00       |
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
+|---------------|------------|--------------|----------|-----------------|------------------|
+| 01/12/2023    | 249        | Noviembre    | 3.090,00 | 36.990,00       |Irene Portocarrero|
+| 01/11/2023    | 234        | Octubre      | 3.090,00 | 33.900,00       |Irene Portocarrero|
+| 02/10/2023    | 212        | Septiembre   | 3.090,00 | 30.810,00       |Irene Portocarrero|
+| 01/09/2023    | 194        | Agosto       | 3.090,00 | 27.720,00       |Irene Portocarrero|
+| 03/08/2023    | 188        | Julio        | 3.090,00 | 24.630,00       |Irene Portocarrero|
+| 01/07/2023    | 173        | Junio        | 3.090,00 | 21.540,00       |Irene Portocarrero|
+| 01/06/2023    | 164        | Mayo         | 3.090,00 | 18.450,00       |Irene Portocarrero|
+| 17/05/2023    | 153        | Abril        | 3.360,00 | 15.360,00       |Irene Portocarrero|
+| 03/04/2023    | 138        | Marzo        | 3.000,00 | 12.000,00       |Irene Portocarrero|
+| 02/03/2023    | 127        | Febrero      | 3.000,00 |  9.000,00       |Irene Portocarrero|
+| 01/02/2023    | 121        | Enero        | 3.000,00 |  6.000,00       |Irene Portocarrero|
+| 03/01/2023    | 105        | Diciembre/22 | 3.000,00 |  3.000,00       |Irene Portocarrero|
 
 ## Gastos administrativos
 
