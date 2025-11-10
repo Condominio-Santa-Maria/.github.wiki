@@ -1,38 +1,38 @@
 ## Gestión 2026
 ## Salario administrativo 
 
-| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
-|---------------|------------|--------------|----------|-----------------|
-|               |            | Noviembre    |          |                 |
-|               |            | Octubre      |          |                 |
-|               |            | Septiembre   |          |                 |
-|               |            | Agosto       |          |                 |
-|               |            | Julio        |          |                 |
-|               |            | Junio        |          |                 |
-|               |            | Mayo         |          |                 |
-|               |            | Abril        |          |                 |
-|               |            | Marzo        |          |                 |
-|               |            | Febrero      |          |                 |
-|               |            | Enero        |          |                 |
-|               |            | Diciembre/25 |          |                 |
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
+|---------------|------------|--------------|----------|-----------------|------------------|
+|               |            | Noviembre    |          |                 |                  |
+|               |            | Octubre      |          |                 |                  |
+|               |            | Septiembre   |          |                 |                  |
+|               |            | Agosto       |          |                 |                  |
+|               |            | Julio        |          |                 |                  |
+|               |            | Junio        |          |                 |                  |
+|               |            | Mayo         |          |                 |                  |
+|               |            | Abril        |          |                 |                  |
+|               |            | Marzo        |          |                 |                  |
+|               |            | Febrero      |          |                 |                  |
+|               |            | Enero        |          |                 |                  |
+|               |            | Diciembre/25 |          |                 |                  |
 
 ## Gestión 2025
 ## Salario administrativo 
 
-| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
-|---------------|------------|--------------|----------|-----------------|
-|               |            | Noviembre    | 3.341,80 |                 |
-|               |            | Octubre      | 3.341,80 |                 |
-| 01/10/2025    |    557     | Septiembre   | 3.341,80 |    32.622,50    |
-| 01/09/2025    |    548     | Agosto       | 3.341,80 |    29.280,70    |
-| 04/08/2025    |    543     | Julio        | 3.341,80 |    25.938,90    |
-| 01/07/2025    |    532     | Junio        | 3.341,80 |    22.597,10    |
-| 31/05/2025    |    516     | Mayo         | 3.341,80 |    19.255,30    |
-| 30/04/2025    |    507     | Abril        | 3.182,70 |    15.913,50    |
-| 01/04/2025    |    501     | Marzo        | 3.182,70 |    12.730,80    |
-| 01/03/2025    |    443     | Febrero      | 3.182,70 |     9.548,10    |
-| 03/02/2025    |    432     | Enero        | 3.182,70 |     6.365,40    |
-| 02/01/2025    |    417     | Diciembre/24 | 3.182,70 |     3.182,70    |
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
+|---------------|------------|--------------|----------|-----------------|------------------|
+|               |            | Noviembre    | 3.341,80 |                 |Irene Portocarrero|
+|               |            | Octubre      | 3.341,80 |                 |Irene Portocarrero|
+| 01/10/2025    |    557     | Septiembre   | 3.341,80 |    32.622,50    |Irene Portocarrero|
+| 01/09/2025    |    548     | Agosto       | 3.341,80 |    29.280,70    |Irene Portocarrero|
+| 04/08/2025    |    543     | Julio        | 3.341,80 |    25.938,90    |Irene Portocarrero|
+| 01/07/2025    |    532     | Junio        | 3.341,80 |    22.597,10    |Irene Portocarrero|
+| 31/05/2025    |    516     | Mayo         | 3.341,80 |    19.255,30    |Irene Portocarrero|
+| 30/04/2025    |    507     | Abril        | 3.182,70 |    15.913,50    |Irene Portocarrero|
+| 01/04/2025    |    501     | Marzo        | 3.182,70 |    12.730,80    |Irene Portocarrero|
+| 01/03/2025    |    443     | Febrero      | 3.182,70 |     9.548,10    |Irene Portocarrero|
+| 03/02/2025    |    432     | Enero        | 3.182,70 |     6.365,40    |Irene Portocarrero|
+| 02/01/2025    |    417     | Diciembre/24 | 3.182,70 |     3.182,70    |Irene Portocarrero|
 
 Solicitudes
 Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la refacción esta cerca de la administración y hay que trabajar a puerta cerrada y no se puede trabajar sin ventilación en esa oficia de administración.
@@ -70,20 +70,20 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 ## Gestión 2024
 ## Salario administrativo 
 
-| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |
-|---------------|------------|--------------|----------|-----------------|
-| 02/12/2024    |    401     | Noviembre    | 3.182,70 | 37.728,90       |
-| 01/11/2024    |    393     | Octubre      | 3.182,70 | 34.546,20       |
-| 01/10/2024    |    378     | Septiembre   | 3.182,70 | 31.363,50       |
-| 02/09/2024    |    368     | Agosto       | 3.182,70 | 28.180,80       |
-| 01/08/2024    |    356     | Julio        | 3.182,70 | 24.998,10       |
-| 01/07/2024    |    344     | Junio        | 3.182,70 | 21.815,40       |
-| 01/06/2024    |    331     | Mayo         | 3.182,70 | 18.632,70       |
-| 02/05/2024    |    322     | Abril        | 3.090,00 | 15.450,00       |
-| 01/04/2024    |    310     | Marzo        | 3.090,00 | 12.360,00       |
-| 01/03/2024    |    295     | Febrero      | 3.090,00 |  9.720,00       |
-| 02/02/2024    |    278     | Enero        | 3.090,00 |  6.180,00       |
-| 03/01/2024    |    264     | Diciembre/23 | 3.090,00 |  3.090,00       |
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
+|---------------|------------|--------------|----------|-----------------|------------------|
+| 02/12/2024    |    401     | Noviembre    | 3.182,70 | 37.728,90       |Irene Portocarrero|
+| 01/11/2024    |    393     | Octubre      | 3.182,70 | 34.546,20       |Irene Portocarrero|
+| 01/10/2024    |    378     | Septiembre   | 3.182,70 | 31.363,50       |Irene Portocarrero|
+| 02/09/2024    |    368     | Agosto       | 3.182,70 | 28.180,80       |Irene Portocarrero|
+| 01/08/2024    |    356     | Julio        | 3.182,70 | 24.998,10       |Irene Portocarrero|
+| 01/07/2024    |    344     | Junio        | 3.182,70 | 21.815,40       |Irene Portocarrero|
+| 01/06/2024    |    331     | Mayo         | 3.182,70 | 18.632,70       |Irene Portocarrero|
+| 02/05/2024    |    322     | Abril        | 3.090,00 | 15.450,00       |Irene Portocarrero|
+| 01/04/2024    |    310     | Marzo        | 3.090,00 | 12.360,00       |Irene Portocarrero|
+| 01/03/2024    |    295     | Febrero      | 3.090,00 |  9.720,00       |Irene Portocarrero|
+| 02/02/2024    |    278     | Enero        | 3.090,00 |  6.180,00       |Irene Portocarrero|
+| 03/01/2024    |    264     | Diciembre/23 | 3.090,00 |  3.090,00       |Irene Portocarrero|
 
 Solicitudes
 
