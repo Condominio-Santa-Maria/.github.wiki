@@ -52,7 +52,7 @@ xychart-beta
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
 |    **TOTAL**                    |*326.503,12*|
-|[SAGUAPAC](SAGUAPAC)             |  43.077,70 |
+|[SAGUAPAC](SAGUAPAC)             |  53.066,43 |
 |CRE                              |  13.239,00 |
 |Internet                         |   1.287,00 |
 |Portería                         |  67.074,00 |
