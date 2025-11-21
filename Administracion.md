@@ -22,7 +22,7 @@
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
 |---------------|------------|--------------|----------|-----------------|------------------|
 |               |            | Noviembre    | 3.341,80 |                 |Irene Portocarrero|
-|               |            | Octubre      | 3.341,80 |                 |Irene Portocarrero|
+| 01/11/2025    |    564     | Octubre      | 3.341,80 |    35.964,30    |Irene Portocarrero|
 | 01/10/2025    |    557     | Septiembre   | 3.341,80 |    32.622,50    |Irene Portocarrero|
 | 01/09/2025    |    548     | Agosto       | 3.341,80 |    29.280,70    |Irene Portocarrero|
 | 04/08/2025    |    543     | Julio        | 3.341,80 |    25.938,90    |Irene Portocarrero|
