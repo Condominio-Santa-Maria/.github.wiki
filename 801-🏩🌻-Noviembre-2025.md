@@ -39,7 +39,7 @@ Se arregló toda la humedad
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.       |             |
-|             | Noviembre |    Bs.       |             |
+| 03/12/2025  | Noviembre |    Bs. 500,00|   1353      |
 | 29/09/2025  | Octubre   |    Bs. 500,00|   1265      |
 | 29/09/2025  | Septiembre|    Bs. 500,00|   1264      |
 | 20/08/2025  | Agosto    |    Bs. 500,00|   1224      |
