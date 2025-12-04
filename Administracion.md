@@ -21,7 +21,7 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
 |---------------|------------|--------------|----------|-----------------|------------------|
-|               |            | Noviembre    | 3.341,80 |                 |Irene Portocarrero|
+| 02/12/2025    |    570     | Noviembre    | 3.341,80 |    39.306,10    |Irene Portocarrero|
 | 01/11/2025    |    564     | Octubre      | 3.341,80 |    35.964,30    |Irene Portocarrero|
 | 01/10/2025    |    557     | Septiembre   | 3.341,80 |    32.622,50    |Irene Portocarrero|
 | 01/09/2025    |    548     | Agosto       | 3.341,80 |    29.280,70    |Irene Portocarrero|
@@ -61,6 +61,7 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 ## Vacaciones
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
 |---------|-------------------|------------------|------------------|
+|  2024   | 2 días solicitados|  5 al 6/12/2025  |       7          |
 |  2024   | 1 día solicitado  |      20/11/2025  |       9          |
 |  2024   | 4 días solicitados|  5 al 8/03/2025  |      10          |
 |  2024   | 1 día solicitado  |      24/01/2025  |      14          |
