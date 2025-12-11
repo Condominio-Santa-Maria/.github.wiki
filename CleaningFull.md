@@ -23,8 +23,8 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
-|               |            | Noviembre    | 2.600,00 |                 | Cleaning Full        |
-|               |            | Octubre      | 2.600,00 |                 | Cleaning Full        |
+| 02/12/2025    |    62      | Noviembre    | 2.600,00 | 31.200,00       | Cleaning Full        |
+| 01/11/2025    |    61      | Octubre      | 2.600,00 | 28.600,00       | Cleaning Full        |
 | 01/10/2025    |    60      | Septiembre   | 2.600,00 | 26.000,00       | Cleaning Full        |
 | 01/09/2025    |    57      | Agosto       | 2.600,00 | 23.400,00       | Cleaning Full        |
 | 01/08/2025    |    58      | Julio        | 2.600,00 | 20.800,00       | Cleaning Full        |
