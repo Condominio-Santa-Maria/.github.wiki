@@ -5,12 +5,29 @@
    Celular: 73154868
 
 ** El 5 de diciembre del 2022 se cambió la bomba de la piscina, y en el transcurso del 2023 se compró todos los implementos nuevos para su mantenimiento y se le hizo los arreglos de filtración, elevación de la bomba y conección eléctrica 
+## Gestión 2026
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|               |            | Noviembre   |   600,00  |                 |
+|               |            | Octubre     |   600,00  |   6.600,00      |
+|               |            | Septiembre  |   600,00  |   6.000,00      |  
+|               |            | Agosto      |   600,00  |   5.400,00      |
+|               |            | Julio       |   600,00  |   4.800,00      |
+|               |            | Junio       |   600,00  |   4.200,00      |
+|               |            | Mayo        |   600,00  |   3.600,00      |
+|               |            | Abril       |   600,00  |   3.000,00      |
+|               |            | Marzo       |   600,00  |   2.400,00      |
+|               |            | Febrero     |   600,00  |   1.800,00      |
+|               |            | Enero       |   600,00  |   1.200,00      |
+|               |            | Diciembre/25|   600,00  |     600,00      |
+
 
 ## Gestión 2025
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
-|               |            | Noviembre   |   600,00  |                 |
+|  02/12/2025   |   6677     | Noviembre   |   600,00  |   7.200,00      |
 |  01/11/2025   |   6676     | Octubre     |   600,00  |   6.600,00      |
 |  01/10/2025   |   6673     | Septiembre  |   600,00  |   6.000,00      |  
 |  01/09/2025   |   6662     | Agosto      |   600,00  |   5.400,00      |
@@ -21,7 +38,7 @@
 |  02/04/2025   |   6265     | Marzo       |   600,00  |   2.400,00      |
 |  01/03/2025   |   6657     | Febrero     |   600,00  |   1.800,00      |
 |  03/02/2025   |   6654     | Enero       |   600,00  |   1.200,00      |
-|  02/01/2025   |   6802     | Diciembre/23|   600,00  |     600,00      |
+|  02/01/2025   |   6802     | Diciembre/24|   600,00  |     600,00      |
 
 ## Mantenimiento y repuestos
 
