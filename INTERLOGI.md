@@ -32,7 +32,28 @@
 | Piso 9              | en buen estado     |
 | Piso 10             | en buen estado     |
 
+## Gestión 2025
 
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|               |            | Noviembre   | 1.254,60  |   15.055,20     |
+|               |            | Octubre     | 1.254,60  |   13.800,60     |
+|               |            | Septiembre  | 1.254,60  |   12.546,00     |
+|               |            | Agosto      | 1.254,60  |   11.291,40     |
+|               |            | Julio       | 1.254,60  |   10.036,80     |
+|               |            | Junio       | 1.254,60  |    8.782,20     |
+|               |            | Mayo        | 1.254,60  |    7.527,60     |
+|               |            | Abril       | 1.254,60  |    6.273,00     |
+|               |            | Marzo       | 1.254,60  |    5.018,40     |
+|               |            | Febrero     | 1.254,60  |    3.763,80     |
+|               |            | Enero       | 1.254,60  |    2.509,20     |
+|               |            | Diciembre/25| 1.254,60  |    1.254,60     |
+
+Reparaciones, mantenimiento de elevadores
+
+| Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
+|----------------|------------|-----------|-----------|-----------------|----------------------------|
+|                |            |           |           |                 |                            |
 
 ## Gestión 2025
 
@@ -51,7 +72,9 @@
 | 04/02/2025    |   6932     | Enero       | 1.254,60  |    2.509,20     |
 | 06/01/2025    |   6083     | Diciembre/24| 1.254,60  |    1.254,60     |
 
+
 Reparaciones, mantenimiento de elevadores
+
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |Detalle
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
 |  11/11/2025    |    4912    | Noviembre |  5.332,05 |   23.624,26     | Compra de placa circuito alimentación freno y electroválvulas 3RS00659; P.C falta face+termistor 3RS00659|
@@ -65,7 +88,7 @@ Reparaciones, mantenimiento de elevadores
 |  01/03/2025    |     16     |  Abril    |  1.757,83 |   15.459,45     | Compra de placa base maniobra arca 1 Elevador B, segundo pago|
 |  01/03/2025    |   2474     |  Marzo    |  1.757,83 |   13.701,62     | Compra de placa base maniobra arca 1 Elevador B, segundo pago|
 |  20/02/2025    |    343     |  Febrero  |  5.273,50 |   11.943,79     | Compra de placa base maniobra arca 1 Elevador B, primer pago. Esta compra se la hizo con un plan de pagos de tres cuotas|
-|  14/01/2025    |    246     |  Enero    |  6.670,29 |    6.670,29     | Instalación de barra telescópica elevador A, conjunto Stop+torn barrera telescópica, conjunto barrera fotoeléctrica, instalación de un resorte de seguridad y cambio de ruedas superiores eje concéntrico y eje excéntrico |
+|  14/01/2025    |    246     |  Enero    |  6.670,29 |    6.670,29     | Instalación de barra telescópica elevador A, conjunto Stop+torn barrera telescopica, conjunto barrera fotoeléctrica, instalación de un resorte de seguridad y cambio de ruedas superiores eje concéntrico y eje excéntrico |
 
 
 ## Gestión 2024
