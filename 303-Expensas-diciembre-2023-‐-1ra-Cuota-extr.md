@@ -35,7 +35,7 @@
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|             | Diciembre |    Bs.       |             |
+|  02/01/2025 | Diciembre |    Bs. 650,00|  1385       |
 |  04/12/2025 | Noviembre |    Bs. 650,00|  1356       |
 |  05/11/2025 | Octubre   |    Bs. 650,00|  1318       |
 |  02/10/2025 | Septiembre|    Bs. 650,00|  1275       |
@@ -63,7 +63,7 @@
 |             | Abril     |    Bs.   0,00|             |
 |             | Marzo     |    Bs.   0,00|             |
 |             | Febrero   |    Bs.   0,00|             |
-|             | Enero     |    Bs.   0,00|             |
+| 02/01/2026  | Enero     |    Bs. 200,00| 1385-       |
 
 #### Gestión 2023
 
