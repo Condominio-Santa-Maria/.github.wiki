@@ -50,12 +50,14 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 
 |  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    |   Total   |
 |----------|---------------|------------|-------------------------------------------|----------|-----------|
-|  2025    |  17/05/24     |  512       | Incremento salarial 5% retroactivo G-2025 |    795,50|    795,50 |
-|          |               |            |                                           |          |           |          |          |               |            |                                           |          |           |
-|          |               |            |                                           |          |           |
-|  2024    |  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50|  3.553,50 |
-|  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|  3.090,00 |
-|  2023    |  11/11/23     |  240       | Beneficios sociales G-2022                |  3.090,00|  3.090,00 |
+|  2026    |  05/01/24     |            | Beneficios sociales G-2024                |  3.341,80|  3.341,80 |
+|          |               |            |                                           |          |   |
+|  2025    |  17/05/24     |  512       | Incremento salarial 5% retroactivo G-2025 |    795,50|   |
+|  2024    |  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50|   |
+|          |               |            |                                           |          |   |
+|  2026    |  05/01/24     |            | Beneficios sociales G-2024                |  3.341,80|   |
+|  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|   |
+|  2023    |  11/11/23     |  240       | Beneficios sociales G-2022                |  3.090,00|   |
 
 
 ## Vacaciones
