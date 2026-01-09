@@ -68,15 +68,15 @@ Pago por el arreglo de la pared de su dormitorio
 |             | Mayo      |    Bs.       |             |
 |             | Abril     |    Bs.       |             |
 |             | Marzo     |    Bs.       |             |
-|             | Febrero   |    Bs.       |             |
-|             | Enero     |    Bs.       |             |
+| 16/09/2025  | Febrero   |    Bs. 700,00|    1262     |
+| 16/09/2025  | Enero     |    Bs. 700,00|    1262     |
 
 #### Gestión 2024
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|             | Diciembre |    Bs.   0,00|             |
-| 14/06/2025  | Noviembre |    Bs. 550,00|   1147      |
+| 16/01/2025  | Diciembre |    Bs. 700,00|   1261      |
+| 14/06/2025  | Noviembre |    Bs. 700,00|   1147-1261 |
 | 08/05/2025  | Octubre   |    Bs. 800,00|   1101-1147 |
 | 04/11/24    | Septiembre|    Bs. 700,00|   855       |
 | 10/09/24    | Agosto    |    Bs. 700,00|   789 -792  |
@@ -99,7 +99,7 @@ Pago por el arreglo de la pared de su dormitorio
 | 16/09/23    | Septiembre|    Bs. 650.00| 271         |
 | 04/08/23    | Agosto    |    Bs. 650.00| 226         |
 | 11/07/23    | Julio     |    Bs. 650.00| 194         |
-|03/04/25     | Junio     |    Bs. 800.00| 1051- 1101  |
+|03/04/25     | Junio     |    Bs. 800.00| 1052- 1101  |
 |01/02/25     | Mayo      |    Bs. 800.00| 969 - 1003  |
 |17/12/24     | Abril     |    Bs. 800.00| 916 - 969   |
 |17/12/24     | Marzo     |    Bs. 800.00| 916         |
