@@ -29,4 +29,42 @@ xychart-beta
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
+## Gastos
+> Es el total gastado en la gestión actual
+
+|      Gestión 2025                     |   Monto    |
+|---------------------------------------|------------|
+|    **TOTAL**                          |      *0,00*|
+|[SAGUAPAC](SAGUAPAC)                   |       0,00 |
+|CRE                                    |       0,00 |
+|Internet                               |       0,00 |
+|Administración                         |       0,00 |
+|Portería CyP Multiservicios            |       0,00 |
+|Mantenimiento de limpieza Cleaning Full|       0,00 |
+|Mantenimiento de elevadores Interlogi  |       0,00 |
+|Mantenimiento de la piscina Aquacenter |       0,00 |
+|Mantenimiento de jardinería            |       0,00 |
+|Mantenimiento edificio                 |       0,00 |
+
+* ## Estado actual
+* Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
+
+|Detalle                  |  Monto    |
+|-------------------------|-----------|
+|Saldo mes anterior       |      0,00 |
+|Saldo en efectivo        |      0,00 |
+|Expensas mes actual      |      0,00 |
+|Otros                    |      0,00 | 
+|Total recaudado          |      0,00 |
+|Egresos                  |      0,00 | 
+|Saldo disponible         |      0,00 | 
+
+
+*Saldo en cuenta bancaria
+|Detalle                  |  Monto    |
+|-------------------------|-----------|
+|Saldo en banco           |      0,00 |
+|Saldo en efectivo        |      0,00 |
+|    **TOTAL**            | **      **|
+
 
