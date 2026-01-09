@@ -27,7 +27,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2025     |  249.047,00   |
+|Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
 
@@ -37,8 +37,8 @@ xychart-beta
 |Detalle                                                     |  Monto        |
 |------------------------------------------------------------|---------------|
 |Saldo a la fecha de las cuotas recaudadas                   |        0,00   |
-|Faltan cancelar 6 (departamentos) cuotas extraordinarias    |   17.950,00   |
-|Total recaudado a la fecha                                  |  150.050,00   |
+|Faltan cancelar 3 (departamentos) cuotas extraordinarias    |    8.400,00   |
+|Total recaudado a la fecha                                  |  159.600,00   |
 |Pagos realizados                                            |               |
 |Primera Fase Refacción fachada                              |(-)63.732,50   |
 |Segunda Fase compra de pintura                              |(-)41.531,90   |
@@ -51,17 +51,17 @@ xychart-beta
 
 |Gestión 2025                     |Monto       |
 |---------------------------------|------------|
-|    **TOTAL**                    |*326.503,12*|
-|[SAGUAPAC](SAGUAPAC)             |  53.066,43 |
-|CRE                              |  13.239,00 |
-|Internet                         |   1.287,00 |
-|Portería                         |  67.074,00 |
-|Interlogi                        |  30.838.21 |
-|Limpieza                         |  26.000,00 |
-|Administración                   |  34.614,00 |
-|Mantenimiento de la piscina      |   7.089,36 |
+|    **TOTAL**                    |*389.153,31*|
+|[SAGUAPAC](SAGUAPAC)             |  57.450,54 |
+|CRE                              |  20.259,70 |
+|Internet                         |   1.716,00 |
+|Portería                         |  81.125,50 |
+|Interlogi                        |  38.759,46 |
+|Limpieza                         |  31.200,00 |
+|Administración                   |  44.639,40 |
+|Mantenimiento de la piscina      |   8.289,36 |
 |Mantenimiento de jardinería      |     270,00 |
-|Mantenimiento edificio           |  27.009,47 |
+|Mantenimiento edificio           |  29.438,97 |
 |Arreglo de la fachada y pintado  |  67.672,09 |
 |Depósitos por error              |   8.332,29 |
 
@@ -70,21 +70,21 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 15.033,16 |
-|Saldo en efectivo        |     79,15 |
-|Expensas mes actual      | 25.100,00 |
-|Otros                    |  4.641,00 | 
-|Total recaudado          | 44.853,31 |
-|Egresos                  | 29.211,51 | 
-|Saldo disponible         | 15.646,15 | 
+|Saldo mes anterior       | 16.949,99 |
+|Saldo en efectivo        |     69,19 |
+|Expensas mes actual      | 33.950,00 |
+|Otros                    |  6.100,00 | 
+|Total recaudado          | 57.069,18 |
+|Egresos                  | 24.824,11 | 
+|Saldo disponible         | 32.245,07 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco octubre/25| 15.646,15 |
-|Saldo en efectivo        |     -4.35 |
-|    **TOTAL**            | **15.641,80**  |
+|Saldo en banco octubre/25| 31.955,48 |
+|Saldo en efectivo        |    289,59 |
+|    **TOTAL**            | **32.245,07**|
 _________________________________________________________________________
 
 
