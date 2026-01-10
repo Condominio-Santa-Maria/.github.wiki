@@ -2,22 +2,23 @@
    Celular 75609914
 
 Duración del contrato hasta el 31 de octubre del 2027
+
 ## Gestión 2026
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
 |---------------|------------|--------------|----------|-----------------|---------------------|
-|               |            | Noviembre    | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Octubre      | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Septiembre   | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Agosto       | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Julio        | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Junio        | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Mayo         | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Abril        | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Marzo        | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Febrero      | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Enero        | 7.250,00 |                 |  CyP Multiservicios |
-|               |            | Diciembre/25 | 7.250,00 |                 |  CyP Multiservicios |
+|               |            | Noviembre    | 7.250,00 |     87.000,00   |  CyP Multiservicios |
+|               |            | Octubre      | 7.250,00 |     79.750,00   |  CyP Multiservicios |
+|               |            | Septiembre   | 7.250,00 |     72.500,00   |  CyP Multiservicios |
+|               |            | Agosto       | 7.250,00 |     65.250,00   |  CyP Multiservicios |
+|               |            | Julio        | 7.250,00 |     58.000,00   |  CyP Multiservicios |
+|               |            | Junio        | 7.250,00 |     50.750,00   |  CyP Multiservicios |
+|               |            | Mayo         | 7.250,00 |     43.500,00   |  CyP Multiservicios |
+|               |            | Abril        | 7.250,00 |     36.250,00   |  CyP Multiservicios |
+|               |            | Marzo        | 7.250,00 |     29.000,00   |  CyP Multiservicios |
+|               |            | Febrero      | 7.250,00 |     21.750,00   |  CyP Multiservicios |
+|               |            | Enero        | 7.250,00 |     14.500,00   |  CyP Multiservicios |
+|               |            | Diciembre/25 | 7.250,00 |      7.250,00   |  CyP Multiservicios |
 
 * Gastos portería
 
@@ -27,7 +28,7 @@ Duración del contrato hasta el 31 de octubre del 2027
 |Compra de tarjetas de Entel                      |            |               |
 |Compra de papel higiénico y otros                |            |               |
 
-
+-----------------------------------------------------------------------------------------------
 ## Gestión 2025
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
