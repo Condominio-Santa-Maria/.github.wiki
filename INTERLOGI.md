@@ -47,7 +47,7 @@
 |               |            | Marzo       | 1.254,60  |    5.018,40     |
 |               |            | Febrero     | 1.254,60  |    3.763,80     |
 |               |            | Enero       | 1.254,60  |    2.509,20     |
-|               |            | Diciembre/25| 1.254,60  |    1.254,60     |
+|  03/06/2026   |    6449    | Diciembre/25| 1.254,60  |    1.254,60     |
 
 Reparaciones, mantenimiento de elevadores
 
