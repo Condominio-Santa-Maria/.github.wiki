@@ -14,7 +14,37 @@
 |               |            | Marzo        |          |                 |                  |
 |               |            | Febrero      |          |                 |                  |
 |               |            | Enero        |          |                 |                  |
-|               |            | Diciembre/25 |          |                 |                  |
+|  03/01/2026   |    578     | Diciembre/25 | 3.341,80 |     3.341,80    |Irene Portocarrero|
+
+
+|    Fecha   |Recibo |         Detalle de gastos administrativos G-2026        |   Monto    | Total gastos |
+|------------|-------|---------------------------------------------------------|------------|--------------|
+|            |       |                                                         |            |              |
+
+## Beneficios sociales
+
+|  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    | 
+|----------|---------------|------------|-------------------------------------------|----------|
+|  2026    |  05/01/24     |  579       | Beneficios sociales G-2024                |  3.341,80| 
+|  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|
+|  2023    |  11/11/23     |  240       | Beneficios sociales G-2022                |  3.090,00| 
+|          |               |            |                                           |          |
+|  2025    |  17/05/24     |  512       | Incremento salarial 5% retroactivo G-2025 |    795,50| 
+|  2024    |  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50|
+
+## Vacaciones
+
+| Gestión | días solicitados  | Fecha            |  Días restantes  |     
+|---------|-------------------|------------------|------------------|
+|  2024   | 2 día solicitado  |      02/01/2026  |       5          |
+|  2024   | 1 día solicitado  |      26/12/2025  |       6          |
+|  2024   | 2 días solicitados|  5 al 6/12/2025  |       7          |
+|  2024   | 1 día solicitado  |      20/11/2025  |       9          |
+|  2024   | 4 días solicitados|  5 al 8/03/2025  |      10          |
+|  2024   | 1 día solicitado  |      24/01/2025  |      14          |
+|  2023   |    Completa       |                  |       0          |
+|  2022   |    Completa       |                  |       0          |
+
 
 ## Gestión 2025
 ## Salario administrativo 
@@ -37,7 +67,7 @@
 Solicitudes
 Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la refacción esta cerca de la administración y hay que trabajar a puerta cerrada y no se puede trabajar sin ventilación en esa oficia de administración.
 
-|    Fecha   |Recibo |         Detalle de gastos administrativos G-2024        |   Monto    | Total gastos |
+|    Fecha   |Recibo |         Detalle de gastos administrativos G-2025        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
 | 18/10/2025 |  562  | Compra de un cable VGA para la camara de administración y transporte |    50,00     | 1.196,00|                    
 | 19/09/2025 |       | Arreglo de la fuente de poder de la CPU                 |   375,00   |    1.146,00  | 
@@ -45,30 +75,6 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 | 09/04/2025 |343225-503| Compra hojas bond y un bolígrafo negro  y transporte |     68,00  |      663,00  |
 | 14/01/2025 |  425  | Compra de 2 candados para los garajes que nos prestaron para ubicar las movilidades de los vecinos por la refacción del edificio y compra de un archivador para la administración| 105,00|    595,00  |
 | 04/01/2025 |       |  Compra de talonarios de ingreso y egreso 20 de cada uno|   490,00   |      490,00  |
-
-## Beneficios sociales
-
-|  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    |   Total   |
-|----------|---------------|------------|-------------------------------------------|----------|-----------|
-|  2026    |  05/01/24     |            | Beneficios sociales G-2024                |  3.341,80|  3.341,80 |
-|          |               |            |                                           |          |   |
-|  2025    |  17/05/24     |  512       | Incremento salarial 5% retroactivo G-2025 |    795,50|   |
-|  2024    |  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50|   |
-|          |               |            |                                           |          |   |
-|  2026    |  05/01/24     |            | Beneficios sociales G-2024                |  3.341,80|   |
-|  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|   |
-|  2023    |  11/11/23     |  240       | Beneficios sociales G-2022                |  3.090,00|   |
-
-
-## Vacaciones
-| Gestión | días solicitados  | Fecha            |  Días restantes  |     
-|---------|-------------------|------------------|------------------|
-|  2024   | 2 días solicitados|  5 al 6/12/2025  |       7          |
-|  2024   | 1 día solicitado  |      20/11/2025  |       9          |
-|  2024   | 4 días solicitados|  5 al 8/03/2025  |      10          |
-|  2024   | 1 día solicitado  |      24/01/2025  |      14          |
-|  2023   |    Completa       |                  |       0          |
-|  2022   |    Completa       |                  |       0          |
 
 
 ## Gestión 2024
@@ -89,10 +95,6 @@ Se solicitó trabajar 16 y 17 de enero para cerrar gestión 2024 debido a que la
 | 02/02/2024    |    278     | Enero        | 3.090,00 |  6.180,00       |Irene Portocarrero|
 | 03/01/2024    |    264     | Diciembre/23 | 3.090,00 |  3.090,00       |Irene Portocarrero|
 
-Solicitudes
-
-Se solicitó doblar el horario de trabajo el día martes 21 de mayo por motivos personales y trabajar doble turno el día miércoles 22 de mayo (aprobada)
-Solicite doblar el horario el día lunes 3 de junio y así no asistir al condominio el día 1ro de junio, de esta forma se reponen las horas
 
 ## Gastos administrativos
 
@@ -104,7 +106,6 @@ Solicite doblar el horario el día lunes 3 de junio y así no asistir al condomi
 | Gastos de material de escritorio              |     194,00 |     732,50   |
 | Compras oficina mouse, teclado y parlantes    |     318,50 |     538,50   |
 | Gastos de transporte                          |     220,00 |     190,00   |
-
 
 
 ## Gestión 2023
@@ -125,11 +126,11 @@ Solicite doblar el horario el día lunes 3 de junio y así no asistir al condomi
 | 01/02/2023    | 121        | Enero        | 3.000,00 |  6.000,00       |Irene Portocarrero|
 | 03/01/2023    | 105        | Diciembre/22 | 3.000,00 |  3.000,00       |Irene Portocarrero|
 
-## Gastos administrativos
+## Gastos administrativos 2023
 
 |      Detalle de gastos administrativos        |   Monto    | Total gastos |
 |-----------------------------------------------|------------|--------------|
-| Compra de tres extintores                      |    1.197,00|     3.445,40 |
+| Compra de tres extintores                     |    1.197,00|     3.445,40 |
 | Gastos de material de escritorio              |     231,90 |     2.248,40 |
 | Gastos de transporte                          |     535,00 |     2.016,50 |
 | Gastos Abogados                               |     200,00 |     1.481,50 |
