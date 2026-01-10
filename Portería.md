@@ -28,7 +28,7 @@ Duración del contrato hasta el 31 de octubre del 2027
 |Compra de tarjetas de Entel                      |            |               |
 |Compra de papel higiénico y otros                |            |               |
 
------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------
 ## Gestión 2025
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
