@@ -26,7 +26,7 @@
 
 |  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    | Totales | 
 |----------|---------------|------------|-------------------------------------------|----------|---------|
-|  2026    |  05/01/26     |  579       | Beneficios sociales G-2024 Solicitud adelanto de quinquenio |  3.341,80|| 
+|  2026    |  05/01/26     |  579       | Beneficios sociales G-2024 Solicitud adelanto de quinquenio| 3.341,80|3.341,80|
 |          |               |            |                                           |          ||
 |  2025    |  15/12/25     |  512       | Beneficios sociales aguinaldo G-2025      |  3.341.80| 4.137,30|
 |  2025    |  17/05/25     |  512       | Incremento salarial 5% retroactivo G-2025 |    795,50||
