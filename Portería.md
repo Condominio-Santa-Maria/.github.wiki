@@ -18,7 +18,7 @@ Duración del contrato hasta el 31 de octubre del 2027
 |               |            | Marzo        | 7.250,00 |     29.000,00   |  CyP Multiservicios |
 |               |            | Febrero      | 7.250,00 |     21.750,00   |  CyP Multiservicios |
 |               |            | Enero        | 7.250,00 |     14.500,00   |  CyP Multiservicios |
-|  03/01/2026   |            | Diciembre/25 | 7.250,00 |      7.250,00   |  CyP Multiservicios |
+|  03/01/2026   |  9029577   | Diciembre/25 | 7.250,00 |      7.250,00   |  CyP Multiservicios |
 
 * Gastos portería
 
