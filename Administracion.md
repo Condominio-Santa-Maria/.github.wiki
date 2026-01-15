@@ -19,13 +19,15 @@
 
 |    Fecha   |Recibo |         Detalle de gastos administrativos G-2026        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
-|            |       |                                                         |            |              |
+| 15/01/2026 |  583  | Transporte por la compra de monitor para las cámaras de seguridad que solicitó el vendedor que trajo el monitor desde la Doble Vía la guardia Km 9                            |     20,00  |    670,00    |
+| 15/01/2026 |  583  | Compra de monitor para las cámaras de seguridad         |    650,00  |    650,00    |
 
 ## Beneficios sociales
 
 |  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    | 
 |----------|---------------|------------|-------------------------------------------|----------|
 |  2026    |  05/01/24     |  579       | Beneficios sociales G-2024                |  3.341,80| 
+|          |               |            |                                           |          | 
 |  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00|
 |  2023    |  11/11/23     |  240       | Beneficios sociales G-2022                |  3.090,00| 
 |          |               |            |                                           |          |
