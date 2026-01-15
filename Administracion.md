@@ -31,8 +31,9 @@
 |  2025    |  17/05/24     |  512       | Beneficios sociales aguinaldo G-2025      |  3.341.80| 4.137,30|
 |  2025    |  17/05/24     |  512       | Incremento salarial 5% retroactivo G-2025 |    795,50||
 |          |               |            |                                           |          ||
+|  2024    |  17/05/24     |  512       | Beneficios sociales aguinaldo G-2025      |  3.182,70|  6.736,20|
 |  2024    |  02/05/24     |  324       | Incremento salarial 3% retroactivo G-2024 |    463,50||
-|  2024    |  15/04/24     |  314       | Beneficios sociales G-2023                |  3.090,00||
+|  2024    |  15/04/24     |  314       | Beneficios sociales G-2023 Solicitud adelanto de quinquenio |  3.090,00||
 |          |               |            |                                           |          ||
 |  2023    |  20/12/23     |  255       | Beneficios sociales G-2022 Aguinaldo      |  3.090,00| 6.180,00 |
 |  2023    |  11/11/23     |  240       | Beneficios sociales G-2022 Solicitud adelanto de quinquenio |  3.090,00|
