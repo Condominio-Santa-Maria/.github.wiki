@@ -51,10 +51,10 @@ Duración del contrato hasta el 31 de octubre del 2027
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |    482,00  |    1.074,00   |
-|Compra de tarjetas de Entel                      |     77,00  |      592,00   |
-|Compra de caldera eléctrica y transporte         |    190,00  |      515,00   |
-|Compra de papel higiénico, detergente, escoba y basurero y transporte |    335,00  |   325,00 |
+|Compra de bidones de agua                        |    554,00  |    1.275,00   |
+|Compra de tarjetas de Entel                      |     88,00  |      721,00   |
+|Compra de caldera eléctrica y transporte         |    190,00  |      633,00   |
+|Compra de papel higiénico, detergente, escoba y basurero y transporte |    443,00  |   443,00 |
 
 
 ## Gestión 2024
