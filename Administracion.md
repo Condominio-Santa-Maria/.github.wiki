@@ -19,6 +19,7 @@
 
 |    Fecha   |Recibo |         Detalle de gastos administrativos G-2026        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
+| 21/01/2026 |  583  | Compra de material de escritorio y transporte           |       ,00  |       ,00    |
 | 15/01/2026 |  583  | Transporte por la compra de monitor para las cámaras de seguridad que solicitó el vendedor que trajo el monitor desde la Doble Vía la guardia Km 9                            |     20,00  |    670,00    |
 | 15/01/2026 |  583  | Compra de monitor para las cámaras de seguridad         |    650,00  |    650,00    |
 
