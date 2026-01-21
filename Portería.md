@@ -24,7 +24,7 @@ Duración del contrato hasta el 31 de octubre del 2027
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |            |               |
+|Compra de bidones de agua                        |      38,00 |               |
 |Compra de tarjetas de Entel                      |            |               |
 |Compra de papel higiénico y otros                |            |               |
 
