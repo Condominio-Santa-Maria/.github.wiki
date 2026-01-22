@@ -47,6 +47,7 @@
 
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
 |---------|-------------------|------------------|------------------|
+|  2024   | 1 día solicitado  |      24/01/2026  |       4          |
 |  2024   | 2 día solicitado  |      02/01/2026  |       5          |
 |  2024   | 1 día solicitado  |      26/12/2025  |       6          |
 |  2024   | 2 días solicitados|  5 al 6/12/2025  |       7          |
