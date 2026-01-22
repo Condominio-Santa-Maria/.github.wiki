@@ -1,21 +1,22 @@
 ## Número de emergencia 800 121213
 ## Cambio de placas y pulsadores
 
-|  Cambio de placas         |  Elevador A        |      Elevador B      |  
-|---------------------------|--------------------|----------------------|
-| Pulsadores y placas       |                    |                      |  
-| Placa Maniobra Base ARCA 1| Nueva (2025)       |  Nueva (2026)        |
-| Piso PB                   | en buen estado     |  en buen estado      |
-| Piso 1                    | Nuevo              | en buen estado       |
-| Piso 2                    | Nuevo              | en buen estado       |
-| Piso 3                    | Nuevo              | en buen estado       |
-| Piso 4                    | Nuevo              | en buen estado       |
-| Piso 5                    | sirve pero oxidada | en buen estado       |
-| Piso 6                    | Nuevo              | sirve pero oxidada   |
-| Piso 7                    | Nuevo              | en buen estado       |
-| Piso 8                    | Nuevo              | en buen estado       |
-| Piso 9                    | Nuevo              | en buen estado       |
-| Piso 10                   | Nuevo              | en buen estado       |
+
+|Cambio de pulsadores y placas|  Elevador A        |      Elevador B      |  
+|-----------------------------|--------------------|----------------------|
+| Pulsadores y placas         |                    |                      |  
+| Placa Maniobra Base ARCA 1  | Nueva (2025)       |  Nueva (2026)        |
+| Piso PB                     | en buen estado     |  en buen estado      |
+| Piso 1                      | Nuevo              | en buen estado       |
+| Piso 2                      | Nuevo              | en buen estado       |
+| Piso 3                      | Nuevo              | en buen estado       |
+| Piso 4                      | Nuevo              | en buen estado       |
+| Piso 5                      | sirve pero oxidada | en buen estado       |
+| Piso 6                      | Nuevo              | sirve pero oxidada   |
+| Piso 7                      | Nuevo              | en buen estado       |
+| Piso 8                      | Nuevo              | en buen estado       |
+| Piso 9                      | Nuevo              | en buen estado       |
+| Piso 10                     | Nuevo              | en buen estado       |
 
 
 ## Gestión 2026
