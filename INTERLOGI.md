@@ -1,8 +1,8 @@
 ## Número de emergencia 800 121213
 ## Cambio de placas y pulsadores
 
-|      Elevador A     |  Placas cambiadas  |
-|---------------------|--------------------|
+|      Elevador A     |  Placas cambiadas  |      |      Elevador B     |  Placas cambiadas  |
+|---------------------|--------------------|      |---------------------|--------------------|
 | Pulsadores y placas |                    |  
 | Piso PB             |                    |
 | Piso 1              | Nuevo              |
