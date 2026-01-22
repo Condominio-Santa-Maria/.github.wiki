@@ -4,7 +4,7 @@
 |      Elevador A      |  Placas cambiadas  |      Elevador B      |  Placas cambiadas  |
 |----------------------|--------------------|----------------------|--------------------|
 | Pulsadores y placas  |                    | Pulsadores y placas  |                    |  
-| Placa Base Maniobra 1| Nueva (2025)       | Placa Base Maniobra 1| Nueva (2026)       |
+| Placa Maniobra Base ARCA 1| Nueva (2025)       | Placa Maniobra Base ARCA 1| Nueva (2026)       |
 | Piso PB              |                    | Piso PB              |                    |
 | Piso 1               | Nuevo              | Piso 1               | en buen estado     |
 | Piso 2               | Nuevo              | Piso 2               | en buen estado     |
