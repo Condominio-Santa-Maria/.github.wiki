@@ -1,11 +1,11 @@
 ## Número de emergencia 800 121213
 ## Cambio de placas y pulsadores
 
-|Cambio de pulsadores y placas|  Elevador A        |      Elevador B    |  
+|Cambio de pulsadores y placas|  Elevador A        |      Elevador B    |
 |-----------------------------|--------------------|--------------------|
 | Placa Maniobra Base ARCA 1  | Nueva (2025)       |  Nueva (2026)      |
 | Piso 1                      | Nuevo              | en buen estado     |
-| Piso 2                      | Nuevo              | en buen estado     | 
+| Piso 2                      | Nuevo              | en buen estado     |
 | Piso 3                      | Nuevo              | en buen estado     |
 | Piso 4                      | Nuevo              | en buen estado     |
 | Piso 5                      | sirve pero oxidada | en buen estado     |
