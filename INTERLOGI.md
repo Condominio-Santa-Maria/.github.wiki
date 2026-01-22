@@ -37,9 +37,9 @@
 
 Reparaciones, mantenimiento de elevadores
 
-| Fecha de pago  | N° factura | Mes       | Detalle   |  Monto     | Total cancelado |
-|----------------|------------|-----------|-----------|------------|-----------------|
-|  17/01/2026    |     249    |   Enero   | Compra de Placa de Maniobra Base ARCA l, elevador A| 7.102,43 |     7.102,43  | 
+| Fecha de pago  | N° factura | Mes      |           Detalle              |  Monto     | Total cancelado |
+|----------------|------------|----------|--------------------------------|------------|-----------------|
+|  17/01/2026    |     249    |  enero   | Compra de Placa de Maniobra Base ARCA l, elevador A| 7.102,43 |     7.102,43  | 
 
 
 -------------------------------------------------------------------------------------------------------------
