@@ -1,21 +1,21 @@
 ## Número de emergencia 800 121213
 ## Cambio de placas y pulsadores
 
-|      Elevador A      |  Placas cambiadas  |      Elevador B     |  Placas cambiadas  |
-|----------------------|--------------------|---------------------|--------------------|
-| Pulsadores y placas  |                    | Pulsadores y placas |                    |  
-| Placa Base Maniobra 1| Nueva (2025)       |Placa Base Maniobra 1| Nueva (2026)       |
-| Piso PB              |                    | Piso PB             |                    |
-| Piso 1               | Nuevo              | Piso 1              | en buen estado     |
-| Piso 2               | Nuevo              | Piso 2              | en buen estado     |
-| Piso 3               | Nuevo              | Piso 3              | en buen estado     |
-| Piso 4               | Nuevo              | Piso 4              | en buen estado     |
-| Piso 5               | sirve pero oxidada | Piso 5              | en buen estado     |
-| Piso 6               | Nuevo              | Piso 6              | sirve pero oxidada |
-| Piso 7               | Nuevo              | Piso 7              | en buen estado     |
-| Piso 8               | Nuevo              | Piso 8              | en buen estado     |
-| Piso 9               | Nuevo              | Piso 9              | en buen estado     |
-| Piso 10              | Nuevo              | Piso 10             | en buen estado     |
+|      Elevador A      |  Placas cambiadas  ||      Elevador B     |  Placas cambiadas  |
+|----------------------|--------------------||---------------------|--------------------|
+| Pulsadores y placas  |                    || Pulsadores y placas |                    |  
+| Placa Base Maniobra 1| Nueva (2025)       || Placa Base Maniobra 1| Nueva (2026)       |
+| Piso PB              |                    || Piso PB             |                    |
+| Piso 1               | Nuevo              || Piso 1              | en buen estado     |
+| Piso 2               | Nuevo              || Piso 2              | en buen estado     |
+| Piso 3               | Nuevo              || Piso 3              | en buen estado     |
+| Piso 4               | Nuevo              || Piso 4              | en buen estado     |
+| Piso 5               | sirve pero oxidada || Piso 5              | en buen estado     |
+| Piso 6               | Nuevo              || Piso 6              | sirve pero oxidada |
+| Piso 7               | Nuevo              || Piso 7              | en buen estado     |
+| Piso 8               | Nuevo              || Piso 8              | en buen estado     |
+| Piso 9               | Nuevo              || Piso 9              | en buen estado     |
+| Piso 10              | Nuevo              || Piso 10             | en buen estado     |
 
 
 ## Gestión 2025
