@@ -4,8 +4,8 @@
 |      Elevador A      |  Placas cambiadas  |      Elevador B      |  Placas cambiadas  |
 |----------------------|--------------------|----------------------|--------------------|
 | Pulsadores y placas  |                    | Pulsadores y placas  |                    |  
-| Placa Maniobra Base ARCA 1| Nueva (2025)       | Placa Maniobra Base ARCA 1| Nueva (2026)       |
-| Piso PB              |                    | Piso PB              |                    |
+| Placa Maniobra Base ARCA 1| Nueva (2025)  | Placa Maniobra Base ARCA 1| Nueva (2026)  |
+| Piso PB              | en buen estado     | Piso PB              |  en buen estado    |
 | Piso 1               | Nuevo              | Piso 1               | en buen estado     |
 | Piso 2               | Nuevo              | Piso 2               | en buen estado     |
 | Piso 3               | Nuevo              | Piso 3               | en buen estado     |
@@ -41,6 +41,7 @@ Reparaciones, mantenimiento de elevadores
 |----------------|------------|-----------|-----------|-----------------|----------------------------|
 |  17/01/2026    |     249    |   Enero   |  7.102,43 |       7.102,43  | Compra de Placa de Maniobra Base ARCA l, elevador A|
 
+-------------------------------------------------------------------------------------------------------------
 ## Gestión 2025
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
