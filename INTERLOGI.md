@@ -3,7 +3,6 @@
 
 |Cambio de pulsadores y placas|  Elevador A        |      Elevador B    |  
 |-----------------------------|--------------------|--------------------|
-| Pulsadores y placas         |                    |                    |  
 | Placa Maniobra Base ARCA 1  | Nueva (2025)       |  Nueva (2026)      |
 | Piso 1                      | Nuevo              | en buen estado     |
 | Piso 2                      | Nuevo              | en buen estado     | 
