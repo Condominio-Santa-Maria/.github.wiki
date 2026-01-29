@@ -14,9 +14,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |     0,00 |       0,00  |
-|Gestión 2025     |16.600,00 |  23.800,00  |
-|Gestión 2024     | 7.200,00 | 
+|Gestión 2026     | 4.200,00 |  24.900,00  |
+|Gestión 2025     |17.900,00 |  20.700,00  |
+|Gestión 2024     | 2.800,00 | 
 
 
 ## Recaudado
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |        0,00   |
+|Gestión 2026     |   34.750,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -34,38 +34,38 @@ xychart-beta
 
 |      Gestión 2025                     |   Monto    |
 |---------------------------------------|------------|
-|    **TOTAL**                          |      *0,00*|
-|[SAGUAPAC](SAGUAPAC)                   |       0,00 |
-|CRE                                    |       0,00 |
-|Internet                               |       0,00 |
-|Administración                         |       0,00 |
-|Portería CyP Multiservicios            |       0,00 |
-|Mantenimiento de limpieza Cleaning Full|       0,00 |
-|Mantenimiento de elevadores Interlogi  |       0,00 |
-|Mantenimiento de la piscina Aquacenter |       0,00 |
+|    **TOTAL**                          | *36.155,03*|
+|[SAGUAPAC](SAGUAPAC)                   |   5.148,90 |
+|CRE                                    |   1.803,80 |
+|Internet                               |     143,00 |
+|Administración                         |   7.422,10 |
+|Portería CyP Multiservicios            |   7.297,00 |
+|Mantenimiento de limpieza Cleaning Full|   2.600,00 |
+|Mantenimiento de elevadores Interlogi  |   8.357,03 |
+|Mantenimiento de la piscina Aquacenter |     600,00 |
 |Mantenimiento de jardinería            |       0,00 |
-|Mantenimiento edificio                 |       0,00 |
+|Mantenimiento edificio                 |   2.783,20 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       |      0,00 |
-|Saldo en efectivo        |      0,00 |
-|Expensas mes actual      |      0,00 |
-|Otros                    |      0,00 | 
-|Total recaudado          |      0,00 |
-|Egresos                  |      0,00 | 
-|Saldo disponible         |      0,00 | 
+|Saldo mes anterior       | 31.955,48 |
+|Saldo en efectivo        |    289,59 |
+|Expensas mes actual      | 34.750,00 |
+|Otros                    |    500,00 | 
+|Total recaudado          | 67.495,07 |
+|Egresos                  | 36.155,03 | 
+|Saldo disponible         | 31.340,04 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           |      0,00 |
-|Saldo en efectivo        |      0,00 |
-|    **TOTAL**            | **      **|
+|Saldo en banco           | 31.319,15 |
+|Saldo en efectivo        |     20,89 |
+|    **TOTAL**            |**34.340,04**|
 
 _________________________________________________________________________
 
