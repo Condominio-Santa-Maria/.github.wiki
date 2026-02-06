@@ -30,7 +30,7 @@
 |             | Abril     |    Bs.   0,00|             |
 |             | Marzo     |    Bs.   0,00|             |
 |             | Febrero   |    Bs.   0,00|             |
-|             | Enero     |    Bs.   0,00|             |
+| 05/02/2026  | Enero     |    Bs. 650,00|   1447      |
 
 #### Gestión 2025
 
