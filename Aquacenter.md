@@ -19,9 +19,15 @@
 |               |            | Abril       |   600,00  |   3.000,00      |
 |               |            | Marzo       |   600,00  |   2.400,00      |
 |               |            | Febrero     |   600,00  |   1.800,00      |
-|               |            | Enero       |   600,00  |   1.200,00      |
+|  02/02/2026   |   6682     | Enero       |   600,00  |   1.200,00      |
 |  03/01/2026   |   6681     | Diciembre/25|   600,00  |     600,00      |
 
+
+## Mantenimiento y repuestos
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle   |
+|---------------|------------|-------------|-----------|-----------------|----------|
+|  02/02/2026   |   6684     |  Febrero    | 1.007,38  |      1.007,38   |  Compra de limpiafondo 1pza fija; manguera 10 mts, 2 terminales y un acople|
 
 ## Gestión 2025
 
