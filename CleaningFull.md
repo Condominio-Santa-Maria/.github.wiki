@@ -15,7 +15,7 @@
 |               |            | Mayo         | 2.600,00 |     15.600,00   | Cleaning Full        |
 |               |            | Abril        | 2.600,00 |     13.000,00   | Cleaning Full        |
 |               |            | Marzo        | 2.600,00 |     10.400,00   | Cleaning Full        |
-|               |            | Febrero      | 2.600,00 |      7.800,00   | Cleaning Full        |
+|   02/03/2026  |    65      | Febrero      | 2.600,00 |      7.800,00   | Cleaning Full        |
 |   02/02/2026  |    64      | Enero        | 2.600,00 |      5.200,00   | Cleaning Full        |
 |   03/01/2026  |    63      | Diciembre/25 | 2.600,00 |      2.600,00   | Cleaning Full        |
 
