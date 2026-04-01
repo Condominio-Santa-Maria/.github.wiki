@@ -6,14 +6,14 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
-|               |            | Noviembre    | 2.600,00 |     31.200,00   | Cleaning Full        |
-|               |            | Octubre      | 2.600,00 |     28.600,00   | Cleaning Full        |
-|               |            | Septiembre   | 2.600,00 |     26.000,00   | Cleaning Full        |
-|               |            | Agosto       | 2.600,00 |     23.400,00   | Cleaning Full        |
-|               |            | Julio        | 2.600,00 |     20.800,00   | Cleaning Full        |
-|               |            | Junio        | 2.600,00 |     18.200,00   | Cleaning Full        |
-|               |            | Mayo         | 2.600,00 |     15.600,00   | Cleaning Full        |
-|               |            | Abril        | 2.600,00 |     13.000,00   | Cleaning Full        |
+|               |            | Noviembre    | 2.600,00 |     31.200,00   | CyP Multiservicios   |
+|               |            | Octubre      | 2.600,00 |     28.600,00   | CyP Multiservicios   |
+|               |            | Septiembre   | 2.600,00 |     26.000,00   | CyP Multiservicios   |
+|               |            | Agosto       | 2.600,00 |     23.400,00   | CyP Multiservicios   |
+|               |            | Julio        | 2.600,00 |     20.800,00   | CyP Multiservicios   |
+|               |            | Junio        | 2.600,00 |     18.200,00   | CyP Multiservicios   |
+|               |            | Mayo         | 2.600,00 |     15.600,00   | CyP Multiservicios   |
+|               |            | Abril        | 2.600,00 |     13.000,00   | CyP Multiservicios   |
 |               |            | Marzo        | 2.600,00 |     10.400,00   | Cleaning Full        |
 |   02/03/2026  |    65      | Febrero      | 2.600,00 |      7.800,00   | Cleaning Full        |
 |   02/02/2026  |    64      | Enero        | 2.600,00 |      5.200,00   | Cleaning Full        |
