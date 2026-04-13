@@ -15,7 +15,7 @@ Duración del contrato hasta el 31 de octubre del 2027
 |               |            | Junio        | 7.250,00 |     50.750,00   |  CyP Multiservicios |
 |               |            | Mayo         | 7.250,00 |     43.500,00   |  CyP Multiservicios |
 |               |            | Abril        | 7.250,00 |     36.250,00   |  CyP Multiservicios |
-|               |            | Marzo        | 7.250,00 |     29.000,00   |  CyP Multiservicios |
+|  01/04/2026   |  9029580   | Marzo        | 7.250,00 |     29.000,00   |  CyP Multiservicios |
 |  27/02/2026   |  9029579   | Febrero      | 7.250,00 |     21.750,00   |  CyP Multiservicios |
 |  02/02/2026   |  9029578   | Enero        | 7.250,00 |     14.500,00   |  CyP Multiservicios |
 |  03/01/2026   |  9029577   | Diciembre/25 | 7.250,00 |      7.250,00   |  CyP Multiservicios |
@@ -24,9 +24,10 @@ Duración del contrato hasta el 31 de octubre del 2027
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |      56,00 |     179,00    |
-|Compra de tarjetas de Entel                      |      11,00 |     123,00    |
-|Compra de papel higiénico y otros                |     112,60 |     112,00    |
+|Compra de bidones de agua                        |     108,00 |     891,60    |
+|Compra de tarjetas de Entel                      |      22,00 |     783,60    |
+|Compra de papel higiénico y otros                |     112,60 |     761,60    |
+|Compra de ventilador y transporte                |     649,00 |     649,00    |
 
 -------------------------------------------------------------------------------------------------------------
 ## Gestión 2025
