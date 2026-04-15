@@ -51,13 +51,13 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 31.319,15 |
-|Saldo en efectivo        |     20,89 |
-|Expensas mes actual      | 20.000,00 |
-|Otros                    |    300,00 | 
-|Total recaudado          | 51.640,04 |
-|Egresos                  | 28.513,58 | 
-|Saldo disponible         | 23.126,46 | 
+|Saldo mes anterior       | 26.349,17 |
+|Saldo en efectivo        |     39,07 |
+|Expensas mes actual      | 18.450,00 |
+|Otros                    |    350,00 | 
+|Total recaudado          | 45.188,34 |
+|Egresos                  | 17.923,80 | 
+|Saldo disponible         | 27.264,44 | 
 
 
 *Saldo en cuenta bancaria
