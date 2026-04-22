@@ -1,7 +1,8 @@
-## Propietaria Alejandra Rodriguez
-   Celular 68842175
-   Duración del contrato hasta el 1° de noviembre del 2027
+## CyP Multiservicios
+   Propietario Santos Cárdenas
+   Celular 75609914
 
+Duración del contrato hasta el 31 de octubre del 2027
 ## Gestión 2026
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
