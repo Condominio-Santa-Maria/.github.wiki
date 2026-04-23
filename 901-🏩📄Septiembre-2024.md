@@ -25,7 +25,7 @@
 |             | Julio     |    Bs.   0,00|             |
 |             | Junio     |    Bs.   0,00|             |
 |             | Mayo      |    Bs.   0,00|             |
-|             | Abril     |    Bs.   0,00|             |
+|  21/04/2026 | Abril     |    Bs. 650,00|     1528    |
 |             | Marzo     |    Bs.   0,00|             |
 |             | Febrero   |    Bs.   0,00|             |
 |             | Enero     |    Bs.   0,00|             |
