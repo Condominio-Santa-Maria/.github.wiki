@@ -7,15 +7,15 @@ Duración del contrato hasta el 31 de octubre del 2027
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
 |---------------|------------|--------------|----------|-----------------|----------------------|
-|               |            | Noviembre    | 2.600,00 |     31.200,00   | CyP Multiservicios   |
-|               |            | Octubre      | 2.600,00 |     28.600,00   | CyP Multiservicios   |
-|               |            | Septiembre   | 2.600,00 |     26.000,00   | CyP Multiservicios   |
-|               |            | Agosto       | 2.600,00 |     23.400,00   | CyP Multiservicios   |
-|               |            | Julio        | 2.600,00 |     20.800,00   | CyP Multiservicios   |
-|               |            | Junio        | 2.600,00 |     18.200,00   | CyP Multiservicios   |
-|               |            | Mayo         | 2.600,00 |     15.600,00   | CyP Multiservicios   |
-|               |            | Abril        | 2.600,00 |     13.000,00   | CyP Multiservicios   |
-|               |            | Marzo        | 2.600,00 |     10.400,00   | Cleaning Full        |
+|               |            | Noviembre    | 2.700,00 |     32.000,00   | CyP Multiservicios   |
+|               |            | Octubre      | 2.700,00 |     29.300,00   | CyP Multiservicios   |
+|               |            | Septiembre   | 2.700,00 |     26.600,00   | CyP Multiservicios   |
+|               |            | Agosto       | 2.700,00 |     23.900,00   | CyP Multiservicios   |
+|               |            | Julio        | 2.700,00 |     21.200,00   | CyP Multiservicios   |
+|               |            | Junio        | 2.700,00 |     18.500,00   | CyP Multiservicios   |
+|               |            | Mayo         | 2.700,00 |     15.800,00   | CyP Multiservicios   |
+|   02/05/2026  |   9029582  | Abril        | 2.700,00 |     13.100,00   | CyP Multiservicios   |
+|   01/04/2026  |    68      | Marzo        | 2.600,00 |     10.400,00   | Cleaning Full        |
 |   02/03/2026  |    65      | Febrero      | 2.600,00 |      7.800,00   | Cleaning Full        |
 |   02/02/2026  |    64      | Enero        | 2.600,00 |      5.200,00   | Cleaning Full        |
 |   03/01/2026  |    63      | Diciembre/25 | 2.600,00 |      2.600,00   | Cleaning Full        |
