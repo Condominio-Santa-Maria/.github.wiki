@@ -10,7 +10,7 @@
 |               |            | Julio        |          |                 |                  |
 |               |            | Junio        |          |                 |                  |
 |               |            | Mayo         |          |                 |                  |
-|               |            | Abril        |          |                 |                  |
+|  02/05/2026   |    627     | Abril        | 3.341,80 |    16.709,00    |Irene Portocarrero|
 |  01/04/2026   |    617     | Marzo        | 3.341,80 |    13.367,20    |Irene Portocarrero|
 |  02/03/2026   |    603     | Febrero      | 3.341,80 |    10.025,40    |Irene Portocarrero|
 |  02/02/2026   |    592     | Enero        | 3.341,80 |     6.683,60    |Irene Portocarrero|
