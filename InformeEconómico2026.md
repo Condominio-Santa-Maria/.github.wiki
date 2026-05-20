@@ -14,9 +14,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |12.300,00 |  34.500,00  |
-|Gestión 2025     |16.400,00 |  22.200,00  |
-|Gestión 2024     | 5.800,00 | 
+|Gestión 2026     |13.900,00 |  30.300,00  |
+|Gestión 2025     |16.400,00 |  21.400,00  |
+|Gestión 2024     | 5.000,00 | 
 
 
 ## Recaudado
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  101.125,00   |
+|Gestión 2026     |  131.625,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -32,40 +32,40 @@ xychart-beta
 ## Gastos
 > Es el total gastado en la gestión actual
 
-|      Gestión 2025                     |   Monto    |
-|---------------------------------------|------------|
-|    **TOTAL**                          | *64.668,61*|
-|[SAGUAPAC](SAGUAPAC)                   |  15.680,30 |
-|CRE                                    |   5.115,10 |
-|Internet                               |     429,00 |
-|Administración                         |  17.447,50 |
-|Portería CyP Multiservicios            |  29.891,60 |
-|Mantenimiento de limpieza Cleaning Full|  10.400,00 |
-|Mantenimiento de elevadores Interlogi  |  12.521.83 |
-|Mantenimiento de la piscina Aquacenter |   4.007,38 |
-|Mantenimiento de jardinería            |       0,00 |
-|Mantenimiento edificio                 |  12.052,92 |
+|      Gestión 2025                          |   Monto    |
+|--------------------------------------------|------------|
+|    **TOTAL**                               |*137.438,53*|
+|[SAGUAPAC](SAGUAPAC)                        |  21.393,60 |
+|CRE                                         |   8.735,00 |
+|Internet                                    |     715,00 |
+|Administración                              |  20.789,30 |
+|Portería CyP Multiservicios                 |  37.188,60 |
+|Mantenimiento de limpieza CyP Multiservicios|  13.100,00 |
+|Mantenimiento de elevadores Interlogi       |  13.776.63 |
+|Mantenimiento de la piscina Aquacenter      |   4.807,38 |
+|Mantenimiento de jardinería                 |       0,00 |
+|Mantenimiento edificio                      |  16.932,92 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 26.349,17 |
-|Saldo en efectivo        |     39,07 |
-|Expensas mes actual      | 19.150,00 |
-|Otros                    |    350,00 | 
-|Total recaudado          | 45.188,34 |
-|Egresos                  | 17.923,80 | 
-|Saldo disponible         | 27.964,44 | 
+|Saldo mes anterior       | 22.768,67 |
+|Saldo en efectivo        |    406,07 |
+|Expensas mes actual      | 25.050,00 |
+|Otros                    |    150,00 | 
+|Total recaudado          | 48.374,74 |
+|Egresos                  | 19.992,90 | 
+|Saldo disponible         | 28.381,84 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 27.602,07 |
-|Saldo en efectivo        |    362,37 |
-|    **TOTAL**            |**27.964,44**|
+|Saldo en banco           | 28.236,77 |
+|Saldo en efectivo        |    145,07 |
+|    **TOTAL**            |**28.381,84**|
 
 _________________________________________________________________________
 
