@@ -34,17 +34,17 @@ xychart-beta
 
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
-|    **TOTAL**                               |*137.438,53*|
+|    **TOTAL**                               |*144.325,53*|
 |[SAGUAPAC](SAGUAPAC)                        |  27.915,70 |
 |CRE                                         |   8.735,00 |
 |Internet                                    |     715,00 |
 |Administración                              |  20.789,30 |
 |Portería CyP Multiservicios                 |  37.188,60 |
 |Mantenimiento de limpieza CyP Multiservicios|  13.100,00 |
-|Mantenimiento de elevadores Interlogi       |  13.776.63 |
+|Mantenimiento de elevadores Interlogi       |  13.776,63 |
 |Mantenimiento de la piscina Aquacenter      |   4.807,38 |
 |Mantenimiento de jardinería                 |       0,00 |
-|Mantenimiento edificio                      |  16.932,92 |
+|Mantenimiento edificio                      |  17.297,92 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
@@ -53,19 +53,19 @@ xychart-beta
 |-------------------------|-----------|
 |Saldo mes anterior       | 22.768,67 |
 |Saldo en efectivo        |    406,07 |
-|Expensas mes actual      | 25.050,00 |
-|Otros                    |    150,00 | 
-|Total recaudado          | 48.374,74 |
-|Egresos                  | 19.992,90 | 
-|Saldo disponible         | 28.381,84 | 
+|Expensas mes actual      | 25.750,00 |
+|Otros                    |    450,00 | 
+|Total recaudado          | 49.374,74 |
+|Egresos                  | 26.880,00 | 
+|Saldo disponible         | 22.494,74 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 28.236,77 |
-|Saldo en efectivo        |    145,07 |
-|    **TOTAL**            |**28.381,84**|
+|Saldo en banco           | 22.214,67 |
+|Saldo en efectivo        |    280,07 |
+|    **TOTAL**            |**22.494,74**|
 
 _________________________________________________________________________
 
