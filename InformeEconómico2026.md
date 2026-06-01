@@ -53,19 +53,19 @@ xychart-beta
 |-------------------------|-----------|
 |Saldo mes anterior       | 22.768,67 |
 |Saldo en efectivo        |    406,07 |
-|Expensas mes actual      | 25.750,00 |
+|Expensas mes actual      | 27.050,00 |
 |Otros                    |    450,00 | 
-|Total recaudado          | 49.374,74 |
+|Total recaudado          | 50.764,74 |
 |Egresos                  | 26.880,00 | 
-|Saldo disponible         | 22.494,74 | 
+|Saldo disponible         | 23.794,74 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 22.214,67 |
+|Saldo en banco           | 23.514,67 |
 |Saldo en efectivo        |    280,07 |
-|    **TOTAL**            |**22.494,74**|
+|    **TOTAL**            |**23.794,74**|
 
 _________________________________________________________________________
 
@@ -101,11 +101,11 @@ _________________________________________________________________________
 |[701](701)| Ingrid Rojas            |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[702](702)| Roxana Añez de Payo     |              | ✅  | ✅ | ✅ | ✅  | ✅ |     |     |     |     |     |     |    |             |
 |[703](703)| Wendy Davila            |              | ✅  | ✅ | ✅ | ✅  |     |     |     |     |     |     |     |    |             |
-|[704](704)| Arturo Payo             |              | ✅  | ✅ | ✅  | ✅ |     |     |     |     |     |     |     |    |             |
+|[704](704)| Arturo Payo             |              | ✅  | ✅ | ✅  | ✅ | ✅ |     |     |     |     |     |     |    |             |
 |[801](801)| Magaly Encinas          |              | ✅  | ✅ | ✅  | ✅  |     |     |     |     |     |     |     |    |             |
 |[802](802)| Jimena Villarraga       |              | ✅  | ✅ | ✅  | ✅  |     |     |     |     |     |     |     |    |            |  
 |[803](803)| Mónica Mejia            |              | ✅  | ✅ | ✅  | ✅  |     |     |     |     |     |     |     |    |            |              
-|[804](804)| Carol Gainsborg         |              | ✅  | ✅ | ✅  | ✅  |     |     |     |     |     |     |     |    |             |
+|[804](804)| Carol Gainsborg         |              | ✅  | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |     |    |             |
 |[901](901)| Gabriela Lazzo          |      9.200,00| 800 | 800 | 800 | ✅  | ✅  |     |     |     |     |     |     |    |   11.600,00 |
 |[902](902)| Jorge Betancourt        |              | ✅  | ✅ | ✅ | ✅ | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            |
 |[903](903)| Carmen Sonia Añez       |              | ✅  | ✅ | ✅ | ✅ |     |     |     |     |     |     |     |    |             |
