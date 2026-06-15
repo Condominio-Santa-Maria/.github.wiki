@@ -1,4 +1,5 @@
+- [21/05/2026 (Asamblea 21 de mayo 2026)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea21052026)
 - [26/09/2024 (Asamblea 11 de octubre 2024)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea26092024)
-- [26/07/2023 (Asamblea Pintado y Guardias)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea26072023)
+- [26/07/2024 (Asamblea Pintado y Guardias)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea26072023)
 - [06/03/2024 (Asamblea Pintado 2)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea06032024)
 - [04/04/2024 (Asamblea + Arquitecta)](https://github.com/Condominio-Santa-Maria/.github/wiki/Asamblea03042024)
