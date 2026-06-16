@@ -3,13 +3,13 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
 |---------------|------------|--------------|----------|-----------------|------------------|
-|               |            | Noviembre    |          |                 |                  |
-|               |            | Octubre      |          |                 |                  |
-|               |            | Septiembre   |          |                 |                  |
-|               |            | Agosto       |          |                 |                  |
-|               |            | Julio        |          |                 |                  |
-|               |            | Junio        |          |                 |                  |
-|               |            | Mayo         |          |                 |                  |
+|               |            | Noviembre    | 3.341,80 |                 |                  |
+|               |            | Octubre      | 3.341,80 |                 |                  |
+|               |            | Septiembre   | 3.341,80 |                 |                  |
+|               |            | Agosto       | 3.341,80 |                 |                  |
+|               |            | Julio        | 3.341,80 |                 |                  |
+|               |            | Junio        | 3.341,80 |                 |                  |
+|  01/06/2026   |    633     | Mayo         | 3.341,80 |    20.050,80    |Irene Portocarrero|
 |  02/05/2026   |    627     | Abril        | 3.341,80 |    16.709,00    |Irene Portocarrero|
 |  01/04/2026   |    617     | Marzo        | 3.341,80 |    13.367,20    |Irene Portocarrero|
 |  02/03/2026   |    603     | Febrero      | 3.341,80 |    10.025,40    |Irene Portocarrero|
