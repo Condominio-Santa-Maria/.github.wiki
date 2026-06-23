@@ -5,8 +5,8 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [34750, 20000, 27925, 23900, 27050, 19950, 0, 0, 0, 0, 0, 0]
-    line [34750, 20000, 27925, 23900, 27050, 19950, 0, 0, 0, 0, 0, 0]
+    bar [34750, 20000, 27925, 23900, 27050, 20650, 0, 0, 0, 0, 0, 0]
+    line [34750, 20000, 27925, 23900, 27050, 20650, 0, 0, 0, 0, 0, 0]
 
 ```
 ##  Moras
@@ -14,7 +14,7 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |17.300,00 |  36.500,00  |
+|Gestión 2026     |16.600,00 |  35.800,00  |
 |Gestión 2025     |16.400,00 |  19.200,00  |
 |Gestión 2024     | 2.800,00 | 
 
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  152.275,00   |
+|Gestión 2026     |  152.975,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -34,7 +34,7 @@ xychart-beta
 
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
-|    **TOTAL**                               |*144.325,53*|
+|    **TOTAL**                               |*170.911,38*|
 |[SAGUAPAC](SAGUAPAC)                        |  33.748,60 |
 |CRE                                         |  10.698,10 |
 |Internet                                    |     858,00 |
@@ -44,7 +44,7 @@ xychart-beta
 |Mantenimiento de elevadores Interlogi       |  15.031,03 |
 |Mantenimiento de la piscina Aquacenter      |   5.607,38 |
 |Mantenimiento de jardinería                 |       0,00 |
-|Mantenimiento edificio                      |  20.334,67 |
+|Mantenimiento edificio                      |  20.484,67 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
@@ -53,19 +53,19 @@ xychart-beta
 |-------------------------|-----------|
 |Saldo mes anterior       | 23.514,67 |
 |Saldo en efectivo        |    280,07 |
-|Expensas mes actual      | 19.950,00 |
-|Otros                    |    100,00 | 
-|Total recaudado          | 43.844,74 |
-|Egresos                  | 26.446,05 | 
-|Saldo disponible         | 17.398,69 | 
+|Expensas mes actual      | 20.650,00 |
+|Otros                    |    300,00 | 
+|Total recaudado          | 44.744,74 |
+|Egresos                  | 26.586,05 | 
+|Saldo disponible         | 18.158,69 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 17.179,27 |
+|Saldo en banco           | 18.079,27 |
 |Saldo en efectivo        |    219,42 |
-|    **TOTAL**            |**17.398,69**|
+|    **TOTAL**            |**18.158,69**|
 
 _________________________________________________________________________
 
@@ -83,7 +83,7 @@ _________________________________________________________________________
 |[203](203)| Rosa Carreño            |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[204](204)| Yenny Perrogon          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
 |[301](301)| Carolina Bejar          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |  ✅|     |     |     |     |    |             |
-|[302](302)| Urzula Echazú           |              | ✅  | ✅ | ✅ | ✅  | 700  |     |     |     |     |     |     |    |             |
+|[302](302)| Urzula Echazú           |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[303](303)| Ana Gloria Ponce de León|    2.800,00  | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |     3.000,00|
 |[304](304)| Johana Rojas            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            | 
 |[401](401)| Milka Barrientos        |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
