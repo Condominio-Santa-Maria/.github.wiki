@@ -34,12 +34,12 @@ xychart-beta
 
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
-|    **TOTAL**                               |*170.911,38*|
+|    **TOTAL**                               |*170.929,38*|
 |[SAGUAPAC](SAGUAPAC)                        |  33.748,60 |
 |CRE                                         |  10.698,10 |
 |Internet                                    |     858,00 |
 |Administración                              |  24.131,10 |
-|Portería CyP Multiservicios                 |  44.552,50 |
+|Portería CyP Multiservicios                 |  44.570,50 |
 |Mantenimiento de limpieza CyP Multiservicios|  15.800,00 |
 |Mantenimiento de elevadores Interlogi       |  15.031,03 |
 |Mantenimiento de la piscina Aquacenter      |   5.607,38 |
@@ -53,19 +53,19 @@ xychart-beta
 |-------------------------|-----------|
 |Saldo mes anterior       | 23.514,67 |
 |Saldo en efectivo        |    280,07 |
-|Expensas mes actual      | 20.650,00 |
+|Expensas mes actual      | 22.000,00 |
 |Otros                    |    300,00 | 
-|Total recaudado          | 44.744,74 |
-|Egresos                  | 26.586,05 | 
-|Saldo disponible         | 18.158,69 | 
+|Total recaudado          | 46.094,74 |
+|Egresos                  | 26.604.05 | 
+|Saldo disponible         | 19.490,69 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 18.079,27 |
-|Saldo en efectivo        |    219,42 |
-|    **TOTAL**            |**18.158,69**|
+|Saldo en banco           | 19.429,27 |
+|Saldo en efectivo        |     61,42 |
+|    **TOTAL**            |**19.490,69**|
 
 _________________________________________________________________________
 
@@ -75,7 +75,7 @@ _________________________________________________________________________
 |   DEPTO  |    PROPIETARIO          | G-Anteriores | ENE | FEB | MAR | ABR | MAY | JUN | JUL | AGO | SEP | OCT | NOV | DIC | TOTAL DEUDA |
 |----------|-----------------------  |--------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-------------|
 |[101](101)| Elda Añez               |     8.000,00 | 800 | 800 | 800 | 800 | 800 |     |     |     |     |     |     |    |    11.200,00 |
-|[102](102)| Ricardo Paz             |              | ✅  | ✅ | 700 | 700 | 700 |     |     |     |     |     |     |    |     1.400,00 |
+|[102](102)| Ricardo Paz             |              | ✅  | ✅ | ✅ | 700 | 700 |     |     |     |     |     |     |    |     1.400,00 |
 |[103](103)| José Vilaguth           |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  |     |     |     |     |    |             |
 |[104](104)| Denhiz Soliz            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |    |             |
 |[201](201)| Vania LLanos            |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
@@ -92,7 +92,7 @@ _________________________________________________________________________
 |[404](404)| Miguel Rivas            |              | ✅  | ✅ | ✅ | 700 | 700  |     |     |     |     |     |     |    |       700,00 |
 |[501](501)| Romana Barbery          |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[502](502)| Andrés Aguilera         |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |            |
-|[503](503)| Edith Loma              |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
+|[503](503)| Edith Loma              |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
 |[504](504)| Viviana Miranda         |              | 600 | 600 | 600 | 600 | 600 |     |     |     |     |     |     |    |             |
 |[601](601)| Romy Moreno             |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[602](602)| Victor Hugo Inchausty   |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
