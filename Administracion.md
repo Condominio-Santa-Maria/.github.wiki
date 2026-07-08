@@ -8,7 +8,7 @@
 |               |            | Septiembre   | 3.341,80 |                 |                  |
 |               |            | Agosto       | 3.341,80 |                 |                  |
 |               |            | Julio        | 3.341,80 |                 |                  |
-|               |            | Junio        | 3.341,80 |                 |                  |
+|  01/07/2026   |    640     | Junio        | 3.341,80 |    23.392,60    |Irene Portocarrero|
 |  01/06/2026   |    633     | Mayo         | 3.341,80 |    20.050,80    |Irene Portocarrero|
 |  02/05/2026   |    627     | Abril        | 3.341,80 |    16.709,00    |Irene Portocarrero|
 |  01/04/2026   |    617     | Marzo        | 3.341,80 |    13.367,20    |Irene Portocarrero|
@@ -47,6 +47,7 @@
 
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
 |---------|-------------------|------------------|------------------|
+|  2025   | 1 día solicitado  |      09/07/2026  |      11          |
 |  2025   | 1 día solicitado  |      04/04/2026  |      12          |
 |  2025   | 2 días solicitados|20 al 21/02/2026  |      13          |
 |  2024   |    Completa       |      24/01/2025  |       0          |
