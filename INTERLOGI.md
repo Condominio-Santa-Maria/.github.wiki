@@ -37,7 +37,8 @@ Reparaciones, mantenimiento de elevadores
 
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |          Detalle                   |
 |----------------|------------|-----------|-----------|-----------------|------------------------------------|
-|       /2026    |            |  Febrero  |   400,77  |    7.503,27     |Compra de correa dentada HDT 12MM   | 
+|  15/07/2026    |   643      |  Julio    |    50,00  |    7.553,27     |Compra de 2 patines elevador A      |
+|  07/02/2026    |   1596     |  Febrero  |   400,77  |    7.503,27     |Compra de correa dentada HDT 12MM   | 
 |  20/01/2026    |   249      |  Enero    | 7.102,50  |    7.102,50     |Compra de placa Base Maniobra ARCA 1|  
 
 
