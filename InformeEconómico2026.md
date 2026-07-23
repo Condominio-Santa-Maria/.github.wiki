@@ -5,8 +5,8 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [34750, 20000, 27925, 23900, 27050, 23300, 0, 0, 0, 0, 0, 0]
-    line [34750, 20000, 27925, 23900, 27050, 23300, 0, 0, 0, 0, 0, 0]
+    bar [34750, 20000, 27925, 23900, 27050, 23300, 27550, 0, 0, 0, 0, 0]
+    line [34750, 20000, 27925, 23900, 27050, 23300, 27550, 0, 0, 0, 0, 0]
 
 ```
 ##  Moras
@@ -14,9 +14,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |15.200,00 |  34.400,00  |
-|Gestión 2025     |16.400,00 |  19.200,00  |
-|Gestión 2024     | 2.800,00 | 
+|Gestión 2026     |14.300,00 |  32.500,00  |
+|Gestión 2025     |15.600,00 |  18.200,00  |
+|Gestión 2024     | 2.600,00 | 
 
 
 ## Recaudado
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  156.925,00   |
+|Gestión 2026     |  184.475,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -38,34 +38,34 @@ xychart-beta
 |[SAGUAPAC](SAGUAPAC)                        |  33.748,60 |
 |CRE                                         |  10.698,10 |
 |Internet                                    |     858,00 |
-|Administración                              |  24.131,10 |
-|Portería CyP Multiservicios                 |  44.570,50 |
-|Mantenimiento de limpieza CyP Multiservicios|  15.800,00 |
-|Mantenimiento de elevadores Interlogi       |  15.031,03 |
-|Mantenimiento de la piscina Aquacenter      |   5.607,38 |
-|Mantenimiento de jardinería                 |       0,00 |
-|Mantenimiento edificio                      |  20.484,67 |
+|Administración                              |  27.472.90 |
+|Portería CyP Multiservicios                 |  51.838,50 |
+|Mantenimiento de limpieza CyP Multiservicios|  18.500,00 |
+|Mantenimiento de elevadores Interlogi       |  16.335.63 |
+|Mantenimiento de la piscina Aquacenter      |   6.407,38 |
+|Mantenimiento de jardinería                 |      55,00 |
+|Mantenimiento edificio                      |  21.540,67 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 23.514,67 |
-|Saldo en efectivo        |    280,07 |
-|Expensas mes actual      | 23.300,00 |
-|Otros                    |    300,00 | 
-|Total recaudado          | 47.394,74 |
+|Saldo mes anterior       | 20.729,27 |
+|Saldo en efectivo        |     61,42 |
+|Expensas mes actual      | 27.550,00 |
+|Otros                    |    850,00 | 
+|Total recaudado          | 49.190,69 |
 |Egresos                  | 26.604.05 | 
-|Saldo disponible         | 20.790,69 | 
+|Saldo disponible         | 32.665,29 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 20.729,27 |
-|Saldo en efectivo        |     61,42 |
-|    **TOTAL**            |**20.790,69**|
+|Saldo en banco           | 32.782,87 |
+|Saldo en efectivo        |      ---- |
+|    **TOTAL**            |**32.782,87**|
 
 _________________________________________________________________________
 
@@ -74,18 +74,18 @@ _________________________________________________________________________
 
 |   DEPTO  |    PROPIETARIO          | G-Anteriores | ENE | FEB | MAR | ABR | MAY | JUN | JUL | AGO | SEP | OCT | NOV | DIC | TOTAL DEUDA |
 |----------|-----------------------  |--------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-------------|
-|[101](101)| Elda Añez               |     8.000,00 | 800 | 800 | 800 | 800 | 800 |     |     |     |     |     |     |    |    11.200,00 |
-|[102](102)| Ricardo Paz             |              | ✅  | ✅ | ✅ | 700 | 700 |     |     |     |     |     |     |    |     1.400,00 |
+|[101](101)| Elda Añez               |     8.000,00 | 800 | 800 | 800 | 800 | 800 | 800 |     |     |     |     |     |    |    12.800,00 |
+|[102](102)| Ricardo Paz             |              | ✅  | ✅ | ✅ | 700 | 700 | 700 |     |     |     |     |     |    |     2.100,00 |
 |[103](103)| José Vilaguth           |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  |     |     |     |     |    |             |
-|[104](104)| Denhiz Soliz            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |    |             |
-|[201](201)| Vania LLanos            |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
+|[104](104)| Denhiz Soliz            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅ |     |     |     |     |    |             |
+|[201](201)| Vania LLanos            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |    |             |
 |[202](202)| Carolina Inturias       |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  | ✅ |     |     |     |    |             |             
 |[203](203)| Rosa Carreño            |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[204](204)| Yenny Perrogon          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
 |[301](301)| Carolina Bejar          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |  ✅|     |     |     |     |    |             |
 |[302](302)| Urzula Echazú           |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
 |[303](303)| Ana Gloria Ponce de León|    2.800,00  | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |     3.000,00|
-|[304](304)| Johana Rojas            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            | 
+|[304](304)| Johana Rojas**          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            | 
 |[401](401)| Milka Barrientos        |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[402](402)| Oscar Diego Leaños      |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |  ✅ | ✅ |     |     |     |    |             |
 |[403](403)| Maria Norah Zubieta     |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
@@ -93,7 +93,7 @@ _________________________________________________________________________
 |[501](501)| Romana Barbery          |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[502](502)| Andrés Aguilera         |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |            |
 |[503](503)| Edith Loma              |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
-|[504](504)| Viviana Miranda         |              | 600 | 600 | 600 | 600 | 600 |     |     |     |     |     |     |    |             |
+|[504](504)| Viviana Miranda**       |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |             |
 |[601](601)| Romy Moreno             |              | ✅  | ✅ | ✅ | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[602](602)| Victor Hugo Inchausty   |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
 |[603](603)| Yenny Perrogon          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
@@ -107,7 +107,7 @@ _________________________________________________________________________
 |[803](803)| Mónica Mejia            |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |     |    |            |              
 |[804](804)| Carol Gainsborg         |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
 |[901](901)| Gabriela Lazzo          |      7.200,00| 800 | 800 | 800 | ✅  | ✅  | ✅   |     |     |     |     |     |    |    9.600,00 |
-|[902](902)| Jorge Betancourt        |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            |
+|[902](902)| Jorge Betancourt**      |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            |
 |[903](903)| Carmen Sonia Añez       |              | ✅  | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |     |    |             |
 |[904](904)| Oriana Hoyos            |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
 |[1001](1001)| Daniela Hurtado       |              | ✅  | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |     |    |             |
