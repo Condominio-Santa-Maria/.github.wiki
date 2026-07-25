@@ -47,6 +47,7 @@
 
 | Gestión | días solicitados  | Fecha            |  Días restantes  |     
 |---------|-------------------|------------------|------------------|
+|  2025   | 2 días solicitados|18 y  21/07/2026  |       9          |
 |  2025   | 1 día solicitado  |      09/07/2026  |      11          |
 |  2025   | 1 día solicitado  |      04/04/2026  |      12          |
 |  2025   | 2 días solicitados|20 al 21/02/2026  |      13          |
