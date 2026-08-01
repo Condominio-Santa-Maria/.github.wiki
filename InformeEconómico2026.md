@@ -5,8 +5,8 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [34750, 20000, 27925, 23900, 27050, 23300, 27550, 0, 0, 0, 0, 0]
-    line [34750, 20000, 27925, 23900, 27050, 23300, 27550, 0, 0, 0, 0, 0]
+    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 0, 0, 0, 0, 0]
+    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 0, 0, 0, 0, 0]
 
 ```
 ##  Moras
@@ -14,7 +14,7 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |10.700,00 |  27.700,00  |
+|Gestión 2026     |11.600,00 |  28.600,00  |
 |Gestión 2025     |14.400,00 |  17.000,00  |
 |Gestión 2024     | 2.600,00 | 
 
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  184.475,00   |
+|Gestión 2026     |  193.675,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -35,9 +35,9 @@ xychart-beta
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
 |    **TOTAL**                               |*170.929,38*|
-|[SAGUAPAC](SAGUAPAC)                        |  33.748,60 |
-|CRE                                         |  10.698,10 |
-|Internet                                    |     858,00 |
+|[SAGUAPAC](SAGUAPAC)                        |  39.686.83 |
+|CRE                                         |  12.705,00 |
+|Internet                                    |   1.001,00 |
 |Administración                              |  27.472.90 |
 |Portería CyP Multiservicios                 |  51.838,50 |
 |Mantenimiento de limpieza CyP Multiservicios|  18.500,00 |
@@ -53,19 +53,19 @@ xychart-beta
 |-------------------------|-----------|
 |Saldo mes anterior       | 20.729,27 |
 |Saldo en efectivo        |     61,42 |
-|Expensas mes actual      | 27.550,00 |
+|Expensas mes actual      | 33.350,00 |
 |Otros                    |    850,00 | 
-|Total recaudado          | 49.190,69 |
-|Egresos                  | 26.604.05 | 
-|Saldo disponible         | 32.665,29 | 
+|Total recaudado          | 54.990,69 |
+|Egresos                  | 24.631,54 | 
+|Saldo disponible         | 30.359,15 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 32.782,87 |
-|Saldo en efectivo        |      ---- |
-|    **TOTAL**            |**32.782,87**|
+|Saldo en banco           | 30.094,74 |
+|Saldo en efectivo        |    264,41 |
+|    **TOTAL**            |**30.359,15**|
 
 _________________________________________________________________________
 
