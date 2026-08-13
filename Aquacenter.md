@@ -13,7 +13,7 @@
 |               |            | Octubre     |   800,00  |   8.600,00      |
 |               |            | Septiembre  |   800,00  |   7.800,00      |  
 |               |            | Agosto      |   800,00  |   7.000,00      |
-|               |            | Julio       |   800,00  |   6.200,00      |
+|  01/08/2026   |   6908     | Julio       |   800,00  |   6.200,00      |
 |  01/07/2026   |   6903     | Junio       |   800,00  |   5.400,00      |
 |  01/06/2026   |   6902     | Mayo        |   800,00  |   4.600,00      |
 |  02/05/2026   |   6557     | Abril       |   800,00  |   3.800,00      |
@@ -27,6 +27,7 @@
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle   |
 |---------------|------------|-------------|-----------|-----------------|----------|
+|  01/08/2026   |   6909     |  Agosto     | 1.500,00  |      2.507,38   |  Compra de una pieza de regilla de drenaje Anti vertice  americana y su instalación|
 |  02/02/2026   |   6684     |  Febrero    | 1.007,38  |      1.007,38   |  Compra de limpiafondo 1pza fija; manguera 10 mts, 2 terminales y un acople|
 
 ## Gestión 2025
