@@ -11,7 +11,7 @@ Duración del contrato hasta el 31 de octubre del 2027
 |               |            | Octubre      | 2.700,00 |     29.300,00   | CyP Multiservicios   |
 |               |            | Septiembre   | 2.700,00 |     26.600,00   | CyP Multiservicios   |
 |               |            | Agosto       | 2.700,00 |     23.900,00   | CyP Multiservicios   |
-|               |            | Julio        | 2.700,00 |     21.200,00   | CyP Multiservicios   |
+|   01/08/2026  |   9029591  | Julio        | 2.700,00 |     21.200,00   | CyP Multiservicios   |
 |   01/07/2026  |   9029588  | Junio        | 2.700,00 |     18.500,00   | CyP Multiservicios   |
 |   01/06/2026  |   9029585  | Mayo         | 2.700,00 |     15.800,00   | CyP Multiservicios   |
 |   02/05/2026  |   9029582  | Abril        | 2.700,00 |     13.100,00   | CyP Multiservicios   |
