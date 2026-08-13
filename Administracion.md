@@ -7,7 +7,7 @@
 |               |            | Octubre      | 3.341,80 |                 |                  |
 |               |            | Septiembre   | 3.341,80 |                 |                  |
 |               |            | Agosto       | 3.341,80 |                 |                  |
-|               |            | Julio        | 3.341,80 |                 |                  |
+|  01/08/2026   |    645     | Julio        | 3.341,80 |    26.734,40    |Irene Portocarrero|
 |  01/07/2026   |    640     | Junio        | 3.341,80 |    23.392,60    |Irene Portocarrero|
 |  01/06/2026   |    633     | Mayo         | 3.341,80 |    20.050,80    |Irene Portocarrero|
 |  02/05/2026   |    627     | Abril        | 3.341,80 |    16.709,00    |Irene Portocarrero|
