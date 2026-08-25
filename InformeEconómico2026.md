@@ -34,15 +34,15 @@ xychart-beta
 
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
-|    **TOTAL**                               |*170.929,38*|
+|    **TOTAL**                               |*222.784,91*|
 |[SAGUAPAC](SAGUAPAC)                        |  45.671,06 |
 |CRE                                         |  14.601,40 |
 |Internet                                    |   1.144,00 |
 |Administración                              |  27.472.90 |
-|Portería CyP Multiservicios                 |  51.838,50 |
-|Mantenimiento de limpieza CyP Multiservicios|  18.500,00 |
-|Mantenimiento de elevadores Interlogi       |  16.335.63 |
-|Mantenimiento de la piscina Aquacenter      |   6.407,38 |
+|Portería CyP Multiservicios                 |  59.135,50 |
+|Mantenimiento de limpieza CyP Multiservicios|  21.200,00 |
+|Mantenimiento de elevadores Interlogi       |  17.590,23 |
+|Mantenimiento de la piscina Aquacenter      |   8.707,38 |
 |Mantenimiento de jardinería                 |      55,00 |
 |Mantenimiento edificio                      |  23.865,64 |
 
@@ -51,21 +51,21 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 20.729,27 |
-|Saldo en efectivo        |     61,42 |
-|Expensas mes actual      | 33.350,00 |
-|Otros                    |    850,00 | 
-|Total recaudado          | 54.990,69 |
-|Egresos                  | 24.631,54 | 
-|Saldo disponible         | 30.359,15 | 
+|Saldo mes anterior       | 30.094,74 |
+|Saldo en efectivo        |    264,41 |
+|Expensas mes actual      | 22.800,00 |
+|Otros                    |    900,00 | 
+|Total recaudado          | 54.059,15 |
+|Egresos                  | 28.223,99 | 
+|Saldo disponible         | 25.835,16 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 30.094,74 |
-|Saldo en efectivo        |    264,41 |
-|    **TOTAL**            |**30.359,15**|
+|Saldo en banco           | 25.774,71 |
+|Saldo en efectivo        |     60,41 |
+|    **TOTAL**            |**25.835,16**|
 
 _________________________________________________________________________
 
@@ -74,46 +74,46 @@ _________________________________________________________________________
 
 |   DEPTO  |    PROPIETARIO          | G-Anteriores | ENE | FEB | MAR | ABR | MAY | JUN | JUL | AGO | SEP | OCT | NOV | DIC | TOTAL DEUDA |
 |----------|-----------------------  |--------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-------------|
-|[101](101)| Elda Añez               |     8.000,00 | 800 | 800 | 800 | 800 | 800 | 800 | 800 |     |     |     |     |    |    12.800,00 |
-|[102](102)| Ricardo Paz             |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  |     |     |     |     |    |     2.100,00 |
+|[101](101)| Elda Añez               |     8.000,00 | 800 | 800 | 800 | 800 | 800 | 800 | 800 | 800 |     |     |     |    |    13.600,00 |
+|[102](102)| Ricardo Paz             |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  |     |     |     |     |    |             |
 |[103](103)| José Vilaguth           |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  |     |     |     |     |    |             |
-|[104](104)| Denhiz Soliz            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅ |     |     |     |     |    |             |
-|[201](201)| Vania LLanos            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅ |     |     |     |     |    |             |
-|[202](202)| Carolina Inturias       |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  | ✅ | ✅ |     |     |    |             |             
-|[203](203)| Rosa Carreño            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |    |             |
-|[204](204)| Yenny Perrogon          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
-|[301](301)| Carolina Bejar          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
-|[302](302)| Urzula Echazú           |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
-|[303](303)| Ana Gloria Ponce de León|    2.800,00  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |     3.000,00|
+|[104](104)| Denhiz Soliz            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  | ✅ |     |     |     |    |             |
+|[201](201)| Vania LLanos            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  |     |     |     |     |    |             |
+|[202](202)| Carolina Inturias       |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  | ✅ |     |     |    |             |             
+|[203](203)| Rosa Carreño            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  |     |     |     |     |    |             |
+|[204](204)| Elsa Portocarrero       |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  |     |     |     |     |    |             |
+|[301](301)| Carolina Bejar          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  | ✅ |     |     |    |             |
+|[302](302)| Urzula Echazú           |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
+|[303](303)| Ana Gloria Ponce de León|    2.800,00  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |     3.000,00|
 |[304](304)| Johana Rojas**          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            | 
-|[401](401)| Milka Barrientos        |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
-|[402](402)| Oscar Diego Leaños      |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |  ✅ | ✅ |     |     |     |    |             |
-|[403](403)| Maria Norah Zubieta     |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
-|[404](404)| Miguel Rivas            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |     |     |     |     |     |    |             |
-|[501](501)| Romana Barbery          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |  ✅ |     |     |     |     |    |             |
-|[502](502)| Andrés Aguilera         |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |            |
-|[503](503)| Edith Loma              |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
-|[504](504)| Viviana Miranda**       |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |             |
-|[601](601)| Romy Moreno             |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
-|[602](602)| Victor Hugo Inchausty   |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
-|[603](603)| Yenny Perrogon          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
-|[604](604)| Edgar Romero            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
-|[701](701)| Ingrid Rojas            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |    |             |
-|[702](702)| Fernando Payo           |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             |
-|[703](703)| Wendy Davila            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |     |     |     |     |     |    |             | 
-|[704](704)| Arturo Payo             |              | ✅  | ✅ | ✅ | ✅  | ✅  |  ✅  | ✅  |     |     |     |     |    |             |
-|[801](801)| Magaly Encinas          |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
-|[802](802)| Jimena Villarraga       |              | ✅  | ✅ | ✅  | ✅  | ✅  | 700 |     |     |     |     |     |    |            |  
-|[803](803)| Mónica Mejia            |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |     |    |            |              
-|[804](804)| Carol Gainsborg         |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             |
-|[901](901)| Gabriela Lazzo          |      7.200,00| 800 | 800 | 800 | ✅  | ✅  | ✅   | ✅ |     |     |     |     |    |    9.600,00 |
-|[902](902)| Jorge Betancourt**      |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            |
-|[903](903)| Carmen Sonia Añez       |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅ |     |     |     |     |     |    |             |
-|[904](904)| Oriana Hoyos            |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
-|[1001](1001)| Daniela Hurtado       |              | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |     |    |             |
-|[1002](1002)| Zunner Valverde       |     1.200,00 | 600 | 600 | 600 |600  | 600 | 600 |     |     |     |     |     |    |    4.800,00 |
-|[1003](1003)| Katitza Kubber        |              | ✅  | ✅ | ✅  | ✅ | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            | 
-|[1004](1004)| Lorena Landivar       |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅ |     |     |     |     |     |    |             |
+|[401](401)| Milka Barrientos        |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             |
+|[402](402)| Oscar Diego Leaños      |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |     |     |    |             |
+|[403](403)| Maria Norah Zubieta     |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             |
+|[404](404)| Miguel Rivas            |              | ✅  | ✅ | ✅ | ✅  | ✅  | 700 |  700 |     |     |     |     |    |             |
+|[501](501)| Romana Barbery          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |  ✅  |     |     |     |     |    |             |
+|[502](502)| Andrés Aguilera         |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |            |
+|[503](503)| Edith Loma              |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  |     |     |     |    |             |
+|[504](504)| Viviana Miranda**       |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |             |
+|[601](601)| Romy Moreno             |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             |
+|[602](602)| Victor Hugo Inchausty   |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  |     |     |     |    |             |
+|[603](603)| Yenny Perrogon          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  |     |     |     |    |             |
+|[604](604)| Edgar Romero            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             |
+|[701](701)| Ingrid Rojas            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  |     |     |     |    |             |
+|[702](702)| Fernando Payo           |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  |     |     |     |    |             |
+|[703](703)| Wendy Davila            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             | 
+|[704](704)| Arturo Payo             |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             |
+|[801](801)| Magaly Encinas          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅  |     |     |     |     |    |             |
+|[802](802)| Jimena Villarraga       |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  |     |     |     |     |    |            |  
+|[803](803)| Mónica Mejia            |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  |     |     |     |     |    |            |              
+|[804](804)| Carol Gainsborg         |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  |     |     |     |     |    |             |
+|[901](901)| Gabriela Lazzo          |      5.600,00| 800 | 800 | 800 | ✅  | ✅ | ✅  | ✅ |     |     |     |     |    |    8.000,00 |
+|[902](902)| Jorge Betancourt**      |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            |
+|[903](903)| Carmen Sonia Añez       |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  |     |     |     |     |    |             |
+|[904](904)| Oriana Hoyos            |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  |     |     |     |     |    |             |
+|[1001](1001)| Daniela Hurtado       |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  |     |     |     |     |    |             |
+|[1002](1002)| Zunner Valverde       |              | ✅ | ✅ | ✅ |✅  | ✅ | 300 | 600 |     |     |     |     |    |     900,00 |
+|[1003](1003)| Katitza Kubber        |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  | ✅  | ✅  | ✅  | ✅ |✅  |            | 
+|[1004](1004)| Lorena Landivar       |              | ✅  | ✅ | ✅  | ✅  | ✅ | ✅  | ✅  |    |     |     |     |    |             |
     
 
 
