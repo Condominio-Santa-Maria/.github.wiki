@@ -5,8 +5,8 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 0, 0, 0, 0, 0]
-    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 0, 0, 0, 0, 0]
+    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 0, 0, 0, 0]
+    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 0, 0, 0, 0]
 
 ```
 ##  Moras
@@ -14,9 +14,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |11.600,00 |  28.600,00  |
-|Gestión 2025     |14.400,00 |  17.000,00  |
-|Gestión 2024     | 2.600,00 | 
+|Gestión 2026     |10.300,00 |  26.300,00  |
+|Gestión 2025     |14.400,00 |  16.000,00  |
+|Gestión 2024     | 1.600,00 | 
 
 
 ## Recaudado
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  193.675,00   |
+|Gestión 2026     |  213.075,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -35,16 +35,16 @@ xychart-beta
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
 |    **TOTAL**                               |*170.929,38*|
-|[SAGUAPAC](SAGUAPAC)                        |  39.686.83 |
-|CRE                                         |  12.705,00 |
-|Internet                                    |   1.001,00 |
+|[SAGUAPAC](SAGUAPAC)                        |  45.671,06 |
+|CRE                                         |  14.601,40 |
+|Internet                                    |   1.144,00 |
 |Administración                              |  27.472.90 |
 |Portería CyP Multiservicios                 |  51.838,50 |
 |Mantenimiento de limpieza CyP Multiservicios|  18.500,00 |
 |Mantenimiento de elevadores Interlogi       |  16.335.63 |
 |Mantenimiento de la piscina Aquacenter      |   6.407,38 |
 |Mantenimiento de jardinería                 |      55,00 |
-|Mantenimiento edificio                      |  21.540,67 |
+|Mantenimiento edificio                      |  23.865,64 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
