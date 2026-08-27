@@ -34,11 +34,11 @@ xychart-beta
 
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
-|    **TOTAL**                               |*222.784,91*|
+|    **TOTAL**                               |*222.819,91*|
 |[SAGUAPAC](SAGUAPAC)                        |  45.671,06 |
 |CRE                                         |  14.601,40 |
 |Internet                                    |   1.144,00 |
-|Administración                              |  27.472.90 |
+|Administración                              |  27.507,90 |
 |Portería CyP Multiservicios                 |  59.135,50 |
 |Mantenimiento de limpieza CyP Multiservicios|  21.200,00 |
 |Mantenimiento de elevadores Interlogi       |  17.590,23 |
@@ -56,16 +56,16 @@ xychart-beta
 |Expensas mes actual      | 22.800,00 |
 |Otros                    |    900,00 | 
 |Total recaudado          | 54.059,15 |
-|Egresos                  | 28.223,99 | 
-|Saldo disponible         | 25.835,16 | 
+|Egresos                  | 28.258,99 | 
+|Saldo disponible         | 25.800,16 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
 |Saldo en banco           | 25.774,71 |
-|Saldo en efectivo        |     60,41 |
-|    **TOTAL**            |**25.835,16**|
+|Saldo en efectivo        |     25,45 |
+|    **TOTAL**            |**25.800,16**|
 
 _________________________________________________________________________
 
