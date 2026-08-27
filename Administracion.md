@@ -6,7 +6,7 @@
 |               |            | Noviembre    | 3.341,80 |                 |                  |
 |               |            | Octubre      | 3.341,80 |                 |                  |
 |               |            | Septiembre   | 3.341,80 |                 |                  |
-|               |            | Agosto       | 3.341,80 |                 |                  |
+|               |            | Agosto       | 3.341,80 |    30.076,20    |Irene Portocarrero|
 |  01/08/2026   |    645     | Julio        | 3.341,80 |    26.734,40    |Irene Portocarrero|
 |  01/07/2026   |    640     | Junio        | 3.341,80 |    23.392,60    |Irene Portocarrero|
 |  01/06/2026   |    633     | Mayo         | 3.341,80 |    20.050,80    |Irene Portocarrero|
@@ -19,6 +19,7 @@
 
 |    Fecha   |Recibo |         Detalle de gastos administrativos G-2026        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
+| 27/08/2026 |  649  | Compra de material de tijera, estilete y transporte     |     35,00  |    773,50    |
 | 21/01/2026 |  587  | Compra de material de escritorio y transporte           |     68,50  |    738,50    |
 | 15/01/2026 |  584  | Transporte por la compra de monitor para las cámaras de seguridad que solicitó el vendedor que trajo el monitor desde la Doble Vía la guardia Km 9                            |     20,00  |    670,00    |
 | 15/01/2026 |  583  | Compra de monitor para las cámaras de seguridad         |    650,00  |    650,00    |
