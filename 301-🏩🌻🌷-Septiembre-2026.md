@@ -19,14 +19,32 @@
 ## Estado económico
 ### Pago de expensas
 
-#### Gestión 2026
+#### Gestión 2027
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
 |             | Diciembre |    Bs.   0,00|             |
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
-| 03/08/2026  | Septiembre|    Bs. 500,00| 1649        |
+|             | Septiembre|    Bs.   0,00|             |
+|             | Agosto    |    Bs.   0,00|             |
+|             | Julio     |    Bs.   0,00|             |
+|             | Junio     |    Bs.   0,00|             |
+|             | Mayo      |    Bs.   0,00|             |
+|             | Abril     |    Bs.   0,00|             |
+|             | Marzo     |    Bs.   0,00|             |
+|             | Febrero   |    Bs.   0,00|             |
+|             | Enero     |    Bs.   0,00|             |
+
+
+#### Gestión 2026
+
+| Fecha       | Mes       | Monto Pagado |N° de Recibo |
+|-------------|-----------|--------------|-------------|
+|             | Diciembre |    Bs.   0,00|             |
+| 16/09/2026  | Noviembre |    Bs. 500,00| 1712 -      |
+| 26/09/2026  | Octubre   |    Bs. 500,00| 1712 -      |
+| 03/08/2026  | Septiembre|    Bs. 700,00| 1649 - 1684 |
 | 03/08/2026  | Agosto    |    Bs. 700,00| 1649 - 1647 |
 | 02/06/2026  | Julio     |    Bs. 700,00| 1580 - 1619 |
 | 02/06/2026  | Junio     |    Bs. 650,00| 1580 - 1587 |
