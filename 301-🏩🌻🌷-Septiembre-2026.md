@@ -36,7 +36,6 @@
 |             | Febrero   |    Bs.   0,00|             |
 |             | Enero     |    Bs.   0,00|             |
 
-
 #### Gestión 2026
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
