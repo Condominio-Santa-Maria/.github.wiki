@@ -38,7 +38,7 @@
 |             | Diciembre |    Bs.   0,00|             |
 |             | Noviembre |    Bs.   0,00|             |
 |             | Octubre   |    Bs.   0,00|             |
-|             | Septiembre|    Bs.   0,00|             |
+| 02/10/2026  | Septiembre|    Bs. 650,00|    1719     |
 | 03/09/2026  | Agosto    |    Bs. 500,00|    1689     |
 | 02/08/2026  | Julio     |    Bs. 500,00|    1646     |
 | 01/07/2026  | Junio     |    Bs. 650,00|    1611     |
