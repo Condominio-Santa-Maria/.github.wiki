@@ -5,8 +5,8 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 0, 0, 0]
-    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 0, 0, 0]
+    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 20150, 0, 0]
+    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 20150, 0, 0]
 
 ```
 ##  Moras
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  252.725,00   |
+|Gestión 2026     |  256.775,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -35,37 +35,37 @@ xychart-beta
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
 |    **TOTAL**                               |*222.819,91*|
-|[SAGUAPAC](SAGUAPAC)                        |  45.671,06 |
-|CRE                                         |  14.601,40 |
-|Internet                                    |   1.144,00 |
-|Administración                              |  27.507,90 |
-|Portería CyP Multiservicios                 |  59.135,50 |
+|[SAGUAPAC](SAGUAPAC)                        |  57.290,14 |
+|CRE                                         |  16.596,00 |
+|Internet                                    |   1.430,00 |
+|Administración                              |  37.553,30 |
+|Portería CyP Multiservicios                 |  73.682,50 |
 |Mantenimiento de limpieza CyP Multiservicios|  21.200,00 |
-|Mantenimiento de elevadores Interlogi       |  17.590,23 |
-|Mantenimiento de la piscina Aquacenter      |   8.707,38 |
+|Mantenimiento de elevadores Interlogi       |  21.099,43 |
+|Mantenimiento de la piscina Aquacenter      |  10.707.38 |
 |Mantenimiento de jardinería                 |      55,00 |
-|Mantenimiento edificio                      |  24.083,64 |
+|Mantenimiento edificio                      |  27.280,33 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 30.094,74 |
-|Saldo en efectivo        |    264,41 |
-|Expensas mes actual      | 22.800,00 |
-|Otros                    |    900,00 | 
-|Total recaudado          | 54.059,15 |
-|Egresos                  | 28.258,99 | 
-|Saldo disponible         | 25.800,16 | 
+|Saldo mes anterior       | 23.909,38 |
+|Saldo en efectivo        |    874,71 |
+|Expensas mes actual      | 20.150,00 |
+|Otros                    |    150,00 | 
+|Total recaudado          | 45.084,09 |
+|Egresos                  | 23.588,10 | 
+|Saldo disponible         | 21.495,99 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 25.774,71 |
-|Saldo en efectivo        |     25,45 |
-|    **TOTAL**            |**25.800,16**|
+|Saldo en banco           | 20.632,28 |
+|Saldo en efectivo        |    863,71 |
+|    **TOTAL**            |**21.495,99**|
 
 _________________________________________________________________________
 
