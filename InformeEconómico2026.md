@@ -5,8 +5,8 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 20150, 0, 0]
-    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 20150, 0, 0]
+    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 24900, 0, 0]
+    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 24900, 0, 0]
 
 ```
 ##  Moras
@@ -14,8 +14,8 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |16.800,00 |  31.600,00  |
-|Gestión 2025     |12.800,00 |  14.800,00  |
+|Gestión 2026     |14.700,00 |  29.100,00  |
+|Gestión 2025     |12.400,00 |  14.400,00  |
 |Gestión 2024     | 2.000,00 | 
 
 
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  256.775,00   |
+|Gestión 2026     |  261.525,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -39,12 +39,12 @@ xychart-beta
 |CRE                                         |  16.596,00 |
 |Internet                                    |   1.430,00 |
 |Administración                              |  37.553,30 |
-|Portería CyP Multiservicios                 |  73.682,50 |
-|Mantenimiento de limpieza CyP Multiservicios|  21.200,00 |
+|Portería CyP Multiservicios                 |  73.700,50 |
+|Mantenimiento de limpieza CyP Multiservicios|  26.600,00 |
 |Mantenimiento de elevadores Interlogi       |  21.099,43 |
 |Mantenimiento de la piscina Aquacenter      |  10.707.38 |
 |Mantenimiento de jardinería                 |      55,00 |
-|Mantenimiento edificio                      |  27.280,33 |
+|Mantenimiento edificio                      |  27.912,33 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
@@ -53,19 +53,19 @@ xychart-beta
 |-------------------------|-----------|
 |Saldo mes anterior       | 23.909,38 |
 |Saldo en efectivo        |    874,71 |
-|Expensas mes actual      | 20.150,00 |
-|Otros                    |    150,00 | 
-|Total recaudado          | 45.084,09 |
-|Egresos                  | 23.588,10 | 
-|Saldo disponible         | 21.495,99 | 
+|Expensas mes actual      | 24.900,00 |
+|Otros                    |    300,00 | 
+|Total recaudado          | 49.984.09 |
+|Egresos                  | 24.238,10 | 
+|Saldo disponible         | 25.745,99 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 20.632,28 |
-|Saldo en efectivo        |    863,71 |
-|    **TOTAL**            |**21.495,99**|
+|Saldo en banco           | 25.532.88 |
+|Saldo en efectivo        |    213,71 |
+|    **TOTAL**            |**25.745,99**|
 
 _________________________________________________________________________
 
