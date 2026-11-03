@@ -36,7 +36,7 @@ Expensas canceladas, gestión 2023 completa
 
 | Fecha       | Mes       | Monto Pagado |N° de Recibo |
 |-------------|-----------|--------------|-------------|
-|             | Diciembre |    Bs.   0,00|             |
+| 01/11/2026  | Diciembre |    Bs. 650,00|    1753     |
 | 01/10/2026  | Noviembre |    Bs. 650,00|    1716     |
 | 02/09/2026  | Octubre   |    Bs. 650,00|    1682     |
 | 01/08/2026  | Septiembre|    Bs. 650,00|    1644     |
