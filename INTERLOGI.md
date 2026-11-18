@@ -21,7 +21,7 @@
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
 |               |            | Noviembre   | 1.254,60  |   15.055,20     |
-|               |            | Octubre     | 1.254,60  |   13.800,60     |
+|  03/11/2026   |    4484    | Octubre     | 1.254,60  |   13.800,60     |
 |  02/10/2026   |    3644    | Septiembre  | 1.254,60  |   12.546,00     |
 |  01/09/2026   |    2803    | Agosto      | 1.254,60  |   11.291,40     |
 |  01/08/2026   |    2005    | Julio       | 1.254,60  |   10.036,80     |
@@ -37,6 +37,8 @@ Reparaciones, mantenimiento de elevadores
 
 | Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |          Detalle                   |
 |----------------|------------|-----------|-----------|-----------------|------------------------------------|
+|  10/11/2026    |   665      |  Noviembre|    90,00  |    8.803,27     |Compra de 6 sujetadores de cable de elevador para elevador A|
+|  04/11/2026    |   663      |  Noviembre|   160,00  |    8.713,27    |Compra de 6 sujetadores de cable de elevador para elevador B, pago por el cambio de los 12 sujeradores, falta cambiar el del lado A aun y transporte por compra|
 |  12/08/2026    |   52521    |  Agosto   | 1.000,00  |    8.553,27     |Lubricado del cable de tracción elevador A y puesta del techo del elevador A|
 |  15/07/2026    |   643      |  Julio    |    50,00  |    7.553,27     |Compra de 4 patines elevador A      |
 |  07/02/2026    |   1596     |  Febrero  |   400,77  |    7.503,27     |Compra de correa dentada HDT 12MM   | 
