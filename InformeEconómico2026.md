@@ -44,7 +44,7 @@ xychart-beta
 |Mantenimiento de elevadores Interlogi       |  22.604,03 |
 |Mantenimiento de la piscina Aquacenter      |  11.507,38 |
 |Mantenimiento de jardinería                 |      55,00 |
-|Mantenimiento edificio                      |  27.912,33 |
+|Mantenimiento edificio                      |  31.258,65 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
