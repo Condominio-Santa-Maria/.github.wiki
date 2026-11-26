@@ -35,14 +35,14 @@ xychart-beta
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
 |    **TOTAL**                               |*222.819,91*|
-|[SAGUAPAC](SAGUAPAC)                        |  57.290,14 |
-|CRE                                         |  16.596,00 |
-|Internet                                    |   1.430,00 |
+|[SAGUAPAC](SAGUAPAC)                        |  64.473,04 |
+|CRE                                         |  20.542,00 |
+|Internet                                    |   1.573,00 |
 |Administración                              |  37.553,30 |
-|Portería CyP Multiservicios                 |  73.700,50 |
-|Mantenimiento de limpieza CyP Multiservicios|  26.600,00 |
-|Mantenimiento de elevadores Interlogi       |  21.099,43 |
-|Mantenimiento de la piscina Aquacenter      |  10.707.38 |
+|Portería CyP Multiservicios                 |  81.006,50 |
+|Mantenimiento de limpieza CyP Multiservicios|  29.300,00 |
+|Mantenimiento de elevadores Interlogi       |  22.604,03 |
+|Mantenimiento de la piscina Aquacenter      |  11.507,38 |
 |Mantenimiento de jardinería                 |      55,00 |
 |Mantenimiento edificio                      |  27.912,33 |
 
