@@ -5,8 +5,8 @@ xychart-beta
     title "Ingresos en Bs."
     x-axis [Ene, Feb, Mar, Abr, May, Jun, Jul, Ago, Sep, Oct, Nov, Dic]
     y-axis "Ingresos (en Bs.)" 19000 --> 37000
-    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 24900, 0, 0]
-    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 24900, 0, 0]
+    bar [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 24900,23150, 0]
+    line [34750, 20000, 27925, 23900, 27050, 23300, 33350, 22800, 22250, 24900, 23150, 0]
 
 ```
 ##  Moras
@@ -14,9 +14,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |14.700,00 |  29.100,00  |
-|Gestión 2025     |12.400,00 |  14.400,00  |
-|Gestión 2024     | 2.000,00 | 
+|Gestión 2026     |12.500,00 |  26.700,00  |
+|Gestión 2025     |12.400,00 |  14.200,00  |
+|Gestión 2024     | 1.800,00 | 
 
 
 ## Recaudado
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  261.525,00   |
+|Gestión 2026     |  287.625,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -34,7 +34,7 @@ xychart-beta
 
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
-|    **TOTAL**                               |*222.819,91*|
+|    **TOTAL**                               |*303.194,70*|
 |[SAGUAPAC](SAGUAPAC)                        |  64.473,04 |
 |CRE                                         |  20.542,00 |
 |Internet                                    |   1.573,00 |
@@ -51,21 +51,21 @@ xychart-beta
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 23.909,38 |
-|Saldo en efectivo        |    874,71 |
-|Expensas mes actual      | 24.900,00 |
-|Otros                    |    300,00 | 
-|Total recaudado          | 49.984.09 |
-|Egresos                  | 24.238,10 | 
-|Saldo disponible         | 25.745,99 | 
+|Saldo mes anterior       | 28.482,28 |
+|Saldo en efectivo        |    213,71 |
+|Expensas mes actual      | 23.150,00 |
+|Otros                    |    620,00 | 
+|Total recaudado          | 52.465.,99|
+|Egresos                  | 30.270,62 | 
+|Saldo disponible         | 22.195,37 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 25.532.88 |
-|Saldo en efectivo        |    213,71 |
-|    **TOTAL**            |**25.745,99**|
+|Saldo en banco           | 22.083,98 |
+|Saldo en efectivo        |    111,39 |
+|    **TOTAL**            |**22.195,37**|
 
 _________________________________________________________________________
 
