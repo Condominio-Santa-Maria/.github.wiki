@@ -2,11 +2,29 @@
 ## Teléfono de emergencias 176 ó 3366666
    Código fijo 279607
 
+## Gestión 2027
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|               |            | Diciembre   |           |                 |
+|               |            | Noviembre   |           |                 |
+|               |            | Octubre     |           |                 |
+|               |            | Septiembre  |           |                 |
+|               |            | Agosto      |           |                 |
+|               |            | Julio       |           |                 |
+|               |            | Junio       |           |                 |
+|               |            | Mayo        |           |                 |
+|               |            | Abril       |           |                 |
+|               |            | Marzo       |           |                 |
+|               |            | Febrero     |           |                 |
+|               |            | Enero       |           |                 |
+
+
 ## Gestión 2026
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
 |---------------|------------|-------------|-----------|-----------------|
-|  Impaga       |  9596206   | Diciembre   |  2.032,40 |    22.574,40    |
+|  16/12/2026   |  9596206   | Diciembre   |  2.032,40 |    22.574,40    |
 |  16/11/2026   |  8692250   | Noviembre   |  2.012,30 |    20.542,00    |
 |  03/11/2026   |  8125209   | Octubre     |  1.933,70 |    18.529,70    |
 |  09/09/2026   |  6966367   | Septiembre  |  1.994,60 |    16.596,00    |
