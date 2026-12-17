@@ -5,6 +5,29 @@
    Celular: 73154868
 
 ** El 5 de diciembre del 2022 se cambió la bomba de la piscina, y en el transcurso del 2023 se compró todos los implementos nuevos para su mantenimiento y se le hizo los arreglos de filtración, elevación de la bomba y conección eléctrica 
+
+## Gestión 2027
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|  /12/2026     |            | Noviembre   |   800,00  |   9.600,00      |
+|  /11/2026     |            | Octubre     |   800,00  |   8.800,00      |
+|  /10/2026     |            | Septiembre  |   800,00  |   8.000,00      |  
+|  /09/2026     |            | Agosto      |   800,00  |   7.200,00      |
+|  /08/2026     |            | Julio       |   800,00  |   6.400,00      |
+|  /07/2026     |            | Junio       |   800,00  |   5.600,00      |
+|  /06/2026     |            | Mayo        |   800,00  |   4.800,00      |
+|  /05/2026     |            | Abril       |   800,00  |   4.000,00      |
+|  /04/2026     |            | Marzo       |   800,00  |   3.200,00      |
+|  /03/2026     |            | Febrero     |   800,00  |   2.400,00      |
+|  /02/2026     |            | Enero       |   800,00  |   1.600,00      |
+|  /01/2026     |            | Diciembre/25|   600,00  |     800,00      |
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |Detalle   |
+|---------------|------------|-------------|-----------|-----------------|----------|
+|               |            |             |           |                 |          |
+
+
 ## Gestión 2026
 
 | Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
