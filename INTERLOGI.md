@@ -15,6 +15,31 @@
 | Piso 9                      | Nuevo              | en buen estado     |
 | Piso 10                     | Nuevo              | en buen estado     |
 
+## Gestión 2027
+
+| Fecha de pago | N° factura | Mes         | Monto     | Total cancelado |
+|---------------|------------|-------------|-----------|-----------------|
+|    /12/2027   |            | Noviembre   |           |                 |
+|    /11/2027   |            | Octubre     |           |                 |
+|    /10/2027   |            | Septiembre  |           |                 |
+|    /09/2027   |            | Agosto      |           |                 |
+|    /08/2027   |            | Julio       |           |                 |
+|    /07/2027   |            | Junio       |           |                 |
+|    /06/2027   |            | Mayo        |           |                 |
+|    /05/2027   |            | Abril       |           |                 |
+|    /04/2027   |            | Marzo       |           |                 |
+|    /03/2027   |            | Febrero     |           |                 |
+|    /02/2027   |            | Enero       |           |                 |
+|  16/12/2026   |    5759    | Diciembre/25| 1.254,60  |    1.254,60     |
+
+Reparaciones, mantenimiento de elevadores
+
+| Fecha de pago  | N° factura | Mes       | Monto     | Total cancelado |          Detalle                   |
+|----------------|------------|-----------|-----------|-----------------|------------------------------------|
+|                |            |           |           |                 |                                    |
+
+
+--------------------------------------------------------------------------------------------------------------
 
 ## Gestión 2026
 
