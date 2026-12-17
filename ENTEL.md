@@ -1,11 +1,29 @@
 
 ![ico_entel](https://github.com/Condominio-Santa-Maria/.github/assets/7370358/3a5fc316-713c-4dd1-b3fd-a25c96fdcca3)
 
+## Gestión 2027
+
+| Fecha de pago | N° factura | Mes         | Monto  | Total cancelado |
+|---------------|------------|-------------|--------|-----------------|
+|               |            | Noviembre   | 143,00 |  1.716,00       |
+|               |            | Octubre     | 143,00 |  1.573,00       |
+|               |            | Septiembre  | 143,00 |  1.430,00       |
+|               |            | Agosto      | 143,00 |  1.287,00       |
+|               |            | Julio       | 143,00 |  1.144,00       |
+|               |            | Junio       | 143,00 |  1.001,00       |
+|               |            | Mayo        | 143,00 |    858,00       |
+|               |            | Abril       | 143,00 |    715,00       |
+|               |            | Marzo       | 143,00 |    572,00       |
+|               |            | Febrero     | 143,00 |    429,00       |
+|               |            | Enero       | 143,00 |    286,00       |
+|               |            | Diciembre/26| 143,00 |    143,00       |
+
+
 ## Gestión 2026
 
 | Fecha de pago | N° factura | Mes         | Monto  | Total cancelado |
 |---------------|------------|-------------|--------|-----------------|
-|  Impaga       |   8302204  | Noviembre   | 143,00 |  1.716,00       |
+|  16/12/2026   |   8302204  | Noviembre   | 143,00 |  1.716,00       |
 |  16/11/2026   |   FT26320  | Octubre     | 143,00 |  1.573,00       |
 |  14/11/2026   |   6555284  | Septiembre  | 143,00 |  1.430,00       |
 |  09/09/2026   |   5798975  | Agosto      | 143,00 |  1.287,00       |
