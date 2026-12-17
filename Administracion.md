@@ -1,33 +1,30 @@
-## Gestión 2026
+## Gestión 2027
 ## Salario administrativo 
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
 |---------------|------------|--------------|----------|-----------------|------------------|
-|  01/12/2026   |    671     | Noviembre    | 3.341,80 |    10.101,60    |Irene Portocarrero|
-|  03/11/2026   |    664     | Octubre      | 3.341,80 |    36.759,80    |Irene Portocarrero|
-|  02/10/2026   |    657     | Septiembre   | 3.341,80 |    33.418,00    |Irene Portocarrero|
-|  01/09/2026   |    651     | Agosto       | 3.341,80 |    30.076,20    |Irene Portocarrero|
-|  01/08/2026   |    645     | Julio        | 3.341,80 |    26.734,40    |Irene Portocarrero|
-|  01/07/2026   |    640     | Junio        | 3.341,80 |    23.392,60    |Irene Portocarrero|
-|  01/06/2026   |    633     | Mayo         | 3.341,80 |    20.050,80    |Irene Portocarrero|
-|  02/05/2026   |    627     | Abril        | 3.341,80 |    16.709,00    |Irene Portocarrero|
-|  01/04/2026   |    617     | Marzo        | 3.341,80 |    13.367,20    |Irene Portocarrero|
-|  02/03/2026   |    603     | Febrero      | 3.341,80 |    10.025,40    |Irene Portocarrero|
-|  02/02/2026   |    592     | Enero        | 3.341,80 |     6.683,60    |Irene Portocarrero|
-|  03/01/2026   |    578     | Diciembre/25 | 3.341,80 |     3.341,80    |Irene Portocarrero|
-
+|    /12/2027   |            | Noviembre    | 3.341,80 |    10.101,60    |Irene Portocarrero|
+|    /11/2027   |            | Octubre      | 3.341,80 |    36.759,80    |Irene Portocarrero|
+|    /10/2027   |            | Septiembre   | 3.341,80 |    33.418,00    |Irene Portocarrero|
+|    /09/2027   |            | Agosto       | 3.341,80 |    30.076,20    |Irene Portocarrero|
+|    /08/2027   |            | Julio        | 3.341,80 |    26.734,40    |Irene Portocarrero|
+|    /07/2027   |            | Junio        | 3.341,80 |    23.392,60    |Irene Portocarrero|
+|    /06/2027   |            | Mayo         | 3.341,80 |    20.050,80    |Irene Portocarrero|
+|    /05/2027   |            | Abril        | 3.341,80 |    16.709,00    |Irene Portocarrero|
+|    /04/2027   |            | Marzo        | 3.341,80 |    13.367,20    |Irene Portocarrero|
+|    /03/2027   |            | Febrero      | 3.341,80 |    10.025,40    |Irene Portocarrero|
+|    /02/2027   |            | Enero        | 3.341,80 |     6.683,60    |Irene Portocarrero|
+|    /01/2027   |            | Diciembre/26 | 3.341,80 |     3.341,80    |Irene Portocarrero|
 
 |    Fecha   |Recibo |         Detalle de gastos administrativos G-2026        |   Monto    | Total gastos |
 |------------|-------|---------------------------------------------------------|------------|--------------|
-| 27/08/2026 |  649  | Compra de material de tijera, estilete y transporte     |     35,00  |    773,50    |
-| 21/01/2026 |  587  | Compra de material de escritorio y transporte           |     68,50  |    738,50    |
-| 15/01/2026 |  584  | Transporte por la compra de monitor para las cámaras de seguridad que solicitó el vendedor que trajo el monitor desde la Doble Vía la guardia Km 9                            |     20,00  |    670,00    |
-| 15/01/2026 |  583  | Compra de monitor para las cámaras de seguridad         |    650,00  |    650,00    |
+|            |       |                                                         |            |              |
 
 ## Beneficios sociales
 
 |  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    | Totales | 
 |----------|---------------|------------|-------------------------------------------|----------|---------|
+|  2026    |  16/12/26     |  672       | Beneficios sociales aguinaldo G-2025      |  3.341.80| 6.683,60|
 |  2026    |  05/01/26     |  579       | Beneficios sociales G-2024 Solicitud adelanto de quinquenio (3er pago)| 3.341,80|3.341,80|
 |          |               |            |                                           |          ||
 |  2025    |  15/12/25     |  512       | Beneficios sociales aguinaldo G-2025      |  3.341.80| 4.137,30|
@@ -56,6 +53,34 @@
 |  2024   |    Completa       |                  |       0          |
 |  2023   |    Completa       |                  |       0          |
 |  2022   |    Completa       |                  |       0          |
+
+---------------------------------------------------------------------------------------------------
+
+## Gestión 2026
+## Salario administrativo 
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
+|---------------|------------|--------------|----------|-----------------|------------------|
+|  01/12/2026   |    671     | Noviembre    | 3.341,80 |    10.101,60    |Irene Portocarrero|
+|  03/11/2026   |    664     | Octubre      | 3.341,80 |    36.759,80    |Irene Portocarrero|
+|  02/10/2026   |    657     | Septiembre   | 3.341,80 |    33.418,00    |Irene Portocarrero|
+|  01/09/2026   |    651     | Agosto       | 3.341,80 |    30.076,20    |Irene Portocarrero|
+|  01/08/2026   |    645     | Julio        | 3.341,80 |    26.734,40    |Irene Portocarrero|
+|  01/07/2026   |    640     | Junio        | 3.341,80 |    23.392,60    |Irene Portocarrero|
+|  01/06/2026   |    633     | Mayo         | 3.341,80 |    20.050,80    |Irene Portocarrero|
+|  02/05/2026   |    627     | Abril        | 3.341,80 |    16.709,00    |Irene Portocarrero|
+|  01/04/2026   |    617     | Marzo        | 3.341,80 |    13.367,20    |Irene Portocarrero|
+|  02/03/2026   |    603     | Febrero      | 3.341,80 |    10.025,40    |Irene Portocarrero|
+|  02/02/2026   |    592     | Enero        | 3.341,80 |     6.683,60    |Irene Portocarrero|
+|  03/01/2026   |    578     | Diciembre/25 | 3.341,80 |     3.341,80    |Irene Portocarrero|
+
+
+|    Fecha   |Recibo |         Detalle de gastos administrativos G-2026        |   Monto    | Total gastos |
+|------------|-------|---------------------------------------------------------|------------|--------------|
+| 27/08/2026 |  649  | Compra de material de tijera, estilete y transporte     |     35,00  |    773,50    |
+| 21/01/2026 |  587  | Compra de material de escritorio y transporte           |     68,50  |    738,50    |
+| 15/01/2026 |  584  | Transporte por la compra de monitor para las cámaras de seguridad que solicitó el vendedor que trajo el monitor desde la Doble Vía la guardia Km 9                            |     20,00  |    670,00    |
+| 15/01/2026 |  583  | Compra de monitor para las cámaras de seguridad         |    650,00  |    650,00    |
 
 
 ## Gestión 2025
