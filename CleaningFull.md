@@ -3,6 +3,25 @@
    Celular 75609914
 
 Duración del contrato hasta el 31 de octubre del 2027
+
+## Gestión 2026
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
+|---------------|------------|--------------|----------|-----------------|----------------------|
+|   /12/2027    |            | Noviembre    | 2.700,00 |     32.400,00   | CyP Multiservicios   |
+|   /11/2027    |            | Octubre      | 2.700,00 |     29.700,00   | CyP Multiservicios   |
+|   /10/2027    |            | Septiembre   | 2.700,00 |     27.000,00   | CyP Multiservicios   |
+|   /09/2027    |            | Agosto       | 2.700,00 |     24.300,00   | CyP Multiservicios   |
+|   /08/2027    |            | Julio        | 2.700,00 |     21.600,00   | CyP Multiservicios   |
+|   /07/2027    |            | Junio        | 2.700,00 |     18.900,00   | CyP Multiservicios   |
+|   /06/2027    |            | Mayo         | 2.700,00 |     16.200,00   | CyP Multiservicios   |
+|   /05/2027    |            | Abril        | 2.700,00 |     13.500,00   | CyP Multiservicios   |
+|   /04/2027    |            | Marzo        | 2.700,00 |     10.800,00   | CyP Multiservicios   |
+|   /03/2027    |            | Febrero      | 2.700,00 |      8.100,00   | CyP Multiservicios   |
+|   /02/2027    |            | Enero        | 2.700,00 |      5.400,00   | CyP Multiservicios   |
+|   /01/2027    |            | Diciembre/25 | 2.700,00 |      2.700,00   | CyP Multiservicios   |
+
+
 ## Gestión 2026
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre de la empresa |
