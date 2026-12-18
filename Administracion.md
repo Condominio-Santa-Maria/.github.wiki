@@ -3,7 +3,7 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
 |---------------|------------|--------------|----------|-----------------|------------------|
-|    /12/2027   |            | Noviembre    | 3.341,80 |    10.101,60    |Irene Portocarrero|
+|    /12/2027   |            | Noviembre    | 3.341,80 |    40.101,60    |Irene Portocarrero|
 |    /11/2027   |            | Octubre      | 3.341,80 |    36.759,80    |Irene Portocarrero|
 |    /10/2027   |            | Septiembre   | 3.341,80 |    33.418,00    |Irene Portocarrero|
 |    /09/2027   |            | Agosto       | 3.341,80 |    30.076,20    |Irene Portocarrero|
@@ -61,7 +61,7 @@
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado |   Administrador  |
 |---------------|------------|--------------|----------|-----------------|------------------|
-|  01/12/2026   |    671     | Noviembre    | 3.341,80 |    10.101,60    |Irene Portocarrero|
+|  01/12/2026   |    671     | Noviembre    | 3.341,80 |    40.101,60    |Irene Portocarrero|
 |  03/11/2026   |    664     | Octubre      | 3.341,80 |    36.759,80    |Irene Portocarrero|
 |  02/10/2026   |    657     | Septiembre   | 3.341,80 |    33.418,00    |Irene Portocarrero|
 |  01/09/2026   |    651     | Agosto       | 3.341,80 |    30.076,20    |Irene Portocarrero|
