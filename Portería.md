@@ -3,6 +3,34 @@
 
 Duración del contrato hasta el 31 de octubre del 2027
 
+## Gestión 2027
+
+| Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
+|---------------|------------|--------------|----------|-----------------|---------------------|
+|  /12/2027     |            | Noviembre    | 7.250,00 |     87.000,00   |  CyP Multiservicios |
+|  /11/2027     |            | Octubre      | 7.250,00 |     79.750,00   |  CyP Multiservicios |
+|  /10/2027     |            | Septiembre   | 7.250,00 |     72.500,00   |  CyP Multiservicios |
+|  /09/2027     |            | Agosto       | 7.250,00 |     65.250,00   |  CyP Multiservicios |
+|  /08/2027     |            | Julio        | 7.250,00 |     58.000,00   |  CyP Multiservicios |
+|  /07/2027     |            | Junio        | 7.250,00 |     50.750,00   |  CyP Multiservicios |
+|  /06/2027     |            | Mayo         | 7.250,00 |     43.500,00   |  CyP Multiservicios |
+|  /05/2027     |            | Abril        | 7.250,00 |     36.250,00   |  CyP Multiservicios |
+|  /04/2027     |            | Marzo        | 7.250,00 |     29.000,00   |  CyP Multiservicios |
+|  /02/2027     |            | Febrero      | 7.250,00 |     21.750,00   |  CyP Multiservicios |
+|  /02/2027     |            | Enero        | 7.250,00 |     14.500,00   |  CyP Multiservicios |
+|  /01/2027     |            | Diciembre/26 | 7.250,00 |      7.250,00   |  CyP Multiservicios |
+
+* Gastos portería
+
+|                    Detalle                      |  Monto     | Total gastado |
+|-------------------------------------------------|------------|---------------| 
+|Compra de bidones de agua                        |            |               |
+|Compra de tarjetas de Entel                      |            |               |
+|Compra de papel higiénico y otros                |            |               |
+|Compra de ventilador y transporte                |            |               |
+
+-------------------------------------------------------------------------------------------------------------
+
 ## Gestión 2026
 
 | Fecha de pago | N° Recibo  | Mes          | Monto    | Total cancelado | Nombre del Empresa  |
@@ -24,8 +52,8 @@ Duración del contrato hasta el 31 de octubre del 2027
 
 |                    Detalle                      |  Monto     | Total gastado |
 |-------------------------------------------------|------------|---------------| 
-|Compra de bidones de agua                        |     344,00 |   1.256,50    |
-|Compra de tarjetas de Entel                      |      66,00 |     912,50    |
+|Compra de bidones de agua                        |     384,00 |   1.307,50    |
+|Compra de tarjetas de Entel                      |      77,00 |     923,50    |
 |Compra de papel higiénico y otros                |     197,50 |     846,50    |
 |Compra de ventilador y transporte                |     649,00 |     649,00    |
 
