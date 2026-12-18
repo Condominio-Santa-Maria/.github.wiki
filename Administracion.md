@@ -24,7 +24,7 @@
 
 |  Gestión | Fecha de pago | N° Recibo  |                   Detalle                 | Monto    | Totales | 
 |----------|---------------|------------|-------------------------------------------|----------|---------|
-|  2026    |  16/12/26     |  672       | Beneficios sociales aguinaldo G-2025      |  3.341.80| 6.683,60|
+|  2026    |  16/12/26     |  672       | Beneficios sociales aguinaldo G-2026      |  3.341.80| 6.683,60|
 |  2026    |  05/01/26     |  579       | Beneficios sociales G-2024 Solicitud adelanto de quinquenio (3er pago)| 3.341,80|3.341,80|
 |          |               |            |                                           |          ||
 |  2025    |  15/12/25     |  512       | Beneficios sociales aguinaldo G-2025      |  3.341.80| 4.137,30|
