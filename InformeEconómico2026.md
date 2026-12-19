@@ -14,9 +14,9 @@ xychart-beta
 
 |Detalle          |Monto     |Total en Mora|
 |-----------------|----------|-------------|
-|Gestión 2026     |12.500,00 |  26.700,00  |
-|Gestión 2025     |12.400,00 |  13.200,00  |
-|Gestión 2024     |   800,00 | 
+|Gestión 2026     |12.000,00 |  25.000,00  |
+|Gestión 2025     |11.400,00 |  13.000,00  |
+|Gestión 2024     | 1.600,00 |   1.600,00 
 
 
 ## Recaudado
@@ -24,7 +24,7 @@ xychart-beta
 
 |Detalle          |Monto          |
 |-----------------|---------------|
-|Gestión 2026     |  287.625,00   |
+|Gestión 2026     |  310.125,00   |
 |Gestión 2025     |  316.882,00   |
 |Gestión 2024     |  301.750,08   |
 |Gestión 2023     |  297.277,00   |
@@ -35,37 +35,37 @@ xychart-beta
 |      Gestión 2025                          |   Monto    |
 |--------------------------------------------|------------|
 |    **TOTAL**                               |*303.194,70*|
-|[SAGUAPAC](SAGUAPAC)                        |  64.473,04 |
-|CRE                                         |  20.542,00 |
-|Internet                                    |   1.573,00 |
+|[SAGUAPAC](SAGUAPAC)                        |  69.780,74 |
+|CRE                                         |  23.574,40 |
+|Internet                                    |   1.716,00 |
 |Administración                              |  37.553,30 |
-|Portería CyP Multiservicios                 |  81.006,50 |
-|Mantenimiento de limpieza CyP Multiservicios|  29.300,00 |
-|Mantenimiento de elevadores Interlogi       |  22.604,03 |
-|Mantenimiento de la piscina Aquacenter      |  11.507,38 |
+|Portería CyP Multiservicios                 |  88.307,50 |
+|Mantenimiento de limpieza CyP Multiservicios|  32.000,00 |
+|Mantenimiento de elevadores Interlogi       |  25.113,23 |
+|Mantenimiento de la piscina Aquacenter      |  12.307,38 |
 |Mantenimiento de jardinería                 |      55,00 |
-|Mantenimiento edificio                      |  31.258,65 |
+|Mantenimiento edificio                      |  31.917.75 |
 
 * ## Estado actual
 * Es el monto actual en la cuenta detallando el total de los ingresos de la gestión actual menos sus gastos.
 
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo mes anterior       | 28.482,28 |
-|Saldo en efectivo        |    213,71 |
-|Expensas mes actual      | 23.150,00 |
-|Otros                    |    620,00 | 
-|Total recaudado          | 52.465.,99|
-|Egresos                  | 30.270,62 | 
-|Saldo disponible         | 22.195,37 | 
+|Saldo mes anterior       | 22.083,98 |
+|Saldo en efectivo        |    111,39 |
+|Expensas mes actual      | 22.500,00 |
+|Otros                    |    300,00 | 
+|Total recaudado          | 44.995,37 |
+|Egresos                  | 28.136,00 | 
+|Saldo disponible         | 16.859,37 | 
 
 
 *Saldo en cuenta bancaria
 |Detalle                  |  Monto    |
 |-------------------------|-----------|
-|Saldo en banco           | 22.083,98 |
-|Saldo en efectivo        |    111,39 |
-|    **TOTAL**            |**22.195,37**|
+|Saldo en banco           | 16.559,08 |
+|Saldo en efectivo        |    300,29 |
+|    **TOTAL**            |**16.859,37**|
 
 _________________________________________________________________________
 
@@ -89,7 +89,7 @@ _________________________________________________________________________
 |[401](401)| Milka Barrientos        |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |    |    |     |             |
 |[402](402)| Oscar Diego Leaños      |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ | ✅ | ✅ |    |             |
 |[403](403)| Maria Norah Zubieta     |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  |    |    |     |             |
-|[404](404)| Miguel Rivas            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ | ✅ | 700  | 700 | 700 |    |    |     |             |
+|[404](404)| Miguel Rivas            |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | 700 |    |    |     |             |
 |[501](501)| Romana Barbery          |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |✅  |    |     |             |
 |[502](502)| Andrés Aguilera         |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅ |    |    |      |            |
 |[503](503)| Edith Loma              |              | ✅  | ✅ | ✅ | ✅  | ✅  | ✅  | ✅ | ✅ | ✅  | ✅  | ✅   |✅  |     |     |            |
